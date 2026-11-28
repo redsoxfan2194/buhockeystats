@@ -71,7 +71,7 @@
 02/06/1926,Army,Rod Ling,D,,1,0,1,1925-26
 02/06/1926,Army,Chester Scott,F,,1,0,1,1925-26
 02/11/1926,Dartmouth,Ovila Gregoire,F,,1,0,1,1925-26
-02/11/1926,Darmouth,John Lawless,F,,0,1,1,1925-26
+02/11/1926,Dartmouth,John Lawless,F,,0,1,1,1925-26
 03/01/1926,MIT,Chester Scott,F,,1,0,1,1925-26
 03/01/1926,MIT,Ovila Gregoire,F,,1,0,1,1925-26
 03/04/1926,Boston College,John Lawless,F,,2,0,2,1925-26
