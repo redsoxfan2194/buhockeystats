@@ -241,6 +241,7 @@
 6	Alexx Privitera	FR	D	5-11	195	R	93	Old Tappan, New Jersey / Muskegon Lumberjacks (USHL)	2011-12
 8	Ben Rosen	JR	F/D	5-11	194	L	89	Syosset, New York / South Shore Kings (EJHL)	2011-12
 9	Alex Chiasson (DAL)	JR	F	6-3	200	R	90	St. Augustin, Quebec / Des Moines Buccaneers (USHL)	2011-12
+10	Corey Trivino (NYI)	SR	F	6-1	185	L	90	Toronto, Ontario / Stouffville Spirit (OPJHL)	2011-12
 12	Chris Connolly	SR	F	5-9	170	L	87	Duluth, Minnesota / Omaha Lancers (USHL)	2011-12
 13	Garrett Noonan (NSH)	SO	D	6-2	195	L	91	Norfolk, Massachusetts / Vernon Vipers (BCHL)	2011-12
 14	Jake Moscatel	JR	F/D	6-0	210	R	88	Lexington, Massachusetts / University of New England	2011-12
