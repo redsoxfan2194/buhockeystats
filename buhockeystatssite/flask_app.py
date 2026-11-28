@@ -368,7 +368,7 @@ def players():
             elif formData['type'] == 'game' or formData['type']=='streak':
                 if formData['position'] == 'skater':
                     gameStats = burb.dfGameStatsMens
-                    if formData['type'] == 'streak' or formData['group'] == 'splits':
+                    if formData['type'] == 'streak' or formData['group'] in ['splits', 'firstseason', 'firstcareer']:
                         # add the scoreless games before 2002-03 so older streaks end where they should
                         gameStats = pd.concat([gameStats, burb.getEmptyGameStats()])
                         # a few players are in both files for the same game; keep the row with their points
@@ -861,6 +861,14 @@ def players():
                     qList)[[f'BU\'s Record when {name}...', 'GP', 'W', 'L', 'T', 'Win%']]
             else:
                 dfStat = pd.DataFrame([{"": 'No Data Available'}])
+        if (formData['type'] == 'game' and formData['group'] in ['firstseason', 'firstcareer']
+                and formData['position'] == 'skater' and 'name' in dfStat.columns):
+            firstN = formNumber(formData.get('firstn', ''))
+            firstN = int(firstN) if firstN is not None and firstN >= 1 else 10
+            firstNStat = formData.get('firstnstat', 'gp')
+            if firstNStat not in ['gp', 'goals', 'assists', 'pts']:
+                firstNStat = 'gp'
+            dfStat = burb.getFirstN(dfStat, firstNStat, firstN, formData['group'] == 'firstseason')
         if formData['isAscending'] != '':
             if (formData['sortval'] != '' and formData['sortval'].lower()
                     in dfStat.columns or formData['sortval'] in ['W', 'L', 'T', 'SO']):

@@ -141,11 +141,23 @@
                     <option value="team" class="draft-data" {% if selected_group == "team" %} selected {% endif %}>Group by: Drafted Team </option>
                     <option value="splits" class='game-stats' {% if selected_group == "splits" %} selected {% endif %}>Splits</option>
                     <option value="records" class='game-stats' {% if selected_group == "records" %} selected {% endif %}>Situational Records</option>
+                    <option value="firstseason" class='game-stats firstn-option' {% if selected_group == "firstseason" %} selected {% endif %}>First N (Season)</option>
+                    <option value="firstcareer" class='game-stats firstn-option' {% if selected_group == "firstcareer" %} selected {% endif %}>First N (Career)</option>
                     <option value="gtplayer" class="goaltimes-group" hidden>Group by: Player</option>
                     <option value="gtperiod" class="goaltimes-group" hidden>Group by: Period</option>
                     <option value="gttype" class="goaltimes-group" hidden>Group by: Goal Type</option>
                     <option value="gtopponent" class="goaltimes-group" hidden>Group by: Opponent</option>
                     <option value="gtseason" class="goaltimes-group" hidden>Group by: Season</option>
+                </select>
+            </div>
+            <div id="firstNDiv" class="filter" hidden>
+                <label for="firstn" class="recLabels">First:</label>
+                <input type="number" name="firstn" id="firstn" min=1 placeholder="10" onchange="submitForm()">
+                <select class="btn dropdown-toggle custom-align" name="firstnstat" id="firstnstat" onchange="submitForm()">
+                    <option value="gp">GP</option>
+                    <option value="goals">Goals</option>
+                    <option value="assists">Assists</option>
+                    <option value="pts">Points</option>
                 </select>
             </div>
             <div id="seasonDiv" class="filter">

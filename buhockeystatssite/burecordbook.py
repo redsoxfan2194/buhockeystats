@@ -3399,6 +3399,32 @@ def getMaxStreak(dfGStats,name,stat):
     endDate='' if longest==1 else " - "+best['last'].iloc[0].strftime("%m/%d/%Y")
     return f"{longest} {gStr} ({startDate}{endDate})"
 
+def getFirstN(dfGStats, stat, n, bySeason):
+    '''each player's first n games of a season or career (stat gp), or their games up to
+    their nth goal, assist or point (stat goals/assists/pts); players who never got there are left out'''
+    keys = ['name', 'season'] if bySeason else ['name', 'career']
+    # one row per player per game (a few games are split over two rows)
+    df = dfGStats.groupby(['name', 'season', 'date'], as_index=False)[['goals', 'assists', 'pts']].sum()
+    df['gp'] = 1
+    df = df.sort_values(['name', 'date'], kind='stable')
+    # a gap of 2+ years starts a new career, so players with the same name stay apart
+    df['career'] = (df.groupby('name')['date'].diff() > pd.Timedelta(days=730)).groupby(df['name']).cumsum()
+    df['running'] = df.groupby(keys)[stat].cumsum()
+    first = df.groupby(keys)['date'].transform('min')
+    total = df.groupby(keys)['running'].transform('max')
+    # full game-by-game lineups start in 1961-62 (same as getStreaks)
+    df = df[(first > pd.Timestamp("10/1/1961")) & (total >= n) & (df['running'] - df[stat] < n)]
+    dfRes = df.groupby(keys, as_index=False).agg(gp=('gp', 'sum'), goals=('goals', 'sum'),
+                                                 assists=('assists', 'sum'), pts=('pts', 'sum'),
+                                                 Start=('date', 'min'), End=('date', 'max'))
+    if stat == 'gp':
+        dfRes = dfRes.sort_values(['pts', 'goals', 'Start'], ascending=[False, False, True])
+    else:
+        # fewest games to get there first
+        dfRes = dfRes.sort_values(['gp', 'End'])
+    return dfRes.drop(columns=['career', 'Start', 'End'], errors='ignore').reset_index(drop=True)
+
+
 def getStreaks(dfGStats,stat='pts',minStr=3,sortVal='Length',ascend=False):
     # streaks must be counted in game order; the players page may have sorted the games by another column first
     # full game-by-game lineups start in 1961-62; before that only some of the scoreless games are known

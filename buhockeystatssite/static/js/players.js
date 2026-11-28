@@ -77,6 +77,8 @@ function clearFilters(event) {
     document.getElementById("date").value = "";
     document.getElementById("group").value = "";
     document.getElementById("streak").value = "pts";
+    document.getElementById("firstn").value = "";
+    document.getElementById("firstnstat").value = "gp";
     // Goal Times
     document.getElementById("period").value = "all";
     document.getElementById("goaltype").value = "all";
@@ -623,6 +625,14 @@ function submitForm(reset = "false") {
                 group.value = "";
             }
             showGoalTimesFilters();
+            // First N is for skater game stats; its box only shows when it's picked
+            document.querySelectorAll("#group .firstn-option").forEach(function (option) {
+                option.hidden = positionSelect.value === "goalie";
+            });
+            if (positionSelect.value === "goalie" && group.value.startsWith("first")) {
+                group.value = "";
+            }
+            document.getElementById("firstNDiv").hidden = !(typeSelect.value === "game" && group.value.startsWith("first"));
                 
         },
         error: function (xhr, status, error) {
