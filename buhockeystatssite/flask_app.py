@@ -367,7 +367,13 @@ def players():
                     dfStat['T'] = rec[2].replace('', -1).astype(int)
             elif formData['type'] == 'game' or formData['type']=='streak':
                 if formData['position'] == 'skater':
-                    dfStat = pd.merge(burb.dfGameStatsMens,burb.dfGames[['date','location','arena','tourney']],on='date')
+                    gameStats = burb.dfGameStatsMens
+                    if formData['type'] == 'streak' or formData['group'] == 'splits':
+                        # add the scoreless games before 2002-03 so older streaks end where they should
+                        gameStats = pd.concat([gameStats, burb.getEmptyGameStats()])
+                        # a few players are in both files for the same game; keep the row with their points
+                        gameStats = gameStats[~(gameStats.duplicated(['date','name'], keep=False) & (gameStats['pts'] == 0))]
+                    dfStat = pd.merge(gameStats,burb.dfGames[['date','location','arena','tourney']],on='date')
                 elif formData['position'] == 'goalie':
                     dfStat = pd.merge(burb.dfGameStatsGoalieMens,burb.dfGames[['date','location','arena','tourney']],on='date')
         elif formData['gender'] == 'Womens':

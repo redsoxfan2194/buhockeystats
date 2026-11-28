@@ -1279,6 +1279,16 @@ def generateGameSkaterStats():
     return dfGameStats, dfGameStatsMens, dfGameStatsWomens
 
 
+def getEmptyGameStats():
+    '''men's games before 2002-03 where a skater played but had no points
+    (GameStatsData.txt only has the games with a point), used to fill in the gaps for streaks'''
+    df = pd.read_csv(RECBOOK_DATA_PATH + 'GameStatsDataEmpty.txt',
+                     dtype={'pos': str, 'yr': str}, keep_default_na=False)
+    df['date'] = parseGameDates(df['date'])
+    df['year'] = df['season'].str[:4].astype(int) + 1
+    return df
+
+
 def generateGameGoalieStats():
     '''create DataFrame containing game stats for goalies from 2002-03 on'''
     fileName = RECBOOK_DATA_PATH + 'GameStatsGoalieData.txt'
@@ -3369,8 +3379,9 @@ def getBeanpotStats(dfBean, query):
 def getMaxStreak(dfGStats,name,stat):
     '''Longest run of consecutive games with the stat for one player, e.g. "7 games (01/05/2024 - 02/02/2024)".'''
     dfRes=dfGStats[dfGStats['name']==name]
-    # no game-by-game stats before the 2002-03 season
-    if(dfRes.empty or dfRes['date'].iloc[-1]<pd.Timestamp("10/1/2002")):
+    # full game-by-game lineups start in 1961-62 (same as getStreaks); count the games in order
+    dfRes=dfRes[dfRes['date']>pd.Timestamp("10/1/1961")].sort_values('date', kind='stable')
+    if(dfRes.empty):
       return 'N/A'
     isStat=dfRes[stat]>=1
     if(not isStat.any()):
@@ -3390,7 +3401,8 @@ def getMaxStreak(dfGStats,name,stat):
 
 def getStreaks(dfGStats,stat='pts',minStr=3,sortVal='Length',ascend=False):
     # streaks must be counted in game order; the players page may have sorted the games by another column first
-    dfGStats=dfGStats.query('date>"10/1/2002"').sort_values('date', kind='stable')
+    # full game-by-game lineups start in 1961-62; before that only some of the scoreless games are known
+    dfGStats=dfGStats.query('date>"10/1/1961"').sort_values('date', kind='stable')
     if(sortVal=="Length"):
       ascend^=True
     # number every player's streaks in one pass (no per-player loop):
@@ -3413,8 +3425,8 @@ def getStreaks(dfGStats,stat='pts',minStr=3,sortVal='Length',ascend=False):
     bounds=bounds.loc[topStreaks.index]
     dfOut=pd.DataFrame({'Name': bounds.index.get_level_values(0),
                         'Length': bounds['length'].to_numpy(),
-                        'Start': pd.to_datetime(bounds['first'].dt.strftime("%m/%d/%y"), format="%m/%d/%y").to_numpy(),
-                        'End': pd.to_datetime(bounds['last'].dt.strftime("%m/%d/%y"), format="%m/%d/%y").to_numpy()})
+                        'Start': bounds['first'].dt.normalize().to_numpy(),
+                        'End': bounds['last'].dt.normalize().to_numpy()})
     if (dfOut['Length']==1).any():
         dfOut['End']=dfOut['End'].astype(object)
         dfOut.loc[dfOut['Length']==1,'End']=''
