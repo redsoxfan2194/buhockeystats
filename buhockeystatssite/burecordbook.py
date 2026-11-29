@@ -4075,6 +4075,12 @@ def updateGoalTimes(gender):
                       opp=team1
                   prevGD=scoreDict[team]-scoreDict[opp]
                   scoreDict[team]+=1
+                  if "Wang" in goal:
+                    goal="Haoxi Wang"
+                  elif "Wang" in a1:
+                    a1 = "Haoxi Wang"
+                  elif "Wang" in a2:
+                    a2 = "Haoxi Wang"
                   goalDict={'date':url,'team':team,'opp':opp,'type':type,'goalscorer':goal,'primary':a1,'secondary':a2,'time':time,'period':period,'tScore':scoreDict[team],'oScore':scoreDict[opp],'prevGD':prevGD}
                   goalList.append(goalDict)
   if not goalList:
