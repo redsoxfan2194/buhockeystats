@@ -228,8 +228,8 @@
 03/05/1931,Brae Burn,Carl Clem,F,,1,0,1,1930-31
 03/05/1931,Brae Burn,Paul Bergholtz,F,,1,0,1,1930-31
 03/05/1931,Brae Burn,Leo Baron,F,,1,0,1,1930-31
-12/14/1931,Brown,Carl Clem,F,,1,0,1,1930-31
-12/14/1931,Brown,Arthur Wilson,F,,1,0,1,1930-31
+12/14/1931,Brown,Carl Clem,F,,1,0,1,1931-32
+12/14/1931,Brown,Arthur Wilson,F,,1,0,1,1931-32
 12/14/1931,Brown,Richard French,F,,1,0,1,1931-32
 12/14/1931,Brown,Walter Bender,F,JR,0,1,1,1931-32
 12/18/1931,MIT,Carl Clem,F,,1,0,1,1931-32

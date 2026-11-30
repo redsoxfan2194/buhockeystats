@@ -3379,8 +3379,8 @@ def getBeanpotStats(dfBean, query):
 def getMaxStreak(dfGStats,name,stat):
     '''Longest run of consecutive games with the stat for one player, e.g. "7 games (01/05/2024 - 02/02/2024)".'''
     dfRes=dfGStats[dfGStats['name']==name]
-    # full game-by-game lineups start in 1961-62 (same as getStreaks); count the games in order
-    dfRes=dfRes[dfRes['date']>pd.Timestamp("10/1/1961")].sort_values('date', kind='stable')
+    # count the games in order
+    dfRes=dfRes.sort_values('date', kind='stable')
     if(dfRes.empty):
       return 'N/A'
     isStat=dfRes[stat]>=1
@@ -3410,10 +3410,8 @@ def getFirstN(dfGStats, stat, n, bySeason):
     # a gap of 2+ years starts a new career, so players with the same name stay apart
     df['career'] = (df.groupby('name')['date'].diff() > pd.Timedelta(days=730)).groupby(df['name']).cumsum()
     df['running'] = df.groupby(keys)[stat].cumsum()
-    first = df.groupby(keys)['date'].transform('min')
     total = df.groupby(keys)['running'].transform('max')
-    # full game-by-game lineups start in 1961-62 (same as getStreaks)
-    df = df[(first > pd.Timestamp("10/1/1961")) & (total >= n) & (df['running'] - df[stat] < n)]
+    df = df[(total >= n) & (df['running'] - df[stat] < n)]
     dfRes = df.groupby(keys, as_index=False).agg(gp=('gp', 'sum'), goals=('goals', 'sum'),
                                                  assists=('assists', 'sum'), pts=('pts', 'sum'),
                                                  Start=('date', 'min'), End=('date', 'max'))
@@ -3427,8 +3425,7 @@ def getFirstN(dfGStats, stat, n, bySeason):
 
 def getStreaks(dfGStats,stat='pts',minStr=3,sortVal='Length',ascend=False):
     # streaks must be counted in game order; the players page may have sorted the games by another column first
-    # full game-by-game lineups start in 1961-62; before that only some of the scoreless games are known
-    dfGStats=dfGStats.query('date>"10/1/1961"').sort_values('date', kind='stable')
+    dfGStats=dfGStats.sort_values('date', kind='stable')
     if(sortVal=="Length"):
       ascend^=True
     # number every player's streaks in one pass (no per-player loop):
