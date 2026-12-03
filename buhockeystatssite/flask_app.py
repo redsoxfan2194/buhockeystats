@@ -1921,6 +1921,13 @@ def jacksBoxes():
           row = int(data.get('row'))
           col = int(data.get('col'))
 
+          # the page is for an earlier game (left open past the 6am switch); don't count the guess
+          if data.get('gameNumber') is not None and str(data.get('gameNumber')) != str(gameNumber):
+              return jsonify({"valid": False, "player": player, "stale": True})
+          # already in another box; the page should have blocked it, so don't count it twice
+          if player in (data.get('grid') or []):
+              return jsonify({"valid": False, "player": player, "used": True})
+
           possibleAnswers = dfPlayers.loc[dfPlayers['name'].isin(dfGrid.iloc[row][col].split(','))]['pName'].tolist()
           valid = player in possibleAnswers
           
@@ -2850,7 +2857,10 @@ def getJacksBoxesOverallStats(dfResults, latestGameNum):
     dfPlayers = dfGrid[dfGrid['player'].notna()].copy()
 
     gameCounts = (dfResults['gameNumber'].value_counts().sort_index())
-    gameCountData = [{'gameNumber': str(gameNumber), 'count': int(count)} for gameNumber, count in gameCounts.items()]
+    # 7-game (one week) rolling average of games played
+    rollingCounts = gameCounts.rolling(7, min_periods=1).mean().round(1)
+    gameCountData = [{'gameNumber': str(gameNumber), 'count': int(count), 'rolling': float(rollingCounts[gameNumber])}
+                     for gameNumber, count in gameCounts.items()]
 
     averageScores = dfResults.groupby('gameNumber')['score'].mean().sort_index().round(2)
 
@@ -2866,7 +2876,9 @@ def getJacksBoxesOverallStats(dfResults, latestGameNum):
     dfResults['timestamp'] = pd.to_datetime(dfResults['timestamp'],utc=True).dt.tz_convert('America/New_York')
 
     hourCounts = (dfResults['timestamp'].dt.hour.value_counts().sort_index())
-    timestampData = [{'hour': f'{hour % 12 or 12} {"AM" if hour < 12 else "PM"}', 'count': int(hourCounts.get(hour, 0))} for hour in range(24)]
+    totalGames = max(len(dfResults), 1)
+    timestampData = [{'hour': f'{hour % 12 or 12} {"AM" if hour < 12 else "PM"}', 'count': int(hourCounts.get(hour, 0)),
+                      'pct': float(round(hourCounts.get(hour, 0) / totalGames * 100, 1))} for hour in range(24)]
     playerUsage = dfPlayers.groupby('player').agg(count=('player', 'size'), firstGameNumber=('gameNumber', 'min')).sort_values(['count', 'firstGameNumber', 'player'], ascending=[False, True, True])
 
     playerRows = []

@@ -19,6 +19,7 @@ document.addEventListener("DOMContentLoaded", () => {
     setupPlayerBoxes();
     setupButtons();
     setupEscapeKey();
+    setupOtherTabs();
     getSavedStats();
     restoreGame();
 
@@ -31,14 +32,36 @@ document.addEventListener("DOMContentLoaded", () => {
     
 });
 
-function saveGame() 
+function currentGrid()
 {
-    const grid = [...document.querySelectorAll(".player-box")]
+    return [...document.querySelectorAll(".player-box")]
         .map(box =>
             box.classList.contains("filled")
                 ? box.textContent
                 : null
         );
+}
+
+// Another tab saved this game: reload so this tab has the same boxes,
+// instead of overwriting them with its own older copy
+function setupOtherTabs()
+{
+    window.addEventListener("storage", event => {
+        if (event.key === "jacksBoxesGrid" && localStorage.getItem("jacksBoxesPlayed") == gameNumber)
+        {
+            location.reload();
+        }
+    });
+}
+
+function saveGame() 
+{
+    // a page left open from an earlier game must not overwrite the current game's progress
+    if (Number(localStorage.getItem("jacksBoxesPlayed")) > gameNumber)
+    {
+        return;
+    }
+    const grid = currentGrid();
 
     localStorage.setItem("jacksBoxesPlayed", gameNumber);
     localStorage.setItem("jacksBoxesScore", score);
@@ -49,6 +72,11 @@ function restoreGame()
 {
     if (localStorage.getItem("jacksBoxesPlayed") != gameNumber)
     {
+        // a new game: an old give up doesn't carry over (an older page leaves a newer game's alone)
+        if (Number(localStorage.getItem("jacksBoxesPlayed")) < gameNumber)
+        {
+            localStorage.removeItem("jacksBoxesGaveUp");
+        }
         return;
     }
 
@@ -397,7 +425,7 @@ async function validatePlayer(player, box)
                     },
 
                     body:
-                        JSON.stringify({player, row, col})
+                        JSON.stringify({player, row, col, gameNumber, grid: currentGrid()})
                 }
             );
 
@@ -424,6 +452,14 @@ async function validatePlayer(player, box)
         return;
     }
 
+
+    // The game changed since the page loaded, or this player is already in a box
+    // (another tab): reload to the current game instead of using up a guess
+    if (result.stale || result.used)
+    {
+        location.reload();
+        return;
+    }
 
     guessesLeft--;
     updateGuesses();
@@ -999,12 +1035,7 @@ async function transmitGrid()
 
     gridTransmitted = true;
 
-    const grid = [...document.querySelectorAll(".player-box")]
-        .map(box =>
-            box.classList.contains("filled")
-                ? box.textContent
-                : null
-        );
+    const grid = currentGrid();
 
     const timestamp = new Date().toISOString();
 
