@@ -1921,6 +1921,13 @@ def jacksBoxes():
           row = int(data.get('row'))
           col = int(data.get('col'))
 
+          # the page is for an earlier game (left open past the 6am switch); don't count the guess
+          if data.get('gameNumber') is not None and str(data.get('gameNumber')) != str(gameNumber):
+              return jsonify({"valid": False, "player": player, "stale": True})
+          # already in another box; the page should have blocked it, so don't count it twice
+          if player in (data.get('grid') or []):
+              return jsonify({"valid": False, "player": player, "used": True})
+
           possibleAnswers = dfPlayers.loc[dfPlayers['name'].isin(dfGrid.iloc[row][col].split(','))]['pName'].tolist()
           valid = player in possibleAnswers
           
