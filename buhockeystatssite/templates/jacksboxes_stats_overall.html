@@ -14,6 +14,7 @@
         <div class="usage-chart">
             <canvas id="gameCountChart"></canvas>
         </div>
+        <input type="range" id="gameCountRange" class="chart-range" min="0" step="1" hidden>
     </div>
 
     <div class="jacks-grid-card">
@@ -22,6 +23,7 @@
         <div class="usage-chart">
             <canvas id="averageScoreChart"></canvas>
         </div>
+        <input type="range" id="averageScoreRange" class="chart-range" min="0" step="1" hidden>
     </div>
 
     <div class="jacks-grid-card">
@@ -54,16 +56,57 @@ const gameCountData = {{ gameCountData | tojson }};
 const averageScoreData = {{ averageScoreData | tojson }};
 const timestampData = {{ timestampData | tojson }};
 
+// show the last CHART_WINDOW games; the slider under the chart scrolls back to earlier ones
+const CHART_WINDOW = 20;
+
+function addScrollWindow(chart, total, sliderId, onShow)
+{
+    const slider = document.getElementById(sliderId);
+    const lastStart = Math.max(total - CHART_WINDOW, 0);
+
+    function show(start)
+    {
+        chart.options.scales.x.min = start;
+        chart.options.scales.x.max = Math.min(start + CHART_WINDOW, total) - 1;
+        if (onShow)
+        {
+            onShow(start, chart.options.scales.x.max);
+        }
+        chart.update('none');
+    }
+
+    show(lastStart);
+    if (lastStart === 0)
+    {
+        return;
+    }
+    slider.max = lastStart;
+    slider.value = lastStart;
+    slider.hidden = false;
+    slider.addEventListener('input', () => show(parseInt(slider.value, 10)));
+}
+
 
 // GAME COUNT
 
-new Chart(document.getElementById('gameCountChart'), {
+const gameCountChart = new Chart(document.getElementById('gameCountChart'), {
     type: 'bar',
 
     data: {
         labels: gameCountData.map(d => d.gameNumber),
 
         datasets: [{
+            type: 'line',
+            label: '7-Game Rolling Average',
+            data: gameCountData.map(d => d.rolling),
+            borderColor: '#bbbbbb',
+            backgroundColor: '#bbbbbb',
+            borderWidth: 2,
+            borderDash: [6, 4],
+            pointRadius: 0,
+            pointHoverRadius: 4,
+            tension: 0.3
+        }, {
             label: 'Games',
             data: gameCountData.map(d => d.count),
             backgroundColor: '#cc0000',
@@ -75,13 +118,20 @@ new Chart(document.getElementById('gameCountChart'), {
         responsive: true,
         maintainAspectRatio: false,
 
+        // hovering a game shows its count and the rolling average together
+        interaction: {
+            mode: 'index',
+            intersect: false
+        },
+
         plugins: {
             legend: {
-                display: false
+                display: true
             }
         },
 
         scales: {
+            x: {},
             y: {
                 beginAtZero: true,
                 ticks: {
@@ -93,9 +143,13 @@ new Chart(document.getElementById('gameCountChart'), {
 });
 
 
-// AVERAGE SCORE
+addScrollWindow(gameCountChart, gameCountData.length, 'gameCountRange');
 
-new Chart(document.getElementById('averageScoreChart'), {
+
+// AVERAGE SCORE
+const avgScores = averageScoreData.map(d => d.score);
+
+const averageScoreChart = new Chart(document.getElementById('averageScoreChart'), {
     type: 'bar',
 
     data: {
@@ -121,11 +175,21 @@ new Chart(document.getElementById('averageScoreChart'), {
         },
 
         scales: {
+            x: {},
             y: {
-                beginAtZero: true
+                ticks: {
+                    stepSize: 0.5
+                }
             }
         }
     }
+});
+
+// scale the axis to the games being shown (half a point either side of their scores) instead of 0-9
+addScrollWindow(averageScoreChart, averageScoreData.length, 'averageScoreRange', (start, end) => {
+    const shown = avgScores.slice(start, end + 1);
+    averageScoreChart.options.scales.y.min = Math.max(Math.floor(Math.min(...shown) * 2) / 2 - 0.5, 0);
+    averageScoreChart.options.scales.y.max = Math.min(Math.ceil(Math.max(...shown) * 2) / 2 + 0.5, 9);
 });
 
 
@@ -138,8 +202,8 @@ new Chart(document.getElementById('timestampChart'), {
         labels: timestampData.map(d => d.hour),
 
         datasets: [{
-            label: 'Games',
-            data: timestampData.map(d => d.count),
+            label: '% of Games',
+            data: timestampData.map(d => d.pct),
             backgroundColor: '#cc0000',
             borderColor: '#cc0000'
         }]
@@ -152,6 +216,11 @@ new Chart(document.getElementById('timestampChart'), {
         plugins: {
             legend: {
                 display: false
+            },
+            tooltip: {
+                callbacks: {
+                    label: context => `${context.parsed.y}% (${timestampData[context.dataIndex].count} games)`
+                }
             }
         },
 
@@ -159,7 +228,7 @@ new Chart(document.getElementById('timestampChart'), {
             y: {
                 beginAtZero: true,
                 ticks: {
-                    precision: 0
+                    callback: value => `${value}%`
                 }
             }
         }
@@ -167,5 +236,9 @@ new Chart(document.getElementById('timestampChart'), {
 });
 
 </script>
+
+<style>
+.chart-range { width: 100%; margin-top: 8px; accent-color: #cc0000; }
+</style>
 
 {% endblock %}
