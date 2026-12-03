@@ -72,6 +72,11 @@ function restoreGame()
 {
     if (localStorage.getItem("jacksBoxesPlayed") != gameNumber)
     {
+        // a new game: an old give up doesn't carry over (an older page leaves a newer game's alone)
+        if (Number(localStorage.getItem("jacksBoxesPlayed")) < gameNumber)
+        {
+            localStorage.removeItem("jacksBoxesGaveUp");
+        }
         return;
     }
 
@@ -98,8 +103,8 @@ function restoreGame()
     updateScore();
     updateGuesses();
 
-    // Game was already finished (the give up flag holds the game number it was for)
-    if (score >= 9 || guessesLeft <= 0 || localStorage.getItem("jacksBoxesGaveUp") == gameNumber)
+    // Game was already finished
+    if (score >= 9 || guessesLeft <= 0 || localStorage.getItem("jacksBoxesGaveUp"))
     {
         disableGame();
         showGameOver();
@@ -971,7 +976,7 @@ function handleGiveUp()
       if (confirm("Are you sure you want to Give Up?") == true)
       {
         gaveUp = true;
-        localStorage.setItem("jacksBoxesGaveUp", gameNumber);
+        localStorage.setItem("jacksBoxesGaveUp", "true");
         endGame();
       }
 }
