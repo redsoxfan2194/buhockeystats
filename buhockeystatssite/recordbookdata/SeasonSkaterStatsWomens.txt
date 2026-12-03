@@ -505,7 +505,7 @@
 2	Peyton Blaney	D	SR	13	1	1	2	1/2	2026-27
 6	Kate Meinert	D	JR	16	0	1	1	0/0	2026-27
 7	Kylie Hollingsworth	F	FR	16	2	1	3	2/7	2026-27
-8	Lola Reid	F	JR	15	1	1	2	2/4	2026-27
+8	Lola Reid	F	JR	16	1	1	2	2/4	2026-27
 9	Mia Vergilii	F	SO	12	0	0	0	1/2	2026-27
 10	Tessa Demain	D	JR	12	0	1	1	3/6	2026-27
 11	Lexie Bertelsen	F	SO	16	2	5	7	2/4	2026-27
