@@ -302,7 +302,6 @@ def goalTimesTable(formData):
                    isAscending=formData['isAscending'])
 
 
-# extra choices in the Country and State dropdowns (sorted in with the rest)
 NORTH_AMERICA = ["United States", "Canada"]
 COUNTRY_GROUPS = {
     'North America': lambda df: df['country'].isin(NORTH_AMERICA),
@@ -312,7 +311,7 @@ COUNTRY_GROUPS = {
                                                'Slovakia', 'Latvia', 'Sweden', 'Russia', 'Norway',
                                                'Czechia', 'Switzerland']),
 }
-# the NHL draft data has 3-letter country codes; names here so COUNTRY_GROUPS works there too
+
 DRAFT_COUNTRY_NAMES = {'USA': 'United States', 'CAN': 'Canada', 'FIN': 'Finland', 'SWE': 'Sweden', 'NOR': 'Norway',
                        'DEU': 'Germany', 'SVK': 'Slovakia', 'LVA': 'Latvia', 'RUS': 'Russia', 'FRA': 'France',
                        'NLD': 'Netherlands', 'ITA': 'Italy', 'CZE': 'Czechia', 'CHE': 'Switzerland',
@@ -390,10 +389,7 @@ def players():
                 if formData['position'] == 'skater':
                     gameStats = burb.dfGameStatsMens
                     if formData['type'] == 'streak' or formData['group'] in ['splits', 'firstseason', 'firstcareer']:
-                        # add the scoreless games before 2002-03 so older streaks end where they should
                         gameStats = pd.concat([gameStats, burb.getEmptyGameStats()])
-                        # a few players are in both files for the same game; keep the row with their points
-                        gameStats = gameStats[~(gameStats.duplicated(['date','name'], keep=False) & (gameStats['pts'] == 0))]
                     dfStat = pd.merge(gameStats,burb.dfGames[['date','location','arena','tourney']],on='date')
                 elif formData['position'] == 'goalie':
                     dfStat = pd.merge(burb.dfGameStatsGoalieMens,burb.dfGames[['date','location','arena','tourney']],on='date')
