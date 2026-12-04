@@ -1707,7 +1707,7 @@ def prostats():
                         season_values=seasList)
     dfStat = dfStat.rename(columns={'seasonType':'type'})     
     return render_template(
-    'prostats.html',statTable=formatStats(dfStat),team_values=teamList,season_values=seasList,titletag=' - Pro Stats')
+    'prostats.html',statTable=formatStats(dfStat),teams_values=teamList,season_values=seasList,titletag=' - Pro Stats')
 
 @app.route('/pwhlteammates')
 def pwhlteammates():

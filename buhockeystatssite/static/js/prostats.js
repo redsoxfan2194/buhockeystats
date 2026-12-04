@@ -325,18 +325,6 @@ function submitForm(reset = "false") {
                 document.getElementById("pensDiv").hidden = false;
                 document.getElementById("pimDiv").hidden = false;
             }                
-
-            const selectTeamElement   = $("#team");
-                $.each(response.teams_values, function (index, item) {
-                    selectTeamElement.append(
-                        $("<option>", {
-                            value: item,
-                            text: item,
-                        })
-                    );
-                });
-
-                
         },
         error: function (xhr, status, error) {
             console.error("Error:", error);
