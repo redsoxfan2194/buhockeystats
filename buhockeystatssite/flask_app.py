@@ -302,6 +302,27 @@ def goalTimesTable(formData):
                    isAscending=formData['isAscending'])
 
 
+# extra choices in the Country and State dropdowns (sorted in with the rest)
+NORTH_AMERICA = ["United States", "Canada"]
+COUNTRY_GROUPS = {
+    'North America': lambda df: df['country'].isin(NORTH_AMERICA),
+    'Non-North America': lambda df: df['country'].notnull() & ~df['country'].isin(NORTH_AMERICA),
+    'Scandinavia': lambda df: df['country'].isin(["Sweden", "Finland", "Norway"]),
+    'Europe': lambda df: df['country'].isin(['France', 'Netherlands', 'Italy', 'Finland', 'Germany',
+                                               'Slovakia', 'Latvia', 'Sweden', 'Russia', 'Norway',
+                                               'Czechia', 'Switzerland']),
+}
+# the NHL draft data has 3-letter country codes; names here so COUNTRY_GROUPS works there too
+DRAFT_COUNTRY_NAMES = {'USA': 'United States', 'CAN': 'Canada', 'FIN': 'Finland', 'SWE': 'Sweden', 'NOR': 'Norway',
+                       'DEU': 'Germany', 'SVK': 'Slovakia', 'LVA': 'Latvia', 'RUS': 'Russia', 'FRA': 'France',
+                       'NLD': 'Netherlands', 'ITA': 'Italy', 'CZE': 'Czechia', 'CHE': 'Switzerland',
+                       'CHN': 'China', 'KOR': 'South Korea'}
+STATE_GROUPS = {
+    'New England': lambda df: df['state'].isin(["Massachusetts", "Maine", "Connecticut", "Rhode Island",
+                                                  "Vermont", "New Hampshire"]),
+}
+
+
 @app.route('/players', methods=['POST', 'GET'])
 def players():
     ''' Loads BU Hockey Stats Players page
@@ -337,8 +358,8 @@ def players():
             if (formData['showBioDataStatus'] == 'true'):
               dfPlay = burb.getPlayerData('M')
               cityList = sorted(list(dfPlay.loc[dfPlay['city'].notnull()].city.unique()))
-              stateList = sorted(list(dfPlay.loc[dfPlay['state'].notnull()].state.unique()))
-              countryList = sorted(list(dfPlay.loc[dfPlay['country'].notnull()].country.unique()))
+              stateList = sorted(list(STATE_GROUPS) + list(dfPlay.loc[dfPlay['state'].notnull()].state.unique()))
+              countryList = sorted(list(COUNTRY_GROUPS) + list(dfPlay.loc[dfPlay['country'].notnull()].country.unique()))
             if (formData['showDraftDataStatus'] == 'true'):
               dfDraft = burb.getDraftData('nhl')
               dfDraft = burb.getDraftData('nhl')[['draftYear','roundNumber','pickInRound','overallPickNumber','triCode','playerName','position','countryCode']].sort_values(['draftYear','overallPickNumber'])
@@ -387,8 +408,8 @@ def players():
             if (formData['showBioDataStatus'] == 'true'):
               dfPlay = burb.getPlayerData('W')
               cityList = sorted(list(dfPlay.loc[dfPlay['city'].notnull()].city.unique()))
-              stateList = sorted(list(dfPlay.loc[dfPlay['state'].notnull()].state.unique()))
-              countryList = sorted(list(dfPlay.loc[dfPlay['country'].notnull()].country.unique()))
+              stateList = sorted(list(STATE_GROUPS) + list(dfPlay.loc[dfPlay['state'].notnull()].state.unique()))
+              countryList = sorted(list(COUNTRY_GROUPS) + list(dfPlay.loc[dfPlay['country'].notnull()].country.unique()))
             if (formData['showDraftDataStatus'] == 'true'):
               dfDraft = burb.getDraftData('pwhl')
               dfDraft.columns = dfDraft.columns.str.lower()
@@ -520,9 +541,13 @@ def players():
             dfStat = dfStat.merge(dfPlay[['name','city','state','country','season']],how='left',on=['name','season'])
           if formData['city'] != 'all':
             dfStat = dfStat[dfStat['city'] == formData['city']]
-          if formData['state'] != 'all':
+          if formData['state'] in STATE_GROUPS:
+            dfStat = dfStat[STATE_GROUPS[formData['state']](dfStat)]
+          elif formData['state'] != 'all':
             dfStat = dfStat[dfStat['state'] == formData['state']]
-          if formData['country'] != 'all':
+          if formData['country'] in COUNTRY_GROUPS:
+            dfStat = dfStat[COUNTRY_GROUPS[formData['country']](dfStat)]
+          elif formData['country'] != 'all':
             dfStat = dfStat[dfStat['country'] == formData['country']]
 
         if formData['showDraftDataStatus'] == 'true':
@@ -1501,7 +1526,11 @@ def nhldraft():
             dfRes=dfRes[dfRes['position'] == formData['pos']]
         if(formData['team']!='all'):
           dfRes=dfRes[dfRes['team'] == formData['team']]
-        if(formData['country']!='all'):
+        if(formData['country'] in COUNTRY_GROUPS):
+          # a code not in DRAFT_COUNTRY_NAMES stays as is (counted as Non-North America)
+          countryNames = dfRes['country'].map(DRAFT_COUNTRY_NAMES).fillna(dfRes['country'])
+          dfRes=dfRes[COUNTRY_GROUPS[formData['country']](dfRes.assign(country=countryNames))]
+        elif(formData['country']!='all'):
           dfRes=dfRes[dfRes['country'] == formData['country']]
         if(formData['draft']!='all'):
           dfRes=compareFilter(dfRes, 'draft', '==', formData['draft'])
@@ -1550,14 +1579,14 @@ def nhldraft():
             selected_draft = formData['draft'],
             draft_values = draftList,
             teams_values = sorted(dfDraft.team.unique()),
-            country_values = sorted(dfDraft.country.unique()),
+            country_values = sorted(list(COUNTRY_GROUPS) + list(dfDraft.country.unique())),
             draftStart = sDraft,
             draftEnd = eDraft,
             selected_startDraft =  sDraft,
             selected_endDraft =  eDraft)
             
     return render_template('nhldraft.html',
-    country_values = dfDraft.country.unique(),
+    country_values = sorted(list(COUNTRY_GROUPS) + list(dfDraft.country.unique())),
     draft_values = dfDraft.draft.unique(),
     teams_values = sorted(dfDraft.team.unique()),
     draftStart = min(dfDraft.draft),
