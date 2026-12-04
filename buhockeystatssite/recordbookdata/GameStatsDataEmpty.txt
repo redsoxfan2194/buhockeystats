@@ -6438,7 +6438,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 11/16/1963,New Brunswick,Bruce Fennie,F,SO,1,0,0,0,1963-64
 11/16/1963,New Brunswick,Dennis O'Connell,F,SO,1,0,0,0,1963-64
 11/16/1963,New Brunswick,Jack McGarry,F,,1,0,0,0,1963-64
-11/16/1963,New Brunswick,Ken Ross,F,JR,1,0,0,0,1963-64
+11/16/1963,New Brunswick,Tom Ross,D,SO,1,0,0,0,1963-64
 11/16/1963,New Brunswick,Leonard Holmes,D,,1,0,0,0,1963-64
 11/16/1963,New Brunswick,Manuel Eads,F,,1,0,0,0,1963-64
 11/16/1963,New Brunswick,Mike O'Connell,F,,1,0,0,0,1963-64
@@ -6471,7 +6471,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/07/1963,Dartmouth,Bob Sylvia,F,JR,1,0,0,0,1963-64
 12/07/1963,Dartmouth,Bruce Fennie,F,SO,1,0,0,0,1963-64
 12/07/1963,Dartmouth,Jack McGarry,F,,1,0,0,0,1963-64
-12/07/1963,Dartmouth,Ken Ross,F,JR,1,0,0,0,1963-64
+12/07/1963,Dartmouth,Tom Ross,D,SO,1,0,0,0,1963-64
 12/07/1963,Dartmouth,Leonard Holmes,D,,1,0,0,0,1963-64
 12/07/1963,Dartmouth,Manuel Eads,F,,1,0,0,0,1963-64
 12/07/1963,Dartmouth,Mike O'Connell,F,,1,0,0,0,1963-64
@@ -6497,7 +6497,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/13/1963,St. Lawrence,Dennis O'Connell,F,SO,1,0,0,0,1963-64
 12/13/1963,St. Lawrence,Jack McGarry,F,,1,0,0,0,1963-64
 12/13/1963,St. Lawrence,Jim Todaro,F,SO,1,0,0,0,1963-64
-12/13/1963,St. Lawrence,Ken Ross,F,JR,1,0,0,0,1963-64
+12/13/1963,St. Lawrence,Tom Ross,D,SO,1,0,0,0,1963-64
 12/13/1963,St. Lawrence,Leonard Holmes,D,,1,0,0,0,1963-64
 12/13/1963,St. Lawrence,Lyman Carter,F,,1,0,0,0,1963-64
 12/13/1963,St. Lawrence,Manuel Eads,F,,1,0,0,0,1963-64
@@ -6513,7 +6513,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/20/1963,Minnesota,Bruce Fennie,F,SO,1,0,0,0,1963-64
 12/20/1963,Minnesota,Dennis O'Connell,F,SO,1,0,0,0,1963-64
 12/20/1963,Minnesota,Jack McGarry,F,,1,0,0,0,1963-64
-12/20/1963,Minnesota,Ken Ross,F,JR,1,0,0,0,1963-64
+12/20/1963,Minnesota,Tom Ross,D,SO,1,0,0,0,1963-64
 12/20/1963,Minnesota,Leonard Holmes,D,,1,0,0,0,1963-64
 12/20/1963,Minnesota,Lyman Carter,F,,1,0,0,0,1963-64
 12/20/1963,Minnesota,Manuel Eads,F,,1,0,0,0,1963-64
@@ -6528,7 +6528,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/30/1963,Northeastern,Dennis O'Connell,F,SO,1,0,0,0,1963-64
 12/30/1963,Northeastern,Jack McGarry,F,,1,0,0,0,1963-64
 12/30/1963,Northeastern,Jim Todaro,F,SO,1,0,0,0,1963-64
-12/30/1963,Northeastern,Ken Ross,F,JR,1,0,0,0,1963-64
+12/30/1963,Northeastern,Tom Ross,D,SO,1,0,0,0,1963-64
 12/30/1963,Northeastern,Leonard Holmes,D,,1,0,0,0,1963-64
 12/30/1963,Northeastern,Lyman Carter,F,,1,0,0,0,1963-64
 12/30/1963,Northeastern,Manuel Eads,F,,1,0,0,0,1963-64
@@ -6543,7 +6543,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/03/1964,Harvard,Bruce Fennie,F,SO,1,0,0,0,1963-64
 01/03/1964,Harvard,Jack McGarry,F,,1,0,0,0,1963-64
 01/03/1964,Harvard,Jim Todaro,F,SO,1,0,0,0,1963-64
-01/03/1964,Harvard,Ken Ross,F,JR,1,0,0,0,1963-64
+01/03/1964,Harvard,Tom Ross,D,SO,1,0,0,0,1963-64
 01/03/1964,Harvard,Leonard Holmes,D,,1,0,0,0,1963-64
 01/03/1964,Harvard,Lyman Carter,F,,1,0,0,0,1963-64
 01/03/1964,Harvard,Manuel Eads,F,,1,0,0,0,1963-64
@@ -6557,7 +6557,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/08/1964,Northeastern,Bruce Fennie,F,SO,1,0,0,0,1963-64
 01/08/1964,Northeastern,Jack McGarry,F,,1,0,0,0,1963-64
 01/08/1964,Northeastern,Jim Todaro,F,SO,1,0,0,0,1963-64
-01/08/1964,Northeastern,Ken Ross,F,JR,1,0,0,0,1963-64
+01/08/1964,Northeastern,Tom Ross,D,SO,1,0,0,0,1963-64
 01/08/1964,Northeastern,Leonard Holmes,D,,1,0,0,0,1963-64
 01/08/1964,Northeastern,Lyman Carter,F,,1,0,0,0,1963-64
 01/08/1964,Northeastern,Manuel Eads,F,,1,0,0,0,1963-64
@@ -6571,7 +6571,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/11/1964,Boston College,Bob Martell,F,JR,1,0,0,0,1963-64
 01/11/1964,Boston College,Jack McGarry,F,,1,0,0,0,1963-64
 01/11/1964,Boston College,Jim Todaro,F,SO,1,0,0,0,1963-64
-01/11/1964,Boston College,Ken Ross,F,JR,1,0,0,0,1963-64
+01/11/1964,Boston College,Tom Ross,D,SO,1,0,0,0,1963-64
 01/11/1964,Boston College,Leonard Holmes,D,,1,0,0,0,1963-64
 01/11/1964,Boston College,Manuel Eads,F,,1,0,0,0,1963-64
 01/11/1964,Boston College,Mike O'Connell,F,,1,0,0,0,1963-64
@@ -6587,7 +6587,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/25/1964,BU Alumni,Dennis O'Connell,F,SO,1,0,0,0,1963-64
 01/25/1964,BU Alumni,Jack McGarry,F,,1,0,0,0,1963-64
 01/25/1964,BU Alumni,Jim Todaro,F,SO,1,0,0,0,1963-64
-01/25/1964,BU Alumni,Ken Ross,F,JR,1,0,0,0,1963-64
+01/25/1964,BU Alumni,Tom Ross,D,SO,1,0,0,0,1963-64
 01/25/1964,BU Alumni,Leonard Holmes,D,,1,0,0,0,1963-64
 01/25/1964,BU Alumni,Lyman Carter,F,,1,0,0,0,1963-64
 01/25/1964,BU Alumni,Manuel Eads,F,,1,0,0,0,1963-64
@@ -6600,7 +6600,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/29/1964,Colby,Dennis O'Connell,F,SO,1,0,0,0,1963-64
 01/29/1964,Colby,Jack McGarry,F,,1,0,0,0,1963-64
 01/29/1964,Colby,Jim Todaro,F,SO,1,0,0,0,1963-64
-01/29/1964,Colby,Ken Ross,F,JR,1,0,0,0,1963-64
+01/29/1964,Colby,Tom Ross,D,SO,1,0,0,0,1963-64
 01/29/1964,Colby,Leonard Holmes,D,,1,0,0,0,1963-64
 01/29/1964,Colby,Manuel Eads,F,,1,0,0,0,1963-64
 01/29/1964,Colby,Mike O'Connell,F,,1,0,0,0,1963-64
@@ -6624,7 +6624,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/03/1964,Harvard,Dennis O'Connell,F,SO,1,0,0,0,1963-64
 02/03/1964,Harvard,Jack McGarry,F,,1,0,0,0,1963-64
 02/03/1964,Harvard,Jim Todaro,F,SO,1,0,0,0,1963-64
-02/03/1964,Harvard,Ken Ross,F,JR,1,0,0,0,1963-64
+02/03/1964,Harvard,Tom Ross,D,SO,1,0,0,0,1963-64
 02/03/1964,Harvard,Leonard Holmes,D,,1,0,0,0,1963-64
 02/03/1964,Harvard,Manuel Eads,F,,1,0,0,0,1963-64
 02/03/1964,Harvard,Mike O'Connell,F,,1,0,0,0,1963-64
@@ -6636,7 +6636,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/10/1964,Boston College,Dennis O'Connell,F,SO,1,0,0,0,1963-64
 02/10/1964,Boston College,Jack McGarry,F,,1,0,0,0,1963-64
 02/10/1964,Boston College,Jim Todaro,F,SO,1,0,0,0,1963-64
-02/10/1964,Boston College,Ken Ross,F,JR,1,0,0,0,1963-64
+02/10/1964,Boston College,Tom Ross,D,SO,1,0,0,0,1963-64
 02/10/1964,Boston College,Leonard Holmes,D,,1,0,0,0,1963-64
 02/10/1964,Boston College,Lyman Carter,F,,1,0,0,0,1963-64
 02/10/1964,Boston College,Manuel Eads,F,,1,0,0,0,1963-64
@@ -6651,7 +6651,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/12/1964,Providence,Bob McCabe,F,SR,1,0,0,0,1963-64
 02/12/1964,Providence,Bob Sylvia,F,JR,1,0,0,0,1963-64
 02/12/1964,Providence,Jack McGarry,F,,1,0,0,0,1963-64
-02/12/1964,Providence,Ken Ross,F,JR,1,0,0,0,1963-64
+02/12/1964,Providence,Tom Ross,D,SO,1,0,0,0,1963-64
 02/12/1964,Providence,Leonard Holmes,D,,1,0,0,0,1963-64
 02/12/1964,Providence,Manuel Eads,F,,1,0,0,0,1963-64
 02/12/1964,Providence,Mike O'Connell,F,,1,0,0,0,1963-64
@@ -6667,7 +6667,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/14/1964,Army,Bob Sylvia,F,JR,1,0,0,0,1963-64
 02/14/1964,Army,Dennis O'Connell,F,SO,1,0,0,0,1963-64
 02/14/1964,Army,Jack McGarry,F,,1,0,0,0,1963-64
-02/14/1964,Army,Ken Ross,F,JR,1,0,0,0,1963-64
+02/14/1964,Army,Tom Ross,D,SO,1,0,0,0,1963-64
 02/14/1964,Army,Leonard Holmes,D,,1,0,0,0,1963-64
 02/14/1964,Army,Lyman Carter,F,,1,0,0,0,1963-64
 02/14/1964,Army,Manuel Eads,F,,1,0,0,0,1963-64
@@ -6683,7 +6683,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/21/1964,Clarkson,Dennis O'Connell,F,SO,1,0,0,0,1963-64
 02/21/1964,Clarkson,Jack McGarry,F,,1,0,0,0,1963-64
 02/21/1964,Clarkson,Jim Todaro,F,SO,1,0,0,0,1963-64
-02/21/1964,Clarkson,Ken Ross,F,JR,1,0,0,0,1963-64
+02/21/1964,Clarkson,Tom Ross,D,SO,1,0,0,0,1963-64
 02/21/1964,Clarkson,Leonard Holmes,D,,1,0,0,0,1963-64
 02/21/1964,Clarkson,Lyman Carter,F,,1,0,0,0,1963-64
 02/21/1964,Clarkson,Manuel Eads,F,,1,0,0,0,1963-64
@@ -6699,7 +6699,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/22/1964,St. Lawrence,Dennis O'Connell,F,SO,1,0,0,0,1963-64
 02/22/1964,St. Lawrence,Jack McGarry,F,,1,0,0,0,1963-64
 02/22/1964,St. Lawrence,Jim Todaro,F,SO,1,0,0,0,1963-64
-02/22/1964,St. Lawrence,Ken Ross,F,JR,1,0,0,0,1963-64
+02/22/1964,St. Lawrence,Tom Ross,D,SO,1,0,0,0,1963-64
 02/22/1964,St. Lawrence,Leonard Holmes,D,,1,0,0,0,1963-64
 02/22/1964,St. Lawrence,Lyman Carter,F,,1,0,0,0,1963-64
 02/22/1964,St. Lawrence,Manuel Eads,F,,1,0,0,0,1963-64
@@ -6716,7 +6716,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/26/1964,Boston College,Bob Sylvia,F,JR,1,0,0,0,1963-64
 02/26/1964,Boston College,Jack McGarry,F,,1,0,0,0,1963-64
 02/26/1964,Boston College,Jim Todaro,F,SO,1,0,0,0,1963-64
-02/26/1964,Boston College,Ken Ross,F,JR,1,0,0,0,1963-64
+02/26/1964,Boston College,Tom Ross,D,SO,1,0,0,0,1963-64
 02/26/1964,Boston College,Leonard Holmes,D,,1,0,0,0,1963-64
 02/26/1964,Boston College,Lyman Carter,F,,1,0,0,0,1963-64
 02/26/1964,Boston College,Manuel Eads,F,,1,0,0,0,1963-64
@@ -6747,7 +6747,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/04/1964,Providence,Dennis O'Connell,F,SO,1,0,0,0,1963-64
 03/04/1964,Providence,Jack McGarry,F,,1,0,0,0,1963-64
 03/04/1964,Providence,Jim Todaro,F,SO,1,0,0,0,1963-64
-03/04/1964,Providence,Ken Ross,F,JR,1,0,0,0,1963-64
+03/04/1964,Providence,Tom Ross,D,SO,1,0,0,0,1963-64
 03/04/1964,Providence,Leonard Holmes,D,,1,0,0,0,1963-64
 03/04/1964,Providence,Lyman Carter,F,,1,0,0,0,1963-64
 03/04/1964,Providence,Manuel Eads,F,,1,0,0,0,1963-64
@@ -7639,7 +7639,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 11/25/1966,New Brunswick,Dick Valle,D,,1,0,0,0,1966-67
 11/25/1966,New Brunswick,Donald Lumley,D,SR,1,0,0,0,1966-67
 11/25/1966,New Brunswick,Eddie Wright,F,SO,1,0,0,0,1966-67
-11/25/1966,New Brunswick,James Dakin,D,,1,0,0,0,1966-67
+11/25/1966,New Brunswick,Jim Dakin,D,,1,0,0,0,1966-67
 11/25/1966,New Brunswick,Jim Dakin,D,SO,1,0,0,0,1966-67
 11/25/1966,New Brunswick,Jim Wood,F,SR,1,0,0,0,1966-67
 11/25/1966,New Brunswick,John Cooke,F,JR,1,0,0,0,1966-67
@@ -7664,7 +7664,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 11/30/1966,Rensselaer,Dick Valle,D,,1,0,0,0,1966-67
 11/30/1966,Rensselaer,Donald Lumley,D,SR,1,0,0,0,1966-67
 11/30/1966,Rensselaer,Eddie Wright,F,SO,1,0,0,0,1966-67
-11/30/1966,Rensselaer,James Dakin,D,,1,0,0,0,1966-67
+11/30/1966,Rensselaer,Jim Dakin,D,,1,0,0,0,1966-67
 11/30/1966,Rensselaer,Jim Dakin,D,SO,1,0,0,0,1966-67
 11/30/1966,Rensselaer,Jim Quinn,F,SR,1,0,0,0,1966-67
 11/30/1966,Rensselaer,John Cooke,F,JR,1,0,0,0,1966-67
@@ -7677,7 +7677,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/03/1966,Boston College,Eddie Wright,F,SO,1,0,0,0,1966-67
 12/03/1966,Boston College,Fred Bassi,F,SR,1,0,0,0,1966-67
 12/03/1966,Boston College,Jack Parker,F,JR,1,0,0,0,1966-67
-12/03/1966,Boston College,James Dakin,D,,1,0,0,0,1966-67
+12/03/1966,Boston College,Jim Dakin,D,,1,0,0,0,1966-67
 12/03/1966,Boston College,Jim Dakin,D,SO,1,0,0,0,1966-67
 12/03/1966,Boston College,Jim Quinn,F,SR,1,0,0,0,1966-67
 12/03/1966,Boston College,Jim Wood,F,SR,1,0,0,0,1966-67
@@ -7692,7 +7692,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/06/1966,Providence,Eddie Wright,F,SO,1,0,0,0,1966-67
 12/06/1966,Providence,Fred Bassi,F,SR,1,0,0,0,1966-67
 12/06/1966,Providence,Jack Parker,F,JR,1,0,0,0,1966-67
-12/06/1966,Providence,James Dakin,D,,1,0,0,0,1966-67
+12/06/1966,Providence,Jim Dakin,D,,1,0,0,0,1966-67
 12/06/1966,Providence,Jim Dakin,D,SO,1,0,0,0,1966-67
 12/06/1966,Providence,John Cooke,F,JR,1,0,0,0,1966-67
 12/06/1966,Providence,John Crawley,F,JR,1,0,0,0,1966-67
@@ -7707,7 +7707,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/10/1966,Eastern Nationals,Eddie Wright,F,SO,1,0,0,0,1966-67
 12/10/1966,Eastern Nationals,Herb Wakabayashi,F,SO,1,0,0,0,1966-67
 12/10/1966,Eastern Nationals,Jack Parker,F,JR,1,0,0,0,1966-67
-12/10/1966,Eastern Nationals,James Dakin,D,,1,0,0,0,1966-67
+12/10/1966,Eastern Nationals,Jim Dakin,D,,1,0,0,0,1966-67
 12/10/1966,Eastern Nationals,Jim Dakin,D,SO,1,0,0,0,1966-67
 12/10/1966,Eastern Nationals,Jim Wood,F,SR,1,0,0,0,1966-67
 12/10/1966,Eastern Nationals,John Cooke,F,JR,1,0,0,0,1966-67
@@ -7721,7 +7721,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/13/1966,Boston College,Dick Valle,D,,1,0,0,0,1966-67
 12/13/1966,Boston College,Donald Lumley,D,SR,1,0,0,0,1966-67
 12/13/1966,Boston College,Eddie Wright,F,SO,1,0,0,0,1966-67
-12/13/1966,Boston College,James Dakin,D,,1,0,0,0,1966-67
+12/13/1966,Boston College,Jim Dakin,D,,1,0,0,0,1966-67
 12/13/1966,Boston College,Jim Dakin,D,SO,1,0,0,0,1966-67
 12/13/1966,Boston College,Jim Wood,F,SR,1,0,0,0,1966-67
 12/13/1966,Boston College,John Cooke,F,JR,1,0,0,0,1966-67
@@ -7734,7 +7734,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/17/1966,Princeton,Donald Lumley,D,SR,1,0,0,0,1966-67
 12/17/1966,Princeton,Eddie Wright,F,SO,1,0,0,0,1966-67
 12/17/1966,Princeton,Jack Parker,F,JR,1,0,0,0,1966-67
-12/17/1966,Princeton,James Dakin,D,,1,0,0,0,1966-67
+12/17/1966,Princeton,Jim Dakin,D,,1,0,0,0,1966-67
 12/17/1966,Princeton,Jim Dakin,D,SO,1,0,0,0,1966-67
 12/17/1966,Princeton,Jim Wood,F,SR,1,0,0,0,1966-67
 12/17/1966,Princeton,John Cooke,F,JR,1,0,0,0,1966-67
@@ -7746,7 +7746,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/19/1966,Minnesota,Eddie Wright,F,SO,1,0,0,0,1966-67
 12/19/1966,Minnesota,Fred Bassi,F,SR,1,0,0,0,1966-67
 12/19/1966,Minnesota,Jack Parker,F,JR,1,0,0,0,1966-67
-12/19/1966,Minnesota,James Dakin,D,,1,0,0,0,1966-67
+12/19/1966,Minnesota,Jim Dakin,D,,1,0,0,0,1966-67
 12/19/1966,Minnesota,Jim Dakin,D,SO,1,0,0,0,1966-67
 12/19/1966,Minnesota,Jim Wood,F,SR,1,0,0,0,1966-67
 12/19/1966,Minnesota,John Cooke,F,JR,1,0,0,0,1966-67
@@ -7761,7 +7761,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/20/1966,Clarkson,Eddie Wright,F,SO,1,0,0,0,1966-67
 12/20/1966,Clarkson,Fred Bassi,F,SR,1,0,0,0,1966-67
 12/20/1966,Clarkson,Jack Parker,F,JR,1,0,0,0,1966-67
-12/20/1966,Clarkson,James Dakin,D,,1,0,0,0,1966-67
+12/20/1966,Clarkson,Jim Dakin,D,,1,0,0,0,1966-67
 12/20/1966,Clarkson,Jim Dakin,D,SO,1,0,0,0,1966-67
 12/20/1966,Clarkson,Jim Quinn,F,SR,1,0,0,0,1966-67
 12/20/1966,Clarkson,Jim Wood,F,SR,1,0,0,0,1966-67
@@ -7776,7 +7776,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/28/1966,Harvard,Donald Lumley,D,SR,1,0,0,0,1966-67
 12/28/1966,Harvard,Eddie Wright,F,SO,1,0,0,0,1966-67
 12/28/1966,Harvard,Jack Parker,F,JR,1,0,0,0,1966-67
-12/28/1966,Harvard,James Dakin,D,,1,0,0,0,1966-67
+12/28/1966,Harvard,Jim Dakin,D,,1,0,0,0,1966-67
 12/28/1966,Harvard,Jim Dakin,D,SO,1,0,0,0,1966-67
 12/28/1966,Harvard,Jim Wood,F,SR,1,0,0,0,1966-67
 12/28/1966,Harvard,John Cooke,F,JR,1,0,0,0,1966-67
@@ -7788,7 +7788,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/29/1966,Northeastern,Dick Valle,D,,1,0,0,0,1966-67
 12/29/1966,Northeastern,Donald Lumley,D,SR,1,0,0,0,1966-67
 12/29/1966,Northeastern,Eddie Wright,F,SO,1,0,0,0,1966-67
-12/29/1966,Northeastern,James Dakin,D,,1,0,0,0,1966-67
+12/29/1966,Northeastern,Jim Dakin,D,,1,0,0,0,1966-67
 12/29/1966,Northeastern,Jim Dakin,D,SO,1,0,0,0,1966-67
 12/29/1966,Northeastern,Jim Wood,F,SR,1,0,0,0,1966-67
 12/29/1966,Northeastern,John Cooke,F,JR,1,0,0,0,1966-67
@@ -7803,7 +7803,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/30/1966,Cornell,Eddie Wright,F,SO,1,0,0,0,1966-67
 12/30/1966,Cornell,Herb Wakabayashi,F,SO,1,0,0,0,1966-67
 12/30/1966,Cornell,Jack Parker,F,JR,1,0,0,0,1966-67
-12/30/1966,Cornell,James Dakin,D,,1,0,0,0,1966-67
+12/30/1966,Cornell,Jim Dakin,D,,1,0,0,0,1966-67
 12/30/1966,Cornell,Jim Dakin,D,SO,1,0,0,0,1966-67
 12/30/1966,Cornell,Jim Wood,F,SR,1,0,0,0,1966-67
 12/30/1966,Cornell,John Cooke,F,JR,1,0,0,0,1966-67
@@ -7816,7 +7816,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/07/1967,Clarkson,Charlie Morgan,F,SR,1,0,0,0,1966-67
 01/07/1967,Clarkson,Dick Valle,D,,1,0,0,0,1966-67
 01/07/1967,Clarkson,Donald Lumley,D,SR,1,0,0,0,1966-67
-01/07/1967,Clarkson,James Dakin,D,,1,0,0,0,1966-67
+01/07/1967,Clarkson,Jim Dakin,D,,1,0,0,0,1966-67
 01/07/1967,Clarkson,Jim Dakin,D,SO,1,0,0,0,1966-67
 01/07/1967,Clarkson,Jim Wood,F,SR,1,0,0,0,1966-67
 01/07/1967,Clarkson,John Crawley,F,JR,1,0,0,0,1966-67
@@ -7833,7 +7833,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/27/1967,Denver,Fred Bassi,F,SR,1,0,0,0,1966-67
 01/27/1967,Denver,Herb Wakabayashi,F,SO,1,0,0,0,1966-67
 01/27/1967,Denver,Jack Parker,F,JR,1,0,0,0,1966-67
-01/27/1967,Denver,James Dakin,D,,1,0,0,0,1966-67
+01/27/1967,Denver,Jim Dakin,D,,1,0,0,0,1966-67
 01/27/1967,Denver,Jim Dakin,D,SO,1,0,0,0,1966-67
 01/27/1967,Denver,Jim Quinn,F,SR,1,0,0,0,1966-67
 01/27/1967,Denver,Jim Wood,F,SR,1,0,0,0,1966-67
@@ -7852,7 +7852,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/28/1967,Denver,Eddie Wright,F,SO,1,0,0,0,1966-67
 01/28/1967,Denver,Fred Bassi,F,SR,1,0,0,0,1966-67
 01/28/1967,Denver,Herb Wakabayashi,F,SO,1,0,0,0,1966-67
-01/28/1967,Denver,James Dakin,D,,1,0,0,0,1966-67
+01/28/1967,Denver,Jim Dakin,D,,1,0,0,0,1966-67
 01/28/1967,Denver,Jim Dakin,D,SO,1,0,0,0,1966-67
 01/28/1967,Denver,Jim Quinn,F,SR,1,0,0,0,1966-67
 01/28/1967,Denver,Jim Wood,F,SR,1,0,0,0,1966-67
@@ -7870,7 +7870,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/01/1967,Brown,Donald Lumley,D,SR,1,0,0,0,1966-67
 02/01/1967,Brown,Eddie Wright,F,SO,1,0,0,0,1966-67
 02/01/1967,Brown,Jack Parker,F,JR,1,0,0,0,1966-67
-02/01/1967,Brown,James Dakin,D,,1,0,0,0,1966-67
+02/01/1967,Brown,Jim Dakin,D,,1,0,0,0,1966-67
 02/01/1967,Brown,Jim Dakin,D,SO,1,0,0,0,1966-67
 02/01/1967,Brown,John Cooke,F,JR,1,0,0,0,1966-67
 02/01/1967,Brown,John Crawley,F,JR,1,0,0,0,1966-67
@@ -7881,7 +7881,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/04/1967,Yale,Donald Lumley,D,SR,1,0,0,0,1966-67
 02/04/1967,Yale,Eddie Wright,F,SO,1,0,0,0,1966-67
 02/04/1967,Yale,Jack Parker,F,JR,1,0,0,0,1966-67
-02/04/1967,Yale,James Dakin,D,,1,0,0,0,1966-67
+02/04/1967,Yale,Jim Dakin,D,,1,0,0,0,1966-67
 02/04/1967,Yale,Jim Dakin,D,SO,1,0,0,0,1966-67
 02/04/1967,Yale,Jim Wood,F,SR,1,0,0,0,1966-67
 02/04/1967,Yale,John Cooke,F,JR,1,0,0,0,1966-67
@@ -7897,7 +7897,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/09/1967,Harvard,Eddie Wright,F,SO,1,0,0,0,1966-67
 02/09/1967,Harvard,Fred Bassi,F,SR,1,0,0,0,1966-67
 02/09/1967,Harvard,Jack Parker,F,JR,1,0,0,0,1966-67
-02/09/1967,Harvard,James Dakin,D,,1,0,0,0,1966-67
+02/09/1967,Harvard,Jim Dakin,D,,1,0,0,0,1966-67
 02/09/1967,Harvard,Jim Dakin,D,SO,1,0,0,0,1966-67
 02/09/1967,Harvard,Jim Wood,F,SR,1,0,0,0,1966-67
 02/09/1967,Harvard,John Cooke,F,JR,1,0,0,0,1966-67
@@ -7921,7 +7921,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/13/1967,Northeastern,Eddie Wright,F,SO,1,0,0,0,1966-67
 02/13/1967,Northeastern,Fred Bassi,F,SR,1,0,0,0,1966-67
 02/13/1967,Northeastern,Jack Parker,F,JR,1,0,0,0,1966-67
-02/13/1967,Northeastern,James Dakin,D,,1,0,0,0,1966-67
+02/13/1967,Northeastern,Jim Dakin,D,,1,0,0,0,1966-67
 02/13/1967,Northeastern,Jim Dakin,D,SO,1,0,0,0,1966-67
 02/13/1967,Northeastern,Jim Wood,F,SR,1,0,0,0,1966-67
 02/13/1967,Northeastern,John Crawley,F,JR,1,0,0,0,1966-67
@@ -7933,7 +7933,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/18/1967,Army,Dick Valle,D,,1,0,0,0,1966-67
 02/18/1967,Army,Donald Lumley,D,SR,1,0,0,0,1966-67
 02/18/1967,Army,Eddie Wright,F,SO,1,0,0,0,1966-67
-02/18/1967,Army,James Dakin,D,,1,0,0,0,1966-67
+02/18/1967,Army,Jim Dakin,D,,1,0,0,0,1966-67
 02/18/1967,Army,Jim Dakin,D,SO,1,0,0,0,1966-67
 02/18/1967,Army,Jim Wood,F,SR,1,0,0,0,1966-67
 02/18/1967,Army,John Crawley,F,JR,1,0,0,0,1966-67
@@ -7946,7 +7946,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/21/1967,Northeastern,Donald Lumley,D,SR,1,0,0,0,1966-67
 02/21/1967,Northeastern,Eddie Wright,F,SO,1,0,0,0,1966-67
 02/21/1967,Northeastern,Herb Wakabayashi,F,SO,1,0,0,0,1966-67
-02/21/1967,Northeastern,James Dakin,D,,1,0,0,0,1966-67
+02/21/1967,Northeastern,Jim Dakin,D,,1,0,0,0,1966-67
 02/21/1967,Northeastern,Jim Dakin,D,SO,1,0,0,0,1966-67
 02/21/1967,Northeastern,Jim Wood,F,SR,1,0,0,0,1966-67
 02/21/1967,Northeastern,John Crawley,F,JR,1,0,0,0,1966-67
@@ -7958,7 +7958,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/24/1967,Providence,Dick Valle,D,,1,0,0,0,1966-67
 02/24/1967,Providence,Donald Lumley,D,SR,1,0,0,0,1966-67
 02/24/1967,Providence,Eddie Wright,F,SO,1,0,0,0,1966-67
-02/24/1967,Providence,James Dakin,D,,1,0,0,0,1966-67
+02/24/1967,Providence,Jim Dakin,D,,1,0,0,0,1966-67
 02/24/1967,Providence,Jim Dakin,D,SO,1,0,0,0,1966-67
 02/24/1967,Providence,Jim Wood,F,SR,1,0,0,0,1966-67
 02/24/1967,Providence,John Crawley,F,JR,1,0,0,0,1966-67
@@ -7967,7 +7967,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/01/1967,Dartmouth,Dick Valle,D,,1,0,0,0,1966-67
 03/01/1967,Dartmouth,Donald Lumley,D,SR,1,0,0,0,1966-67
 03/01/1967,Dartmouth,Eddie Wright,F,SO,1,0,0,0,1966-67
-03/01/1967,Dartmouth,James Dakin,D,,1,0,0,0,1966-67
+03/01/1967,Dartmouth,Jim Dakin,D,,1,0,0,0,1966-67
 03/01/1967,Dartmouth,Jim Dakin,D,SO,1,0,0,0,1966-67
 03/01/1967,Dartmouth,John Crawley,F,JR,1,0,0,0,1966-67
 03/01/1967,Dartmouth,Mike Hyndman,F,FR,1,0,0,0,1966-67
@@ -7980,7 +7980,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/04/1967,Colgate,Donald Lumley,D,SR,1,0,0,0,1966-67
 03/04/1967,Colgate,Eddie Wright,F,SO,1,0,0,0,1966-67
 03/04/1967,Colgate,Jack Parker,F,JR,1,0,0,0,1966-67
-03/04/1967,Colgate,James Dakin,D,,1,0,0,0,1966-67
+03/04/1967,Colgate,Jim Dakin,D,,1,0,0,0,1966-67
 03/04/1967,Colgate,Jim Dakin,D,SO,1,0,0,0,1966-67
 03/04/1967,Colgate,Jim Wood,F,SR,1,0,0,0,1966-67
 03/04/1967,Colgate,John Cooke,F,JR,1,0,0,0,1966-67
@@ -7993,7 +7993,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/07/1967,Harvard,Dick Valle,D,,1,0,0,0,1966-67
 03/07/1967,Harvard,Donald Lumley,D,SR,1,0,0,0,1966-67
 03/07/1967,Harvard,Eddie Wright,F,SO,1,0,0,0,1966-67
-03/07/1967,Harvard,James Dakin,D,,1,0,0,0,1966-67
+03/07/1967,Harvard,Jim Dakin,D,,1,0,0,0,1966-67
 03/07/1967,Harvard,Jim Dakin,D,SO,1,0,0,0,1966-67
 03/07/1967,Harvard,Jim Wood,F,SR,1,0,0,0,1966-67
 03/07/1967,Harvard,John Crawley,F,JR,1,0,0,0,1966-67
@@ -8006,7 +8006,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/09/1967,St. Lawrence,Donald Lumley,D,SR,1,0,0,0,1966-67
 03/09/1967,St. Lawrence,Eddie Wright,F,SO,1,0,0,0,1966-67
 03/09/1967,St. Lawrence,Fred Bassi,F,SR,1,0,0,0,1966-67
-03/09/1967,St. Lawrence,James Dakin,D,,1,0,0,0,1966-67
+03/09/1967,St. Lawrence,Jim Dakin,D,,1,0,0,0,1966-67
 03/09/1967,St. Lawrence,Jim Dakin,D,SO,1,0,0,0,1966-67
 03/09/1967,St. Lawrence,Jim Wood,F,SR,1,0,0,0,1966-67
 03/09/1967,St. Lawrence,John Crawley,F,JR,1,0,0,0,1966-67
@@ -8021,7 +8021,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/11/1967,Cornell,Eddie Wright,F,SO,1,0,0,0,1966-67
 03/11/1967,Cornell,Fred Bassi,F,SR,1,0,0,0,1966-67
 03/11/1967,Cornell,Jack Parker,F,JR,1,0,0,0,1966-67
-03/11/1967,Cornell,James Dakin,D,,1,0,0,0,1966-67
+03/11/1967,Cornell,Jim Dakin,D,,1,0,0,0,1966-67
 03/11/1967,Cornell,Jim Dakin,D,SO,1,0,0,0,1966-67
 03/11/1967,Cornell,Jim Wood,F,SR,1,0,0,0,1966-67
 03/11/1967,Cornell,John Cooke,F,JR,1,0,0,0,1966-67
@@ -8037,7 +8037,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/17/1967,Michigan State,Eddie Wright,F,SO,1,0,0,0,1966-67
 03/17/1967,Michigan State,Herb Wakabayashi,F,SO,1,0,0,0,1966-67
 03/17/1967,Michigan State,Jack Parker,F,JR,1,0,0,0,1966-67
-03/17/1967,Michigan State,James Dakin,D,,1,0,0,0,1966-67
+03/17/1967,Michigan State,Jim Dakin,D,,1,0,0,0,1966-67
 03/17/1967,Michigan State,Jim Dakin,D,SO,1,0,0,0,1966-67
 03/17/1967,Michigan State,Jim Wood,F,SR,1,0,0,0,1966-67
 03/17/1967,Michigan State,John Cooke,F,JR,1,0,0,0,1966-67
@@ -8056,7 +8056,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/18/1967,Cornell,Eddie Wright,F,SO,1,0,0,0,1966-67
 03/18/1967,Cornell,Herb Wakabayashi,F,SO,1,0,0,0,1966-67
 03/18/1967,Cornell,Jack Parker,F,JR,1,0,0,0,1966-67
-03/18/1967,Cornell,James Dakin,D,,1,0,0,0,1966-67
+03/18/1967,Cornell,Jim Dakin,D,,1,0,0,0,1966-67
 03/18/1967,Cornell,Jim Dakin,D,SO,1,0,0,0,1966-67
 03/18/1967,Cornell,Jim Quinn,F,SR,1,0,0,0,1966-67
 03/18/1967,Cornell,Jim Wood,F,SR,1,0,0,0,1966-67
@@ -8839,7 +8839,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 11/29/1969,Yale,John Danby,F,SO,1,0,0,0,1969-70
 11/29/1969,Yale,Peter Thornton,F,SO,1,0,0,0,1969-70
 11/29/1969,Yale,Peter Yetten,D,JR,1,0,0,0,1969-70
-11/29/1969,Yale,Steve Thornton,F,JR,1,0,0,0,1969-70
 11/29/1969,Yale,Ted Bryand,D,,1,0,0,0,1969-70
 11/29/1969,Yale,Wayne Decker,D,SR,1,0,0,0,1969-70
 12/02/1969,Brown,Bill Fenwick,D,,1,0,0,0,1969-70
@@ -8855,7 +8854,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/02/1969,Brown,Paul Giandomenico,F,SO,1,0,0,0,1969-70
 12/02/1969,Brown,Peter Thornton,F,SO,1,0,0,0,1969-70
 12/02/1969,Brown,Peter Yetten,D,JR,1,0,0,0,1969-70
-12/02/1969,Brown,Steve Thornton,F,JR,1,0,0,0,1969-70
 12/02/1969,Brown,Ted Bryand,D,,1,0,0,0,1969-70
 12/02/1969,Brown,Wayne Decker,D,SR,1,0,0,0,1969-70
 12/02/1969,Brown,Wayne Gowing,F,JR,1,0,0,0,1969-70
@@ -8867,7 +8865,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/06/1969,Princeton,Paul Giandomenico,F,SO,1,0,0,0,1969-70
 12/06/1969,Princeton,Peter Thornton,F,SO,1,0,0,0,1969-70
 12/06/1969,Princeton,Peter Yetten,D,JR,1,0,0,0,1969-70
-12/06/1969,Princeton,Steve Thornton,F,JR,1,0,0,0,1969-70
 12/06/1969,Princeton,Ted Bryand,D,,1,0,0,0,1969-70
 12/06/1969,Princeton,Wayne Gowing,F,JR,1,0,0,0,1969-70
 12/09/1969,Cornell,Bill Fenwick,D,,1,0,0,0,1969-70
@@ -8882,7 +8879,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/09/1969,Cornell,Paul Giandomenico,F,SO,1,0,0,0,1969-70
 12/09/1969,Cornell,Peter Thornton,F,SO,1,0,0,0,1969-70
 12/09/1969,Cornell,Peter Yetten,D,JR,1,0,0,0,1969-70
-12/09/1969,Cornell,Steve Thornton,F,JR,1,0,0,0,1969-70
 12/09/1969,Cornell,Ted Bryand,D,,1,0,0,0,1969-70
 12/09/1969,Cornell,Wayne Decker,D,SR,1,0,0,0,1969-70
 12/09/1969,Cornell,Wayne Gowing,F,JR,1,0,0,0,1969-70
@@ -8895,7 +8891,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/29/1969,Northeastern,Paul Giandomenico,F,SO,1,0,0,0,1969-70
 12/29/1969,Northeastern,Peter Thornton,F,SO,1,0,0,0,1969-70
 12/29/1969,Northeastern,Peter Yetten,D,JR,1,0,0,0,1969-70
-12/29/1969,Northeastern,Steve Thornton,F,JR,1,0,0,0,1969-70
 12/29/1969,Northeastern,Ted Bryand,D,,1,0,0,0,1969-70
 12/30/1969,New Hampshire,Bill Fenwick,D,,1,0,0,0,1969-70
 12/30/1969,New Hampshire,Bob Murray,D,SO,1,0,0,0,1969-70
@@ -8905,7 +8900,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/30/1969,New Hampshire,Paul Giandomenico,F,SO,1,0,0,0,1969-70
 12/30/1969,New Hampshire,Peter Thornton,F,SO,1,0,0,0,1969-70
 12/30/1969,New Hampshire,Peter Yetten,D,JR,1,0,0,0,1969-70
-12/30/1969,New Hampshire,Steve Thornton,F,JR,1,0,0,0,1969-70
 12/30/1969,New Hampshire,Ted Bryand,D,,1,0,0,0,1969-70
 12/30/1969,New Hampshire,Wayne Decker,D,SR,1,0,0,0,1969-70
 01/02/1970,Cornell,Bill Fenwick,D,,1,0,0,0,1969-70
@@ -8922,7 +8916,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/02/1970,Cornell,Peter Thornton,F,SO,1,0,0,0,1969-70
 01/02/1970,Cornell,Peter Yetten,D,JR,1,0,0,0,1969-70
 01/02/1970,Cornell,Steve Stirling,F,JR,1,0,0,0,1969-70
-01/02/1970,Cornell,Steve Thornton,F,JR,1,0,0,0,1969-70
 01/02/1970,Cornell,Ted Bryand,D,,1,0,0,0,1969-70
 01/02/1970,Cornell,Wayne Decker,D,SR,1,0,0,0,1969-70
 01/02/1970,Cornell,Wayne Gowing,F,JR,1,0,0,0,1969-70
@@ -8937,7 +8930,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/03/1970,Michigan Tech,Larry Davenport,F,SR,1,0,0,0,1969-70
 01/03/1970,Michigan Tech,Paul Giandomenico,F,SO,1,0,0,0,1969-70
 01/03/1970,Michigan Tech,Peter Yetten,D,JR,1,0,0,0,1969-70
-01/03/1970,Michigan Tech,Steve Thornton,F,JR,1,0,0,0,1969-70
 01/03/1970,Michigan Tech,Ted Bryand,D,,1,0,0,0,1969-70
 01/03/1970,Michigan Tech,Wayne Decker,D,SR,1,0,0,0,1969-70
 01/03/1970,Michigan Tech,Wayne Gowing,F,JR,1,0,0,0,1969-70
@@ -8952,7 +8944,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/09/1970,Clarkson,Peter Thornton,F,SO,1,0,0,0,1969-70
 01/09/1970,Clarkson,Peter Yetten,D,JR,1,0,0,0,1969-70
 01/09/1970,Clarkson,Steve Stirling,F,JR,1,0,0,0,1969-70
-01/09/1970,Clarkson,Steve Thornton,F,JR,1,0,0,0,1969-70
 01/09/1970,Clarkson,Ted Bryand,D,,1,0,0,0,1969-70
 01/09/1970,Clarkson,Wayne Decker,D,SR,1,0,0,0,1969-70
 01/09/1970,Clarkson,Wayne Gowing,F,JR,1,0,0,0,1969-70
@@ -8966,7 +8957,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/10/1970,St. Lawrence,Peter Thornton,F,SO,1,0,0,0,1969-70
 01/10/1970,St. Lawrence,Peter Yetten,D,JR,1,0,0,0,1969-70
 01/10/1970,St. Lawrence,Steve Stirling,F,JR,1,0,0,0,1969-70
-01/10/1970,St. Lawrence,Steve Thornton,F,JR,1,0,0,0,1969-70
 01/10/1970,St. Lawrence,Ted Bryand,D,,1,0,0,0,1969-70
 01/10/1970,St. Lawrence,Wayne Gowing,F,JR,1,0,0,0,1969-70
 01/14/1970,New Hampshire,Bill Fenwick,D,,1,0,0,0,1969-70
@@ -8978,7 +8968,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/14/1970,New Hampshire,Paul Giandomenico,F,SO,1,0,0,0,1969-70
 01/14/1970,New Hampshire,Peter Thornton,F,SO,1,0,0,0,1969-70
 01/14/1970,New Hampshire,Peter Yetten,D,JR,1,0,0,0,1969-70
-01/14/1970,New Hampshire,Steve Thornton,F,JR,1,0,0,0,1969-70
 01/14/1970,New Hampshire,Ted Bryand,D,,1,0,0,0,1969-70
 01/14/1970,New Hampshire,Wayne Decker,D,SR,1,0,0,0,1969-70
 01/14/1970,New Hampshire,Wayne Gowing,F,JR,1,0,0,0,1969-70
@@ -8989,7 +8978,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/17/1970,Rensselaer,Larry Davenport,F,SR,1,0,0,0,1969-70
 01/17/1970,Rensselaer,Paul Giandomenico,F,SO,1,0,0,0,1969-70
 01/17/1970,Rensselaer,Peter Yetten,D,JR,1,0,0,0,1969-70
-01/17/1970,Rensselaer,Steve Thornton,F,JR,1,0,0,0,1969-70
 01/17/1970,Rensselaer,Ted Bryand,D,,1,0,0,0,1969-70
 01/17/1970,Rensselaer,Wayne Decker,D,SR,1,0,0,0,1969-70
 01/17/1970,Rensselaer,Wayne Gowing,F,JR,1,0,0,0,1969-70
@@ -9005,7 +8993,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/23/1970,Colgate,Paul Giandomenico,F,SO,1,0,0,0,1969-70
 01/23/1970,Colgate,Peter Thornton,F,SO,1,0,0,0,1969-70
 01/23/1970,Colgate,Peter Yetten,D,JR,1,0,0,0,1969-70
-01/23/1970,Colgate,Steve Thornton,F,JR,1,0,0,0,1969-70
 01/23/1970,Colgate,Ted Bryand,D,,1,0,0,0,1969-70
 01/23/1970,Colgate,Wayne Decker,D,SR,1,0,0,0,1969-70
 01/27/1970,Boston College,Bill Fenwick,D,,1,0,0,0,1969-70
@@ -9018,7 +9005,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/27/1970,Boston College,Paul Giandomenico,F,SO,1,0,0,0,1969-70
 01/27/1970,Boston College,Peter Thornton,F,SO,1,0,0,0,1969-70
 01/27/1970,Boston College,Peter Yetten,D,JR,1,0,0,0,1969-70
-01/27/1970,Boston College,Steve Thornton,F,JR,1,0,0,0,1969-70
 01/27/1970,Boston College,Ted Bryand,D,,1,0,0,0,1969-70
 01/27/1970,Boston College,Wayne Decker,D,SR,1,0,0,0,1969-70
 01/31/1970,Dartmouth,Bill Fenwick,D,,1,0,0,0,1969-70
@@ -9040,7 +9026,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/02/1970,Harvard,Paul Giandomenico,F,SO,1,0,0,0,1969-70
 02/02/1970,Harvard,Peter Thornton,F,SO,1,0,0,0,1969-70
 02/02/1970,Harvard,Peter Yetten,D,JR,1,0,0,0,1969-70
-02/02/1970,Harvard,Steve Thornton,F,JR,1,0,0,0,1969-70
 02/02/1970,Harvard,Ted Bryand,D,,1,0,0,0,1969-70
 02/02/1970,Harvard,Wayne Decker,D,SR,1,0,0,0,1969-70
 02/06/1970,Providence,Bill Fenwick,D,,1,0,0,0,1969-70
@@ -9052,7 +9037,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/06/1970,Providence,Joe Meehan,F,,1,0,0,0,1969-70
 02/06/1970,Providence,Paul Giandomenico,F,SO,1,0,0,0,1969-70
 02/06/1970,Providence,Peter Yetten,D,JR,1,0,0,0,1969-70
-02/06/1970,Providence,Steve Thornton,F,JR,1,0,0,0,1969-70
 02/06/1970,Providence,Ted Bryand,D,,1,0,0,0,1969-70
 02/06/1970,Providence,Wayne Decker,D,SR,1,0,0,0,1969-70
 02/09/1970,Boston College,Bill Fenwick,D,,1,0,0,0,1969-70
@@ -9067,7 +9051,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/09/1970,Boston College,Paul Giandomenico,F,SO,1,0,0,0,1969-70
 02/09/1970,Boston College,Peter Yetten,D,JR,1,0,0,0,1969-70
 02/09/1970,Boston College,Steve Stirling,F,JR,1,0,0,0,1969-70
-02/09/1970,Boston College,Steve Thornton,F,JR,1,0,0,0,1969-70
 02/09/1970,Boston College,Ted Bryand,D,,1,0,0,0,1969-70
 02/09/1970,Boston College,Wayne Decker,D,SR,1,0,0,0,1969-70
 02/14/1970,Northeastern,Bill Fenwick,D,,1,0,0,0,1969-70
@@ -9078,14 +9061,12 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/14/1970,Northeastern,Paul Giandomenico,F,SO,1,0,0,0,1969-70
 02/14/1970,Northeastern,Peter Yetten,D,JR,1,0,0,0,1969-70
 02/14/1970,Northeastern,Steve Stirling,F,JR,1,0,0,0,1969-70
-02/14/1970,Northeastern,Steve Thornton,F,JR,1,0,0,0,1969-70
 02/14/1970,Northeastern,Ted Bryand,D,,1,0,0,0,1969-70
 02/14/1970,Northeastern,Wayne Decker,D,SR,1,0,0,0,1969-70
 02/17/1970,Merrimack,Bill Fenwick,D,,1,0,0,0,1969-70
 02/17/1970,Merrimack,Bob Murray,D,SO,1,0,0,0,1969-70
 02/17/1970,Merrimack,Bruce Hatton,F,SR,1,0,0,0,1969-70
 02/17/1970,Merrimack,Coleman Donaldson,F,,1,0,0,0,1969-70
-02/17/1970,Merrimack,Steve Thornton,F,JR,1,0,0,0,1969-70
 02/17/1970,Merrimack,Ted Bryand,D,,1,0,0,0,1969-70
 02/21/1970,New Hampshire,Bill Fenwick,D,,1,0,0,0,1969-70
 02/21/1970,New Hampshire,Bob Murray,D,SO,1,0,0,0,1969-70
@@ -9098,7 +9079,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/21/1970,New Hampshire,Peter Thornton,F,SO,1,0,0,0,1969-70
 02/21/1970,New Hampshire,Peter Yetten,D,JR,1,0,0,0,1969-70
 02/21/1970,New Hampshire,Steve Stirling,F,JR,1,0,0,0,1969-70
-02/21/1970,New Hampshire,Steve Thornton,F,JR,1,0,0,0,1969-70
 02/21/1970,New Hampshire,Ted Bryand,D,,1,0,0,0,1969-70
 02/21/1970,New Hampshire,Wayne Decker,D,SR,1,0,0,0,1969-70
 02/21/1970,New Hampshire,Wayne Gowing,F,JR,1,0,0,0,1969-70
@@ -9110,7 +9090,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/25/1970,Boston College,Mike Hyndman,F,SR,1,0,0,0,1969-70
 02/25/1970,Boston College,Paul Giandomenico,F,SO,1,0,0,0,1969-70
 02/25/1970,Boston College,Peter Yetten,D,JR,1,0,0,0,1969-70
-02/25/1970,Boston College,Steve Thornton,F,JR,1,0,0,0,1969-70
 02/25/1970,Boston College,Ted Bryand,D,,1,0,0,0,1969-70
 02/28/1970,Providence,Bill Fenwick,D,,1,0,0,0,1969-70
 02/28/1970,Providence,Bob Gryp,F,SO,1,0,0,0,1969-70
@@ -9122,7 +9101,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/28/1970,Providence,Paul Giandomenico,F,SO,1,0,0,0,1969-70
 02/28/1970,Providence,Peter Thornton,F,SO,1,0,0,0,1969-70
 02/28/1970,Providence,Peter Yetten,D,JR,1,0,0,0,1969-70
-02/28/1970,Providence,Steve Thornton,F,JR,1,0,0,0,1969-70
 02/28/1970,Providence,Ted Bryand,D,,1,0,0,0,1969-70
 03/05/1970,Clarkson,Bill Fenwick,D,,1,0,0,0,1969-70
 03/05/1970,Clarkson,Bob Murray,D,SO,1,0,0,0,1969-70
@@ -9132,7 +9110,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/05/1970,Clarkson,Mike Hyndman,F,SR,1,0,0,0,1969-70
 03/05/1970,Clarkson,Paul Giandomenico,F,SO,1,0,0,0,1969-70
 03/05/1970,Clarkson,Peter Yetten,D,JR,1,0,0,0,1969-70
-03/05/1970,Clarkson,Steve Thornton,F,JR,1,0,0,0,1969-70
 03/05/1970,Clarkson,Ted Bryand,D,,1,0,0,0,1969-70
 03/05/1970,Clarkson,Wayne Decker,D,SR,1,0,0,0,1969-70
 03/10/1970,New Hampshire,Bill Fenwick,D,,1,0,0,0,1969-70
@@ -9147,7 +9124,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/10/1970,New Hampshire,Paul Giandomenico,F,SO,1,0,0,0,1969-70
 03/10/1970,New Hampshire,Peter Thornton,F,SO,1,0,0,0,1969-70
 03/10/1970,New Hampshire,Peter Yetten,D,JR,1,0,0,0,1969-70
-03/10/1970,New Hampshire,Steve Thornton,F,JR,1,0,0,0,1969-70
 03/10/1970,New Hampshire,Ted Bryand,D,,1,0,0,0,1969-70
 03/10/1970,New Hampshire,Wayne Decker,D,SR,1,0,0,0,1969-70
 03/10/1970,New Hampshire,Wayne Gowing,F,JR,1,0,0,0,1969-70
@@ -9163,7 +9139,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/13/1970,Clarkson,Paul Giandomenico,F,SO,1,0,0,0,1969-70
 03/13/1970,Clarkson,Peter Thornton,F,SO,1,0,0,0,1969-70
 03/13/1970,Clarkson,Peter Yetten,D,JR,1,0,0,0,1969-70
-03/13/1970,Clarkson,Steve Thornton,F,JR,1,0,0,0,1969-70
 03/13/1970,Clarkson,Wayne Decker,D,SR,1,0,0,0,1969-70
 03/13/1970,Clarkson,Wayne Gowing,F,JR,1,0,0,0,1969-70
 03/14/1970,Harvard,Bill Fenwick,D,,1,0,0,0,1969-70
@@ -9174,7 +9149,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/14/1970,Harvard,Don Cahoon,F,SO,1,0,0,0,1969-70
 03/14/1970,Harvard,Joe Meehan,F,,1,0,0,0,1969-70
 03/14/1970,Harvard,Peter Yetten,D,JR,1,0,0,0,1969-70
-03/14/1970,Harvard,Steve Thornton,F,JR,1,0,0,0,1969-70
 03/14/1970,Harvard,Ted Bryand,D,,1,0,0,0,1969-70
 03/14/1970,Harvard,Wayne Decker,D,SR,1,0,0,0,1969-70
 11/27/1970,St. Louis,Bill Flynn,F,JR,1,0,0,0,1970-71
@@ -9874,7 +9848,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 11/24/1972,Lake Superior State,Ken Kuzyk,F,FR,1,0,0,0,1972-73
 11/24/1972,Lake Superior State,Larry Abbott,D,SR,1,0,0,0,1972-73
 11/24/1972,Lake Superior State,Mike LaGarde,D,SR,1,0,0,0,1972-73
-11/24/1972,Lake Superior State,Pete McCann,D,,1,0,0,0,1972-73
 11/24/1972,Lake Superior State,Peter Brown,D,FR,1,0,0,0,1972-73
 11/24/1972,Lake Superior State,Peter Marzo,F,FR,1,0,0,0,1972-73
 11/24/1972,Lake Superior State,Steve Dolloff,F,SR,1,0,0,0,1972-73
@@ -9883,7 +9856,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 11/25/1972,Minnesota Duluth,Jim Lowell,F,SO,1,0,0,0,1972-73
 11/25/1972,Minnesota Duluth,Ken Kuzyk,F,FR,1,0,0,0,1972-73
 11/25/1972,Minnesota Duluth,Mike LaGarde,D,SR,1,0,0,0,1972-73
-11/25/1972,Minnesota Duluth,Pete McCann,D,,1,0,0,0,1972-73
 11/25/1972,Minnesota Duluth,Peter Brown,D,FR,1,0,0,0,1972-73
 11/25/1972,Minnesota Duluth,Peter Marzo,F,FR,1,0,0,0,1972-73
 11/25/1972,Minnesota Duluth,Vic Stanfield,D,SO,1,0,0,0,1972-73
@@ -9898,7 +9870,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 11/29/1972,Dartmouth,Ken Kuzyk,F,FR,1,0,0,0,1972-73
 11/29/1972,Dartmouth,Larry Abbott,D,SR,1,0,0,0,1972-73
 11/29/1972,Dartmouth,Mike LaGarde,D,SR,1,0,0,0,1972-73
-11/29/1972,Dartmouth,Pete McCann,D,,1,0,0,0,1972-73
 11/29/1972,Dartmouth,Peter Brown,D,FR,1,0,0,0,1972-73
 11/29/1972,Dartmouth,Peter Marzo,F,FR,1,0,0,0,1972-73
 11/29/1972,Dartmouth,Peter McCann,D,,1,0,0,0,1972-73
@@ -9911,7 +9882,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/02/1972,Brown,Jim Glover,F,SO,1,0,0,0,1972-73
 12/02/1972,Brown,Jim Lowell,F,SO,1,0,0,0,1972-73
 12/02/1972,Brown,Mike LaGarde,D,SR,1,0,0,0,1972-73
-12/02/1972,Brown,Pete McCann,D,,1,0,0,0,1972-73
 12/02/1972,Brown,Peter Brown,D,FR,1,0,0,0,1972-73
 12/02/1972,Brown,Peter Marzo,F,FR,1,0,0,0,1972-73
 12/02/1972,Brown,Peter McCann,D,,1,0,0,0,1972-73
@@ -9946,7 +9916,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/13/1972,Cornell,Buddy Powers,F/D,SO,1,0,0,0,1972-73
 12/13/1972,Cornell,David Wisener,F,SR,1,0,0,0,1972-73
 12/13/1972,Cornell,Jim Glover,F,SO,1,0,0,0,1972-73
-12/13/1972,Cornell,Pete McCann,D,,1,0,0,0,1972-73
 12/13/1972,Cornell,Peter Brown,D,FR,1,0,0,0,1972-73
 12/13/1972,Cornell,Peter Marzo,F,FR,1,0,0,0,1972-73
 12/13/1972,Cornell,Peter McCann,D,,1,0,0,0,1972-73
@@ -9954,7 +9923,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/21/1972,Merrimack,David Wisener,F,SR,1,0,0,0,1972-73
 12/21/1972,Merrimack,Jim Glover,F,SO,1,0,0,0,1972-73
 12/21/1972,Merrimack,Jim Lowell,F,SO,1,0,0,0,1972-73
-12/21/1972,Merrimack,Pete McCann,D,,1,0,0,0,1972-73
 12/21/1972,Merrimack,Peter Brown,D,FR,1,0,0,0,1972-73
 12/21/1972,Merrimack,Peter Marzo,F,FR,1,0,0,0,1972-73
 12/21/1972,Merrimack,Peter McCann,D,,1,0,0,0,1972-73
@@ -9996,7 +9964,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/03/1973,Rensselaer,Larry Abbott,D,SR,1,0,0,0,1972-73
 01/03/1973,Rensselaer,Mike LaGarde,D,SR,1,0,0,0,1972-73
 01/03/1973,Rensselaer,Paul O'Neil,F,SO,1,0,0,0,1972-73
-01/03/1973,Rensselaer,Pete McCann,D,,1,0,0,0,1972-73
 01/03/1973,Rensselaer,Peter Brown,D,FR,1,0,0,0,1972-73
 01/03/1973,Rensselaer,Peter Marzo,F,FR,1,0,0,0,1972-73
 01/03/1973,Rensselaer,Peter McCann,D,,1,0,0,0,1972-73
@@ -10005,7 +9972,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/06/1973,St. Louis,Jerry Gryp,D,FR,1,0,0,0,1972-73
 01/06/1973,St. Louis,Jim Glover,F,SO,1,0,0,0,1972-73
 01/06/1973,St. Louis,Mike LaGarde,D,SR,1,0,0,0,1972-73
-01/06/1973,St. Louis,Pete McCann,D,,1,0,0,0,1972-73
 01/06/1973,St. Louis,Peter Marzo,F,FR,1,0,0,0,1972-73
 01/06/1973,St. Louis,Peter McCann,D,,1,0,0,0,1972-73
 01/09/1973,Vermont,Bill Robbins,F,FR,1,0,0,0,1972-73
@@ -10016,7 +9982,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/09/1973,Vermont,Jim Glover,F,SO,1,0,0,0,1972-73
 01/09/1973,Vermont,Jim Lowell,F,SO,1,0,0,0,1972-73
 01/09/1973,Vermont,Larry Abbott,D,SR,1,0,0,0,1972-73
-01/09/1973,Vermont,Pete McCann,D,,1,0,0,0,1972-73
 01/09/1973,Vermont,Peter Marzo,F,FR,1,0,0,0,1972-73
 01/09/1973,Vermont,Peter McCann,D,,1,0,0,0,1972-73
 01/13/1973,Boston College,Bill Bishop,F,SO,1,0,0,0,1972-73
@@ -10027,7 +9992,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/13/1973,Boston College,Jim Lowell,F,SO,1,0,0,0,1972-73
 01/13/1973,Boston College,Larry Abbott,D,SR,1,0,0,0,1972-73
 01/13/1973,Boston College,Mike LaGarde,D,SR,1,0,0,0,1972-73
-01/13/1973,Boston College,Pete McCann,D,,1,0,0,0,1972-73
 01/13/1973,Boston College,Peter Marzo,F,FR,1,0,0,0,1972-73
 01/13/1973,Boston College,Peter McCann,D,,1,0,0,0,1972-73
 01/17/1973,Northeastern,Buddy Powers,F/D,SO,1,0,0,0,1972-73
@@ -10049,7 +10013,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/20/1973,Vermont,Jim Lowell,F,SO,1,0,0,0,1972-73
 01/20/1973,Vermont,Larry Abbott,D,SR,1,0,0,0,1972-73
 01/20/1973,Vermont,Paul O'Neil,F,SO,1,0,0,0,1972-73
-01/20/1973,Vermont,Pete McCann,D,,1,0,0,0,1972-73
 01/20/1973,Vermont,Peter Brown,D,FR,1,0,0,0,1972-73
 01/20/1973,Vermont,Peter Marzo,F,FR,1,0,0,0,1972-73
 01/20/1973,Vermont,Peter McCann,D,,1,0,0,0,1972-73
@@ -10072,7 +10035,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/26/1973,St. Lawrence,Dick Decloe,F,,1,0,0,0,1972-73
 01/26/1973,St. Lawrence,Jim Glover,F,SO,1,0,0,0,1972-73
 01/26/1973,St. Lawrence,Jim Lowell,F,SO,1,0,0,0,1972-73
-01/26/1973,St. Lawrence,Pete McCann,D,,1,0,0,0,1972-73
 01/26/1973,St. Lawrence,Peter Marzo,F,FR,1,0,0,0,1972-73
 01/26/1973,St. Lawrence,Peter McCann,D,,1,0,0,0,1972-73
 01/26/1973,St. Lawrence,Ray Cournoyea,F,JR,1,0,0,0,1972-73
@@ -10087,7 +10049,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/30/1973,Massachusetts,Larry Abbott,D,SR,1,0,0,0,1972-73
 01/30/1973,Massachusetts,Mike LaGarde,D,SR,1,0,0,0,1972-73
 01/30/1973,Massachusetts,Paul O'Neil,F,SO,1,0,0,0,1972-73
-01/30/1973,Massachusetts,Pete McCann,D,,1,0,0,0,1972-73
 01/30/1973,Massachusetts,Peter Brown,D,FR,1,0,0,0,1972-73
 01/30/1973,Massachusetts,Peter Marzo,F,FR,1,0,0,0,1972-73
 01/30/1973,Massachusetts,Peter McCann,D,,1,0,0,0,1972-73
@@ -10098,7 +10059,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/02/1973,Clarkson,Jim Lowell,F,SO,1,0,0,0,1972-73
 02/02/1973,Clarkson,Larry Abbott,D,SR,1,0,0,0,1972-73
 02/02/1973,Clarkson,Mike LaGarde,D,SR,1,0,0,0,1972-73
-02/02/1973,Clarkson,Pete McCann,D,,1,0,0,0,1972-73
 02/02/1973,Clarkson,Peter Marzo,F,FR,1,0,0,0,1972-73
 02/02/1973,Clarkson,Peter McCann,D,,1,0,0,0,1972-73
 02/02/1973,Clarkson,Vic Stanfield,D,SO,1,0,0,0,1972-73
@@ -10111,7 +10071,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/05/1973,Harvard,Ken Kuzyk,F,FR,1,0,0,0,1972-73
 02/05/1973,Harvard,Larry Abbott,D,SR,1,0,0,0,1972-73
 02/05/1973,Harvard,Mike LaGarde,D,SR,1,0,0,0,1972-73
-02/05/1973,Harvard,Pete McCann,D,,1,0,0,0,1972-73
 02/05/1973,Harvard,Peter Brown,D,FR,1,0,0,0,1972-73
 02/05/1973,Harvard,Peter Marzo,F,FR,1,0,0,0,1972-73
 02/05/1973,Harvard,Peter McCann,D,,1,0,0,0,1972-73
@@ -10119,7 +10078,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/09/1973,Providence,Jerry Gryp,D,FR,1,0,0,0,1972-73
 02/09/1973,Providence,Jim Lowell,F,SO,1,0,0,0,1972-73
 02/09/1973,Providence,Ken Kuzyk,F,FR,1,0,0,0,1972-73
-02/09/1973,Providence,Pete McCann,D,,1,0,0,0,1972-73
 02/09/1973,Providence,Peter Marzo,F,FR,1,0,0,0,1972-73
 02/09/1973,Providence,Peter McCann,D,,1,0,0,0,1972-73
 02/12/1973,Boston College,Bill Bishop,F,SO,1,0,0,0,1972-73
@@ -10132,7 +10090,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/12/1973,Boston College,Jim Lowell,F,SO,1,0,0,0,1972-73
 02/12/1973,Boston College,Larry Abbott,D,SR,1,0,0,0,1972-73
 02/12/1973,Boston College,Paul O'Neil,F,SO,1,0,0,0,1972-73
-02/12/1973,Boston College,Pete McCann,D,,1,0,0,0,1972-73
 02/12/1973,Boston College,Peter Marzo,F,FR,1,0,0,0,1972-73
 02/12/1973,Boston College,Peter McCann,D,,1,0,0,0,1972-73
 02/12/1973,Boston College,Ray Cournoyea,F,JR,1,0,0,0,1972-73
@@ -10147,7 +10104,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/17/1973,Rensselaer,Jim Lowell,F,SO,1,0,0,0,1972-73
 02/17/1973,Rensselaer,Larry Abbott,D,SR,1,0,0,0,1972-73
 02/17/1973,Rensselaer,Mike LaGarde,D,SR,1,0,0,0,1972-73
-02/17/1973,Rensselaer,Pete McCann,D,,1,0,0,0,1972-73
 02/17/1973,Rensselaer,Peter Marzo,F,FR,1,0,0,0,1972-73
 02/17/1973,Rensselaer,Peter McCann,D,,1,0,0,0,1972-73
 02/17/1973,Rensselaer,Ray Cournoyea,F,JR,1,0,0,0,1972-73
@@ -10163,7 +10119,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/21/1973,Boston College,Larry Abbott,D,SR,1,0,0,0,1972-73
 02/21/1973,Boston College,Mike LaGarde,D,SR,1,0,0,0,1972-73
 02/21/1973,Boston College,Paul O'Neil,F,SO,1,0,0,0,1972-73
-02/21/1973,Boston College,Pete McCann,D,,1,0,0,0,1972-73
 02/21/1973,Boston College,Peter Brown,D,FR,1,0,0,0,1972-73
 02/21/1973,Boston College,Peter Marzo,F,FR,1,0,0,0,1972-73
 02/21/1973,Boston College,Peter McCann,D,,1,0,0,0,1972-73
@@ -10175,7 +10130,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/24/1973,Colgate,Jim Lowell,F,SO,1,0,0,0,1972-73
 02/24/1973,Colgate,Larry Abbott,D,SR,1,0,0,0,1972-73
 02/24/1973,Colgate,Mike LaGarde,D,SR,1,0,0,0,1972-73
-02/24/1973,Colgate,Pete McCann,D,,1,0,0,0,1972-73
 02/24/1973,Colgate,Peter Brown,D,FR,1,0,0,0,1972-73
 02/24/1973,Colgate,Peter Marzo,F,FR,1,0,0,0,1972-73
 02/24/1973,Colgate,Peter McCann,D,,1,0,0,0,1972-73
@@ -10193,7 +10147,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/28/1973,Providence,Larry Abbott,D,SR,1,0,0,0,1972-73
 02/28/1973,Providence,Mike LaGarde,D,SR,1,0,0,0,1972-73
 02/28/1973,Providence,Paul O'Neil,F,SO,1,0,0,0,1972-73
-02/28/1973,Providence,Pete McCann,D,,1,0,0,0,1972-73
 02/28/1973,Providence,Peter Brown,D,FR,1,0,0,0,1972-73
 02/28/1973,Providence,Peter Marzo,F,FR,1,0,0,0,1972-73
 02/28/1973,Providence,Peter McCann,D,,1,0,0,0,1972-73
@@ -10210,7 +10163,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/06/1973,Pennsylvania,Ken Kuzyk,F,FR,1,0,0,0,1972-73
 03/06/1973,Pennsylvania,Larry Abbott,D,SR,1,0,0,0,1972-73
 03/06/1973,Pennsylvania,Mike LaGarde,D,SR,1,0,0,0,1972-73
-03/06/1973,Pennsylvania,Pete McCann,D,,1,0,0,0,1972-73
 03/06/1973,Pennsylvania,Peter Marzo,F,FR,1,0,0,0,1972-73
 03/06/1973,Pennsylvania,Peter McCann,D,,1,0,0,0,1972-73
 03/06/1973,Pennsylvania,Ray Cournoyea,F,JR,1,0,0,0,1972-73

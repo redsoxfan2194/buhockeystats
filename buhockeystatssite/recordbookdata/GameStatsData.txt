@@ -3252,7 +3252,7 @@
 11/15/1963,New Brunswick,Allen Comeau,D,SR,0,1,1,1963-64
 11/15/1963,New Brunswick,Bill Jackson,F,,0,1,1,1963-64
 11/15/1963,New Brunswick,Alden Sampson,D,SR,0,1,1,1963-64
-11/15/1963,New Brunswick,Ken Ross,F,JR,0,1,1,1963-64
+11/15/1963,New Brunswick,Tom Ross,D,SO,0,1,1,1963-64
 11/16/1963,New Brunswick,Lyman Carter,F,,1,0,1,1963-64
 11/16/1963,New Brunswick,Richie Green,F,,1,1,2,1963-64
 11/16/1963,New Brunswick,Jim Todaro,F,SO,0,1,1,1963-64
@@ -3262,14 +3262,14 @@
 11/30/1963,Princeton,Bob Martell,F,JR,1,0,1,1963-64
 11/30/1963,Princeton,Bruce Fennie,F,SO,0,1,1,1963-64
 11/30/1963,Princeton,Vic Conte,D,SO,0,1,1,1963-64
-11/30/1963,Princeton,Ken Ross,F,JR,0,2,2,1963-64
+11/30/1963,Princeton,Tom Ross,D,SO,0,2,2,1963-64
 12/02/1963,Yale,Allen Comeau,D,SR,0,1,1,1963-64
 12/02/1963,Yale,Bill Jackson,F,,0,2,2,1963-64
 12/02/1963,Yale,Bob Martell,F,JR,1,1,2,1963-64
 12/02/1963,Yale,Bob Sylvia,F,JR,1,0,1,1963-64
 12/02/1963,Yale,Bruce Fennie,F,SO,2,0,2,1963-64
 12/02/1963,Yale,Jim Todaro,F,SO,0,1,1,1963-64
-12/02/1963,Yale,Ken Ross,F,JR,0,2,2,1963-64
+12/02/1963,Yale,Tom Ross,D,SO,0,2,2,1963-64
 12/02/1963,Yale,Lyman Carter,F,,1,0,1,1963-64
 12/02/1963,Yale,Richie Green,D,,1,1,2,1963-64
 12/02/1963,Yale,Vic Conte,D,SO,0,1,1,1963-64
@@ -3281,7 +3281,7 @@
 12/07/1963,Dartmouth,Bob McCabe,F,SR,0,1,1,1963-64
 12/07/1963,Dartmouth,Ray Payne,D,SO,0,1,1,1963-64
 12/10/1963,Brown,Richie Green,D,,0,1,1,1963-64
-12/10/1963,Brown,Ken Ross,F,JR,1,1,2,1963-64
+12/10/1963,Brown,Tom Ross,D,SO,1,1,2,1963-64
 12/10/1963,Brown,Bruce Fennie,F,SO,1,1,2,1963-64
 12/10/1963,Brown,Bob Martell,F,JR,1,0,1,1963-64
 12/10/1963,Brown,Bill Jackson,F,,0,1,1,1963-64
@@ -3329,7 +3329,7 @@
 01/31/1964,Clarkson,Alden Sampson,D,SR,0,1,1,1963-64
 01/31/1964,Clarkson,Jim Todaro,F,SO,0,2,2,1963-64
 01/31/1964,Clarkson,Dennis O'Connell,F,SO,1,0,1,1963-64
-01/31/1964,Clarkson,Ken Ross,F,JR,0,1,1,1963-64
+01/31/1964,Clarkson,Tom Ross,D,SO,0,1,1,1963-64
 02/03/1964,Harvard,Allen Comeau,D,SR,0,1,1,1963-64
 02/03/1964,Harvard,Bob Martell,F,JR,0,1,1,1963-64
 02/03/1964,Harvard,Bob McCabe,F,SR,1,0,1,1963-64
@@ -3361,11 +3361,11 @@
 02/28/1964,Colby,Dennis O'Connell,F,SO,0,3,3,1963-64
 02/28/1964,Colby,Jack McGarry,F,,1,0,1,1963-64
 02/28/1964,Colby,Jim Todaro,F,SO,1,1,2,1963-64
-02/28/1964,Colby,Ken Ross,F,JR,0,2,2,1963-64
+02/28/1964,Colby,Tom Ross,D,SO,0,2,2,1963-64
 03/04/1964,Providence,Bill Jackson,F,,1,0,1,1963-64
 03/07/1964,Rensselaer,Bob Sylvia,F,JR,2,0,2,1963-64
 03/07/1964,Rensselaer,Bob Martell,F,JR,0,1,1,1963-64
-03/07/1964,Rensselaer,Ken Ross,F,JR,0,1,1,1963-64
+03/07/1964,Rensselaer,Tom Ross,D,SO,0,1,1,1963-64
 11/27/1964,New Brunswick,Dennis O'Connell,F,JR,1,0,1,1964-65
 11/27/1964,New Brunswick,Bob Martell,F,SR,1,0,1,1964-65
 11/27/1964,New Brunswick,Bruce Fennie,F,JR,1,0,1,1964-65
@@ -3871,7 +3871,7 @@
 11/25/1966,New Brunswick,Jim Quinn,F,SR,0,3,3,1966-67
 11/25/1966,New Brunswick,John Crawley,F,JR,0,1,1,1966-67
 11/25/1966,New Brunswick,Jack Parker,F,JR,0,1,1,1966-67
-11/26/1966,New Brunswick,James Dakin,D,,0,1,1,1966-67
+11/26/1966,New Brunswick,Jim Dakin,D,,0,1,1,1966-67
 11/26/1966,New Brunswick,Jim Quinn,F,SR,3,1,4,1966-67
 11/26/1966,New Brunswick,Serge Boily,F,SO,3,0,3,1966-67
 11/26/1966,New Brunswick,Mickey Gray,F,SO,1,2,3,1966-67
@@ -4018,7 +4018,7 @@
 02/11/1967,St. Lawrence,Darrell Abbott,D,SO,0,1,1,1966-67
 02/11/1967,St. Lawrence,Brian Gilmour,D,SR,1,3,4,1966-67
 02/11/1967,St. Lawrence,Bill Riley Jr.,F,,1,1,2,1966-67
-02/11/1967,St. Lawrence,James Dakin,D,,0,1,1,1966-67
+02/11/1967,St. Lawrence,Jim Dakin,D,,0,1,1,1966-67
 02/13/1967,Northeastern,John Cooke,F,JR,0,1,1,1966-67
 02/13/1967,Northeastern,Serge Boily,F,SO,1,0,1,1966-67
 02/13/1967,Northeastern,Pete McLachlan,D,SR,1,0,1,1966-67
@@ -4659,7 +4659,7 @@
 01/31/1970,Dartmouth,Larry Davenport,F,SR,0,2,2,1969-70
 01/31/1970,Dartmouth,Bob Gryp,F,SO,0,1,1,1969-70
 01/31/1970,Dartmouth,Dick Toomey,F,SR,0,1,1,1969-70
-01/31/1970,Dartmouth,Steve Thornton,F,JR,0,1,1,1969-70
+01/31/1970,Dartmouth,Peter Thornton,F,JR,0,1,1,1969-70
 02/02/1970,Harvard,Bob Gryp,F,SO,1,0,1,1969-70
 02/02/1970,Harvard,Steve Stirling,F,JR,1,1,2,1969-70
 02/02/1970,Harvard,Larry Davenport,F,SR,2,0,2,1969-70
@@ -10244,10 +10244,9 @@
 10/27/1990,Rensselaer,Mark Bavis,F,SO,0,1,1,1990-91
 10/27/1990,Rensselaer,Mark Brownschidle,D,JR,0,1,1,1990-91
 10/27/1990,Rensselaer,Keith Tkachuk,F,FR,2,0,2,1990-91
-10/27/1990,Rensselaer,Joe Sacco,F,SR,0,1,1,1990-91
 10/27/1990,Rensselaer,Ed Ronan,F,SR,1,1,2,1990-91
 10/27/1990,Rensselaer,David Tomlinson,F,SR,1,1,2,1990-91
-10/27/1990,Rensselaer,David Sacco,F,SO,1,0,1,1990-91
+10/27/1990,Rensselaer,David Sacco,F,SO,1,1,2,1990-91
 10/27/1990,Rensselaer,Kevin O'Sullivan,D,SO,1,0,1,1990-91
 11/03/1990,Colgate,Petteri Koskimäki,F,SO,1,0,1,1990-91
 11/03/1990,Colgate,Tony Amonte,F,SO,0,1,1,1990-91
@@ -12950,7 +12949,7 @@
 11/06/1998,Princeton,Mike Pandolfo,F,FR,3,1,4,1998-99
 11/06/1998,Princeton,Juha Vuori,F,JR,0,1,1,1998-99
 11/06/1998,Princeton,Jack Baker,F,FR,0,2,2,1998-99
-11/06/1998,Princeton,Dave LoPresti,D,FR,0,1,1,1998-99
+11/06/1998,Princeton,David LoPresti,D,FR,0,1,1,1998-99
 11/06/1998,Princeton,Nick Gillis,F,SO,0,2,2,1998-99
 11/06/1998,Princeton,Dan Cavanaugh,F,FR,1,1,2,1998-99
 11/06/1998,Princeton,Chris Heron,F,JR,2,1,3,1998-99

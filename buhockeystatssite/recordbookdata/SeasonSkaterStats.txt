@@ -25,6 +25,11 @@
 	Louis Rosenfield	F		1	0	0	0	—/—	1922-23
 	Mickey Cochrane	F		2	0	0	0	—/—	1922-23
 	— Frazier	F		3	0	0	0	—/—	1922-23
+	Adolphus Provost	F/D		3	4	0	4	—/—	1922-23
+	Joseph Almer	F		5	7	0	7	—/—	1922-23
+	Morey Kontoff	D		3	4	0	4	—/—	1922-23
+	Robert Blais	F		2	2	0	2	—/—	1922-23
+	Adolphus Provost	D		3	3	0	3	—/—	1923-24
 	Arle Ashcraft	F		8	0	0	0	—/0	1923-24
 	Edmund Burke	F		7	0	0	0	—/—	1923-24
 	Ernest Almer	F	SR		4	0	4	—/—	1923-24
@@ -39,10 +44,24 @@
 6	John Lawless	F	SO			1		—/—	1924-25
 7	Ovila Gregoire	F			11	0	11	—/—	1924-25
 	— Scribner	F		1	0	0	0	—/—	1924-25
+	Joseph Almer	F		1	4	0	4	—/—	1923-24
+	Charles Viano	D		2	2	0	2	—/—	1924-25
+	Chester Scott	F		3	5	1	6	—/—	1924-25
+	Julian Kontoff	F		2	2	0	2	—/—	1924-25
+	Morey Kontoff	D		3	3	0	3	—/—	1924-25
+	Rod Ling	D		4	4	0	4	—/—	1924-25
 	Chester Scott	F			8	3	11	—/—	1925-26
 7	Ovila Gregoire	F			10	0	10	—/—	1925-26
 	Thomas Cummings	F		4	0	0	0	—/—	1925-26
 	— McLean	F		1	0	0	0	—/—	1925-26
+	John Lawless	F		4	4	2	6	—/—	1925-26
+	Julian Kontoff	F		1	1	0	1	—/—	1925-26
+	Rod Ling	D		5	6	1	7	—/—	1925-26
+10	William Goodale	D		1	1	0	1	—/—	1925-26
+	Benjamin Currier	F		3	5	0	5	—/—	1926-27
+	Charles Viano	D		3	2	1	3	—/—	1926-27
+	Hugo Nelson	F		1	1	0	1	—/—	1926-27
+	Ovila Gregoire	F		3	4	1	5	—/—	1926-27
 	Arthur Kimball	F		4	0	0	0	—/—	1926-27
 	John Carnie	F		3	0	0	0	—/0	1926-27
 6	John Lawless	F	JR		13			—/—	1926-27
@@ -51,6 +70,20 @@
 	Richard Breen	F		3	0	0	0	—/—	1926-27
 	Russell MacKenzie	F		6	0	0	0	—/—	1926-27
 5	Benjamin Currier	F	JR		13	0	13	—/—	1927-28
+4	Charles Viano	D		4	5	1	6	—/—	1927-28
+9	Holmes Whitmore	F		7	11	0	11	—/—	1927-28
+3	Hugo Nelson	F		2	2	0	2	—/—	1927-28
+8	Leo Baron	F		2	1	1	2	—/—	1927-28
+8	Richard Lombard	F		4	4	0	4	—/—	1927-28
+2	William Gibson	D		2	1	1	2	—/—	1927-28
+10	William Goodale	F		1	0	1	1	—/—	1927-28
+5	Benjamin Currier	F	JR	2	1	2	3	—/—	1928-29
+2	Bob Elliott	D		3	4	1	5	—/—	1928-29
+	Holmes Goddard	D		1	1	1	2	—/—	1928-29
+	Hugo Nelson	F		5	5	1	6	—/—	1928-29
+8	Leo Baron	F		2	2	0	2	—/—	1928-29
+	Paul Bergholtz	F		5	4	1	5	—/—	1928-29
+2	William Gibson	D		2	3	0	3	—/—	1928-29
 14	Holmes Whitmore	F			10			—/—	1928-29
 	Randell Snow	F		5	0	0	0	—/—	1928-29
 4	Richard Lombard	F			9	7	16	—/—	1928-29
@@ -59,6 +92,15 @@
 5	Benjamin Currier	F	SR			4		—/—	1929-30
 16	Jacob Arkin	F		13	0	0	0	—/—	1929-30
 4	Richard Lombard	F			14	3	17	—/—	1929-30
+2	Bob Elliott	D		3	2	1	3	—/—	1929-30
+15	Carl Clem	F		2	4	0	4	—/—	1929-30
+14	Holmes Whitmore	F		3	3	1	4	—/—	1929-30
+12	Isidore Borofsky	F		1	0	1	1	—/—	1929-30
+8	Leo Baron	F		3	4	0	4	—/—	1929-30
+11	Paul Bergholtz	F		3	4	1	5	—/—	1929-30
+3	Richard French	F		1	1	0	1	—/—	1929-30
+	Holmes Whitmore	F		3	3	0	3	—/—	1930-31
+	Richard Lombard	F		4	4	0	4	—/—	1930-31
 	Arthur Wilson	F						—/—	1930-31
 15	Carl Clem	F			6	0	6	—/—	1930-31
 	John Walker	F						—/—	1930-31
@@ -68,6 +110,22 @@
 3	Richard French	F				2		—/—	1930-31
 6	Ronald Weafer	F						—/—	1930-31
 	Walter Bender	F	SO			0		—/—	1930-31
+	Arthur Wilson	F		1	1	0	1	—/—	1931-32
+	Daniel Harrington	F		1	1	0	1	—/—	1931-32
+	James Smith	F		1	0	1	1	—/—	1931-32
+	John Ullman	F		1	1	0	1	—/—	1931-32
+	John Walker	D		2	3	1	4	—/—	1931-32
+	Lindsey Rice	F		2	2	0	2	—/—	1931-32
+	Richard French	F		7	9	2	11	—/—	1931-32
+	Ronald Weafer	D		4	5	0	5	—/—	1931-32
+	Carl Clem	F		6	7	4	11	—/—	1932-33
+	Daniel Harrington	F		2	0	2	2	—/—	1932-33
+	James Smith	F		2	3	1	4	—/—	1932-33
+	John Walker	F		2	1	1	2	—/—	1932-33
+	Nathan Herman	F		1	1	0	1	—/—	1932-33
+	Paul Rowe	F		6	6	7	13	—/—	1932-33
+	Ronald Weafer	D		2	1	1	2	—/—	1932-33
+	Russell Smith	F		3	2	2	4	—/—	1932-33
 15	Carl Clem	F			10	3	13	—/—	1931-32
 	John Murphy	F		1	0	0	0	—/—	1931-32
 	Joseph McDonald	F		4	0	0	0	—/—	1931-32
@@ -88,6 +146,18 @@
 	Robert Neilson	F		1	0	0	0	—/—	1934-35
 	— Campbell	F		1	0	0	0	—/—	1934-35
 	— Miner	F		2	0	0	0	—/—	1934-35
+	Dexter Wesson	F		2	2	1	3	—/—	1933-34
+	James Smith	F		2	2	2	4	—/—	1933-34
+	John Ullman	D		1	1	0	1	—/—	1933-34
+	Lawrence Lucey	D		2	2	0	2	—/—	1933-34
+	Palmer Scammell	F		1	0	1	1	—/—	1933-34
+	Paul Rowe	F		9	10	8	18	—/—	1933-34
+	Robert Nickerson	F		1	1	0	1	—/—	1933-34
+	Tom Hartigan	F		1	1	1	2	—/—	1933-34
+	Joseph Donohue	F		1	1	0	1	—/—	1934-35
+	Russell Lynch	D		3	2	1	3	—/—	1934-35
+	Russell Smith	F		6	6	3	9	—/—	1934-35
+	Tom Hartigan	F		2	2	0	2	—/—	1934-35
 9	Al Carvelli	F	SO		10	14	24	—/—	1935-36
 7	Gerry Desrosiers	F	SO		11	13	24	—/—	1935-36
 	Paul Fohlin	F		2	0	0	0	—/0	1935-36
@@ -97,10 +167,41 @@
 7	Gerry Desrosiers	F	JR		23	11	34	—/—	1936-37
 9	William Freeman	F		1	1	0	1	—/0	1936-37
 3	William Hardiman	F		1	0	0	0	—/0	1936-37
+8	Albert Woodward	F		7	6	3	9	—/—	1935-36
+1	Dexter Wesson	F		7	3	6	9	—/—	1935-36
+10	George Hoar	D		5	4	1	5	—/—	1935-36
+	Harry Cleverly	F		1	1	0	1	—/—	1935-36
+18	Herbert James	F/D		2	0	2	2	—/—	1935-36
+12	Neil Powell	F		1	1	0	1	—/—	1935-36
+4	Russell Lynch	F		6	8	1	9	—/—	1935-36
+	Albert Woodward	F		3	4	1	5	—/—	1936-37
+17	Carlton Chandler	D		1	0	1	1	—/—	1936-37
+	Frederick Kelleher	F		3	3	1	4	—/—	1936-37
+10	George Hoar	D		4	3	2	5	—/—	1936-37
+11	Harry Cleverly	F		3	2	2	4	—/—	1936-37
+7	Joseph O'Sullivan	F		5	1	4	5	—/—	1936-37
+1	Russell Lynch	F		12	13	7	20	—/—	1936-37
+13	Veto Neviackas	F		1	0	1	1	—/—	1936-37
 9	Al Carvelli	F	JR		26			—/—	1937-38
 2	Ed Richardson	F	SO			4		—/—	1937-38
 7	Gerry Desrosiers	F	SR		19	24	43	—/—	1937-38
 	John Dewhurst	F		1	0	0	0	—/0	1937-38
+	Albert Woodward	F		10	15	7	22	—/—	1937-38
+	Carlton Chandler	F/D		4	4	0	4	—/—	1937-38
+	Clifton McCaleb	F		2	1	1	2	—/—	1937-38
+	Frederick Kelleher	F		3	2	1	3	—/—	1937-38
+	George Hoar	D		3	2	2	4	—/—	1937-38
+7	Joe Conaty	F		4	4	2	6	—/—	1937-38
+	John Elliot	F		2	1	1	2	—/—	1937-38
+7	Joseph O'Sullivan	F		2	2	2	4	—/—	1937-38
+	Richard Dow	F		4	3	1	4	—/—	1937-38
+13	Veto Neviackas	F		1	1	0	1	—/—	1937-38
+	John Chambers	F		4	2	4	6	—/—	1938-39
+	John Elliot	F		7	6	3	9	—/—	1938-39
+7	Joseph O'Sullivan	F		3	2	1	3	—/—	1938-39
+	Ray Wilkens	F		7	3	6	9	—/—	1938-39
+	Richard Dow	F		7	7	4	11	—/—	1938-39
+13	Veto Neviackas	F		4	3	3	6	—/—	1938-39
 9	Al Carvelli	F	SR		10			—/—	1938-39
 	Edouard Lacroix	F		3	0	0	0	—/0	1938-39
 2	Ed Richardson	F	JR			15		—/—	1938-39
@@ -118,6 +219,19 @@
 2	Ed Richardson	F	SR		10	9	19	—/—	1939-40
 5	Paul Brown	F	JR			24		—/—	1939-40
 	Robert Hall	F		6	8	4	12	—/6	1939-40
+	Bud Hines	F		1	0	1	1	—/—	1939-40
+	Ed Farrell	F		1	1	0	1	—/—	1939-40
+11	Howard Blasenak	F		1	2	0	2	—/—	1939-40
+7	Joe Conaty	F		10	8	10	18	—/—	1939-40
+10	John Chambers	F		8	5	11	16	—/—	1939-40
+17	John Elliot	F		5	4	3	7	—/—	1939-40
+	Ray Wilkens	F		3	1	2	3	—/—	1939-40
+	Bill Shoemaker	F		5	2	3	5	—/—	1940-41
+	Bud Hines	F		11	14	18	32	—/—	1940-41
+	Burt MacArthur	F		1	0	1	1	—/—	1940-41
+	Howard Blasenak	F		2	2	0	2	—/—	1940-41
+	James Davidson	F		3	1	2	3	—/—	1940-41
+	Will Brown	F		2	1	1	2	—/—	1940-41
 	Bill Pollard	F		8	0	0	0	—/0	1940-41
 10	John Chambers	F			27	20	47	—/—	1940-41
 5	Paul Brown	F	SR			20		—/—	1940-41
@@ -129,6 +243,22 @@
 	Pete O'Sullivan	F		3	1	0	1	—/0	1941-42
 	Philip Cargill	F		10	0	0	0	—/2	1941-42
 	Robert Crowley	F		14	3	4	7	—/6	1941-42
+	Bill Breeyear	F		5	3	2	5	—/—	1941-42
+	Bill Shoemaker	F		3	2	3	5	—/—	1941-42
+	Burt MacArthur	F		6	4	2	6	—/—	1941-42
+	Denny Fernald	F		4	5	3	8	—/—	1941-42
+	George Neilson	F		1	0	1	1	—/—	1941-42
+	James Davidson	F		5	8	2	10	—/—	1941-42
+	Owen Carle	F		1	0	1	1	—/—	1941-42
+	Will Brown	F		1	0	1	1	—/—	1941-42
+	Alexander Lirakis	F		3	3	1	4	—/—	1942-43
+	Bill Breeyear	F		3	1	3	4	—/—	1942-43
+	Ed Balmforth	F		4	3	2	5	—/—	1942-43
+	Ed Figueria	D		1	2	1	3	—/—	1942-43
+	Francis Anderson	F		8	6	6	12	—/—	1942-43
+	George Neilson	F		1	1	1	2	—/—	1942-43
+	George Richey	F		1	0	1	1	—/—	1942-43
+	Owen Carle	F		1	2	1	3	—/—	1942-43
 	Burt MacArthur	F			10	6	16	—/—	1942-43
 	Charlie Black	F		6	1	2	3	—/0	1942-43
 	David Barr	F		9	0	1	1	—/6	1942-43
@@ -153,6 +283,18 @@
 	Edward Gould	F		3	0	1	1	—/0	1945-46
 	Gene St. Hiliaire	F		3	0	0	0	—/0	1945-46
 	Raymond Foley	F		2	0	0	0	—/0	1945-46
+	Bill Kirrane	F		1	2	1	3	—/—	1945-46
+	Denny Fernald	F		2	2	1	3	—/—	1945-46
+	Ed Figueria	D		3	4	1	5	—/—	1945-46
+	Will Brown	F		2	0	2	2	—/—	1945-46
+	Bill Kirrane	F		17	18	17	35	—/—	1946-47
+	Don Cleary	F		12	15	12	27	—/—	1946-47
+	Ed Figueria	D		6	2	7	9	—/—	1946-47
+	Francis Anderson	F		11	11	14	25	—/—	1946-47
+	Irving Haynes	F		13	13	14	27	—/—	1946-47
+	Jack Clopeck	F		8	9	5	14	—/—	1946-47
+	Jerome Gleason	D		3	1	4	5	—/—	1946-47
+11	William Jurgelevich	D		9	5	7	12	—/—	1946-47
 10	Benjamin Forbes	F	JR		23	22	45	—/—	1946-47
 	Dan Crowley	D			15	22	37	—/—	1946-47
 18	Dana Hixon	F	FR			15		—/—	1946-47
@@ -167,12 +309,52 @@
 8	Irving Haynes	F				23		—/—	1947-48
 	John Pynchon	F	JR	8	0	0	0	—/—	1947-48
 6	William Kirrane	F			8	13	21	—/—	1947-48
+	Bill Kirrane	F		13	8	11	19	—/—	1947-48
+17	Bob Bell	F		16	14	15	29	—/—	1947-48
+	Dick Grant	F		1	2	2	4	—/—	1947-48
+	Francis Anderson	F		1	0	1	1	—/—	1947-48
+16	Jack Clopeck	F		16	12	24	36	—/—	1947-48
+5	Jerome Gleason	D		14	5	14	19	—/—	1947-48
+9	Larry Dutton	F		2	3	0	3	—/—	1947-48
+15	Lloyd Robinson	F		15	14	11	25	—/—	1947-48
+20	Walt Anderson	F/D		14	15	10	25	—/—	1947-48
+11	William Jurgelevich	D		16	9	20	29	—/—	1947-48
+	Bill Kirrane	F		16	15	15	30	—/—	1948-49
+	Bob Bell	F		8	10	7	17	—/—	1948-49
+12	Bob Dupuis	F		4	1	6	7	—/—	1948-49
+	Don Cleary	F		13	11	12	23	—/—	1948-49
+8	Irving Haynes	F		15	14	13	27	—/—	1948-49
+	Jack Clopeck	F		14	16	12	28	—/—	1948-49
+	Jerome Gleason	D		8	1	9	10	—/—	1948-49
+10	Joe Czarnota	F/D		12	9	9	18	—/—	1948-49
+	John Ray	F		1	1	0	1	—/—	1948-49
+	Lloyd Robinson	F		9	6	9	15	—/—	1948-49
+	Mario Casali	D		8	6	6	12	—/—	1948-49
+20	Walt Anderson	F/D		11	4	10	14	—/—	1948-49
+11	William Jurgelevich	D		14	10	9	19	—/—	1948-49
 	Carl Wennberg	F			6	10	16	—/2	1948-49
 18	Dana Hixon	F	JR			16		—/—	1948-49
 4	Ed Cahoon	F	SO		25	15	40	—/—	1948-49
 4	Ed Cahoon	F	JR		15	24	39	—/32	1949-50
 17	Jack Garrity	F	SO	21	34	23	57	—/20	1949-50
 15	Jack Kelley	F/D	SO		22	10	32	—/18	1949-50
+	Bill Downing	D	SO	6	1	5	6	—/—	1949-50
+19	Bob Bell	F		8	5	5	10	—/—	1949-50
+12	Bob Dupuis	F		2	2	1	3	—/—	1949-50
+	Carl Wennberg	F		2	1	2	3	—/—	1949-50
+18	Dana Hixon	F		1	2	1	3	—/—	1949-50
+2	Dick Bradley	F		1	0	1	1	—/—	1949-50
+8	Irving Haynes	F		18	16	16	32	—/—	1949-50
+9	Jack Martin	F		15	15	15	30	—/—	1949-50
+10	Joe Czarnota	F/D		4	3	2	5	—/—	1949-50
+3	Joe Folino	D		4	1	3	4	—/—	1949-50
+7	Lloyd Robinson	F		9	5	7	12	—/—	1949-50
+20	Walt Anderson	F/D		6	3	5	8	—/—	1949-50
+11	William Jurgelevich	D		8	5	4	9	—/—	1949-50
+	John Ray	F		3	1	2	3	—/—	1950-51
+16	Paul Cleary	F		4	2	6	8	—/—	1950-51
+18	Roger Merrill	F		1	1	0	1	—/—	1950-51
+11	Walter Fife	D		1	0	1	1	—/—	1950-51
 14	Bill Downing	F	JR		1	6	7	—/6	1950-51
 5	Bob Barrett	F	JR		0	0	0	—/2	1950-51
 19	Bob Bell	F			5	6	11	—/—	1950-51
@@ -209,6 +391,17 @@
 6	Dick Kelley	F	SR	21	20	23	43	—/6	1951-52
 18	Roger Merrill	F			1	0	1	—/2	1951-52
 11	Walter Fife	D			0	2	2	—/0	1951-52
+12	Dick Lee	D		6	3	9	12	—/—	1951-52
+20	Frank Toperzer	F		4	2	3	5	—/—	1951-52
+18	John Burns	F		1	0	1	1	—/—	1951-52
+	Paul Whalen	F		6	2	9	11	—/—	1951-52
+7	Tony Cicoria	F		4	6	2	8	—/—	1951-52
+12	Bob Mills	F		7	7	5	12	—/—	1952-53
+5	Bob Rousseau	D		3	0	3	3	—/—	1952-53
+18	John Burns	F		9	7	5	12	—/—	1952-53
+4	Ray Kelley	D		3	0	3	3	—/—	1952-53
+9	Tom Dwyer	F		3	3	1	4	—/—	1952-53
+7	Tony Cicoria	F		5	5	1	6	—/—	1952-53
 15	Art Shannon	F			0	3	3	—/4	1952-53
 10	Charles Tutuny	F			3	7	10	—/28	1952-53
 3	Dick Lee	D			8	21	29	—/68	1952-53
@@ -223,6 +416,20 @@
 	Marvin Gurberg	F			4	4	8	—/4	1953-54
 	Ralph Collins	F			1	3	4	—/4	1953-54
 	Warren Whiting	F			2	2	4	—/10	1953-54
+	Bob Mills	F		4	3	4	7	—/—	1953-54
+5	Bob Rousseau	D		5	2	4	6	—/—	1953-54
+11	Len Driscoll	D		8	6	6	12	—/—	1953-54
+4	Ray Kelley	D		8	3	7	10	—/—	1953-54
+	Ron Meehan	F		4	0	4	4	—/—	1953-54
+9	Tom Dwyer	F		9	8	6	14	—/—	1953-54
+14	David Maddison	F		2	1	1	2	—/—	1954-55
+4	Dick McAdoo	F		7	0	7	7	—/—	1954-55
+10	Joe Quinn	F		11	7	11	18	—/—	1954-55
+18	John Burns	F		11	8	9	17	—/—	1954-55
+12	John McComb	F		8	6	6	12	—/—	1954-55
+11	Len Driscoll	D		5	4	2	6	—/—	1954-55
+3	Mike Manning	F		9	5	5	10	—/—	1954-55
+9	Tom Dwyer	F		10	9	8	17	—/—	1954-55
 5	Bob Buell	F			1	3	4	—/22	1954-55
 17	Jack Murphy	F	JR		29	14	43	—/—	1954-55
 14	Curt Ford	F			8	2	10	—/2	1955-56
@@ -232,6 +439,26 @@
 2	Ralph Vito	F			0	0	0	—/5	1955-56
 6	Bob Dupuis	D	SO			7		—/—	1955-56
 	Russ MacLeod	F/D			0	2	2	—/—	1955-56
+21	Art Carriere	F		7	5	5	10	—/—	1955-56
+16	Bill Sullivan	F		11	8	11	19	—/—	1955-56
+15	Bill Sweeney	F		7	5	3	8	—/—	1955-56
+4	Dick McAdoo	F		1	1	0	1	—/—	1955-56
+8	Don MacLeod	D		10	4	10	14	—/—	1955-56
+22	Forbes Keith	F		8	9	6	15	—/—	1955-56
+10	Joe Quinn	F		11	7	5	12	—/—	1955-56
+11	Len Driscoll	D		5	4	3	7	—/—	1955-56
+19	Sarge Kinlin	F		7	5	4	9	—/—	1955-56
+5	Tony Cicoria	F		10	9	9	18	—/—	1955-56
+23	Art Carriere	F		7	7	5	12	—/—	1956-57
+25	Bill Sullivan	F		10	7	11	18	—/—	1956-57
+15	Bill Sweeney	F		10	12	9	21	—/—	1956-57
+22	Don MacLeod	D		12	7	15	22	—/—	1956-57
+18	Joe Quinn	F		15	11	11	22	—/—	1956-57
+20	John Dooley	F		1	0	1	1	—/—	1956-57
+	John Grant	D		1	0	1	1	—/—	1956-57
+17	Mike Manning	F		12	8	12	20	—/—	1956-57
+11	Sarge Kinlin	F		11	12	6	18	—/—	1956-57
+19	Tony Cicoria	F		15	17	8	25	—/—	1956-57
 2	Al Sutherland	D			0	2	2	—/12	1956-57
 10	Bob Knight	F			0	2	2	—/6	1956-57
 13	Jack Carruthers	F	JR			17		—/—	1956-57
@@ -242,6 +469,30 @@
 26	Jim MacKay	F		4	0	0	0	—/0	1957-58
 12	Larry Creighton	F	JR			20		—/—	1957-58
 21	Bob Dupuis	D	SR	23	12	22	34	—/—	1957-58
+24	Allen Jarasitis	F		1	1	0	1	—/—	1957-58
+23	Art Carriere	F		1	1	0	1	—/—	1957-58
+18	Bill McCormack	F		9	3	7	10	—/—	1957-58
+25	Bill Sullivan	F		15	18	12	30	—/—	1957-58
+15	Bill Sweeney	F		13	9	18	27	—/—	1957-58
+16	Dave MacLeod	F		18	16	15	31	—/—	1957-58
+22	Don MacLeod	D		17	11	14	25	—/—	1957-58
+27	Forbes Keith	F		12	10	4	14	—/—	1957-58
+20	Pat Enright	D		5	1	4	5	—/—	1957-58
+12	Ron DiVincenzo	D		4	0	4	4	—/—	1957-58
+11	Sarge Kinlin	F		17	10	16	26	—/—	1957-58
+19	Tony Cicoria	F		12	11	14	25	—/—	1957-58
+24	Allen Jarasitis	F		8	4	5	9	—/—	1958-59
+13	Andy Giuliotti	F		2	0	2	2	—/—	1958-59
+18	Bill McCormack	F		18	14	17	31	—/—	1958-59
+16	Bill Quinn	F		13	6	16	22	—/—	1958-59
+27	Forbes Keith	F		18	21	18	39	—/—	1958-59
+25	Jim Cross	F		2	2	0	2	—/—	1958-59
+21	John Dooley	F		2	1	1	2	—/—	1958-59
+22	John Leahy	F		1	0	1	1	—/—	1958-59
+20	Pat Enright	D		8	0	8	8	—/—	1958-59
+14	Pete McCann	D		6	0	8	8	—/—	1958-59
+12	Ron DiVincenzo	D		9	3	8	11	—/—	1958-59
+15	Russ McCurdy	D		7	1	8	9	—/—	1958-59
 17	Bob Marquis	F	JR		41	18	59	—/—	1958-59
 	Don Dolan	F		5	1	0	1	—/8	1958-59
 	Earl Cornish	F		6	1	0	1	—/4	1958-59
@@ -250,6 +501,27 @@
 11	Bill Blainey	F		12	3	3	6	—/2	1959-60
 18	Bill McCormack	F				32		—/—	1959-60
 17	Bob Marquis	F	SR		33	26	59	—/—	1959-60
+24	Allen Jarasitis	F		12	6	16	22	—/—	1959-60
+13	Andy Giuliotti	F		1	0	1	1	—/—	1959-60
+26	Bill Quinn	F		13	8	13	21	—/—	1959-60
+23	Bill Robinson	F		2	1	3	4	—/—	1959-60
+16	Dave MacLeod	F		16	24	9	33	—/—	1959-60
+12	Dave Mahoney	F		4	5	0	5	—/—	1959-60
+10	Don Goguen	D		11	7	5	14	—/—	1959-60
+19	Don Spinney	F		11	4	9	13	—/—	1959-60
+25	Jim Cross	F		1	1	0	1	—/—	1959-60
+22	John Leahy	F		3	1	2	3	—/—	1959-60
+20	Pat Enright	D		6	1	5	6	—/—	1959-60
+21	Paul Hughes	F		6	1	5	6	—/—	1959-60
+14	Pete McCann	D		13	2	13	15	—/—	1959-60
+15	Russ McCurdy	D		12	8	9	17	—/—	1959-60
+16	Dave MacLeod	F		9	9	6	15	—/—	1960-61
+12	Dave Mahoney	F		3	2	1	3	—/—	1960-61
+10	Don Goguen	D		9	1	12	13	—/—	1960-61
+19	Don Spinney	F		9	7	5	12	—/—	1960-61
+21	Paul Hughes	F		2	2	3	5	—/—	1960-61
+14	Pete McCann	D		3	0	6	6	—/—	1960-61
+15	Russ McCurdy	D		3	2	4	6	—/—	1960-61
 26	Bill Quinn	F				33		—/—	1960-61
 20	Bob Rowan	F	SO	24	12	8	20	—/37	1960-61
 18	Bob Smith	D	SO	24	15	17	32	—/6	1960-61
@@ -394,6 +666,7 @@
 14	Larry Davenport	F	SO	31	24	35	59	—/20	1967-68
 20	Mickey Gray	F	JR	32	16	32	48	—/48	1967-68
 7	Mike Hyndman	F	SO	32	23	44	67	—/51	1967-68
+15	Paul Fontas	F		3	2	2	4	—/—	1967-68
 12	Serge Boily	F	JR	22	20	18	38	—/—	1967-68
 23	Terry Kirby	D		3	0	0	0	—/0	1967-68
 2	Wayne Decker	D	SO	32	1	21	22	—/14	1967-68
@@ -492,7 +765,7 @@
 21	Paul O'Neil	F	SO	28	35	19	54	—/8	1972-73
 2	Peter Brown	D	FR	18	3	15	18	—/8	1972-73
 6	Peter Marzo	F	FR	2	0	1	1	—/0	1972-73
-8	Pete McCann	D		16	3	13	16	—/10	1972-73
+8	Peter McCann	D		16	3	13	16	—/10	1972-73
 10	Ray Cournoyea	F	JR	29	22	23	45	—/14	1972-73
 18	Steve Dolloff	F	SR	29	16	36	52	—/26	1972-73
 3	Vic Stanfield	D	SO	29	5	39	44	—/12	1972-73
@@ -664,6 +937,7 @@
 24	George Klapes	D	SO	29	1	7	8	—/6	1980-81
 22	Jerry August	F	SO	29	3	12	15	—/62	1980-81
 27	John Luimes	F		10	1	3	4	—/2	1980-81
+1	Jeff Weisman	G	SR	1	0	1	1	—/—	1980-81
 6	Les Smith	D		18	0	0	0	—/10	1980-81
 17	Marc Sinclair	F	SO	28	10	6	16	—/14	1980-81
 4	Mark Fidler	F	SR	29	14	20	34	—/22	1980-81
