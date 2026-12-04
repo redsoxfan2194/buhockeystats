@@ -10960,7 +10960,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/15/1975,Harvard,Rick Meagher,F,SO,1,0,0,0,1974-75
 11/30/1975,Providence,Bill Buckton,F,SR,1,0,0,0,1975-76
 11/30/1975,Providence,Bill O'Neill,D,FR,1,0,0,0,1975-76
-11/30/1975,Providence,Bob Boileau,D,FR,1,0,0,0,1975-76
+11/30/1975,Providence,Bob Boileau,F,FR,1,0,0,0,1975-76
 11/30/1975,Providence,Bob Dudley,D,JR,1,0,0,0,1975-76
 11/30/1975,Providence,Bob Sunderland,D,JR,1,0,0,0,1975-76
 11/30/1975,Providence,Chris Bannerman,D,SR,1,0,0,0,1975-76
@@ -10978,7 +10978,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 11/30/1975,Providence,Vince Mullins,F,,1,0,0,0,1975-76
 12/02/1975,New Hampshire,Bill O'Neill,D,FR,1,0,0,0,1975-76
 12/02/1975,New Hampshire,Bill Robbins,F,SR,1,0,0,0,1975-76
-12/02/1975,New Hampshire,Bob Boileau,D,FR,1,0,0,0,1975-76
+12/02/1975,New Hampshire,Bob Boileau,F,FR,1,0,0,0,1975-76
 12/02/1975,New Hampshire,Bob Dudley,D,JR,1,0,0,0,1975-76
 12/02/1975,New Hampshire,Bob Sunderland,D,JR,1,0,0,0,1975-76
 12/02/1975,New Hampshire,Chris Bannerman,D,SR,1,0,0,0,1975-76
@@ -10991,7 +10991,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/02/1975,New Hampshire,Vince Mullins,F,,1,0,0,0,1975-76
 12/04/1975,Dartmouth,Bill O'Neill,D,FR,1,0,0,0,1975-76
 12/04/1975,Dartmouth,Bill Robbins,F,SR,1,0,0,0,1975-76
-12/04/1975,Dartmouth,Bob Boileau,D,FR,1,0,0,0,1975-76
+12/04/1975,Dartmouth,Bob Boileau,F,FR,1,0,0,0,1975-76
 12/04/1975,Dartmouth,Bob Dudley,D,JR,1,0,0,0,1975-76
 12/04/1975,Dartmouth,Bob Sunderland,D,JR,1,0,0,0,1975-76
 12/04/1975,Dartmouth,Chris Bannerman,D,SR,1,0,0,0,1975-76
@@ -11006,7 +11006,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/10/1975,Harvard,Bill Buckton,F,SR,1,0,0,0,1975-76
 12/10/1975,Harvard,Bill O'Neill,D,FR,1,0,0,0,1975-76
 12/10/1975,Harvard,Bill Robbins,F,SR,1,0,0,0,1975-76
-12/10/1975,Harvard,Bob Boileau,D,FR,1,0,0,0,1975-76
+12/10/1975,Harvard,Bob Boileau,F,FR,1,0,0,0,1975-76
 12/10/1975,Harvard,Bob Sunderland,D,JR,1,0,0,0,1975-76
 12/10/1975,Harvard,Chris Bannerman,D,SR,1,0,0,0,1975-76
 12/10/1975,Harvard,Jerry Gryp,D,SR,1,0,0,0,1975-76
@@ -11018,7 +11018,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/29/1975,Michigan Tech,Bill Buckton,F,SR,1,0,0,0,1975-76
 12/29/1975,Michigan Tech,Bill O'Neill,D,FR,1,0,0,0,1975-76
 12/29/1975,Michigan Tech,Bill Robbins,F,SR,1,0,0,0,1975-76
-12/29/1975,Michigan Tech,Bob Boileau,D,FR,1,0,0,0,1975-76
+12/29/1975,Michigan Tech,Bob Boileau,F,FR,1,0,0,0,1975-76
 12/29/1975,Michigan Tech,Bob Dudley,D,JR,1,0,0,0,1975-76
 12/29/1975,Michigan Tech,Bob Sunderland,D,JR,1,0,0,0,1975-76
 12/29/1975,Michigan Tech,Chris Bannerman,D,SR,1,0,0,0,1975-76
@@ -11036,7 +11036,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/29/1975,Michigan Tech,Vince Mullins,F,,1,0,0,0,1975-76
 12/30/1975,Pennsylvania,Bill O'Neill,D,FR,1,0,0,0,1975-76
 12/30/1975,Pennsylvania,Bill Robbins,F,SR,1,0,0,0,1975-76
-12/30/1975,Pennsylvania,Bob Boileau,D,FR,1,0,0,0,1975-76
+12/30/1975,Pennsylvania,Bob Boileau,F,FR,1,0,0,0,1975-76
 12/30/1975,Pennsylvania,Bob Dudley,D,JR,1,0,0,0,1975-76
 12/30/1975,Pennsylvania,Bob Sunderland,D,JR,1,0,0,0,1975-76
 12/30/1975,Pennsylvania,Chris Bannerman,D,SR,1,0,0,0,1975-76
@@ -11051,7 +11051,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/30/1975,Pennsylvania,Vince Mullins,F,,1,0,0,0,1975-76
 01/03/1976,Princeton,Bill O'Neill,D,FR,1,0,0,0,1975-76
 01/03/1976,Princeton,Bill Robbins,F,SR,1,0,0,0,1975-76
-01/03/1976,Princeton,Bob Boileau,D,FR,1,0,0,0,1975-76
+01/03/1976,Princeton,Bob Boileau,F,FR,1,0,0,0,1975-76
 01/03/1976,Princeton,Chris Bannerman,D,SR,1,0,0,0,1975-76
 01/03/1976,Princeton,Gary Fay,D,JR,1,0,0,0,1975-76
 01/03/1976,Princeton,Jack O'Callahan,D,FR,1,0,0,0,1975-76
@@ -11065,7 +11065,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/03/1976,Princeton,Terry Meagher,F,SR,1,0,0,0,1975-76
 01/03/1976,Princeton,Vince Mullins,F,,1,0,0,0,1975-76
 01/06/1976,Northeastern,Bill O'Neill,D,FR,1,0,0,0,1975-76
-01/06/1976,Northeastern,Bob Boileau,D,FR,1,0,0,0,1975-76
+01/06/1976,Northeastern,Bob Boileau,F,FR,1,0,0,0,1975-76
 01/06/1976,Northeastern,Bob Dudley,D,JR,1,0,0,0,1975-76
 01/06/1976,Northeastern,Bob Sunderland,D,JR,1,0,0,0,1975-76
 01/06/1976,Northeastern,Chris Bannerman,D,SR,1,0,0,0,1975-76
@@ -11082,7 +11082,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/06/1976,Northeastern,Vince Mullins,F,,1,0,0,0,1975-76
 01/09/1976,Clarkson,Bill Buckton,F,SR,1,0,0,0,1975-76
 01/09/1976,Clarkson,Bill O'Neill,D,FR,1,0,0,0,1975-76
-01/09/1976,Clarkson,Bob Boileau,D,FR,1,0,0,0,1975-76
+01/09/1976,Clarkson,Bob Boileau,F,FR,1,0,0,0,1975-76
 01/09/1976,Clarkson,Bob Dudley,D,JR,1,0,0,0,1975-76
 01/09/1976,Clarkson,Bob Sunderland,D,JR,1,0,0,0,1975-76
 01/09/1976,Clarkson,Chris Bannerman,D,SR,1,0,0,0,1975-76
@@ -11096,7 +11096,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/09/1976,Clarkson,Mike Fidler,F,SO,1,0,0,0,1975-76
 01/09/1976,Clarkson,Vince Mullins,F,,1,0,0,0,1975-76
 01/10/1976,St. Lawrence,Bill O'Neill,D,FR,1,0,0,0,1975-76
-01/10/1976,St. Lawrence,Bob Boileau,D,FR,1,0,0,0,1975-76
+01/10/1976,St. Lawrence,Bob Boileau,F,FR,1,0,0,0,1975-76
 01/10/1976,St. Lawrence,Bob Dudley,D,JR,1,0,0,0,1975-76
 01/10/1976,St. Lawrence,Bob Sunderland,D,JR,1,0,0,0,1975-76
 01/10/1976,St. Lawrence,Chris Bannerman,D,SR,1,0,0,0,1975-76
@@ -11108,7 +11108,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/10/1976,St. Lawrence,Peter Brown,D,SR,1,0,0,0,1975-76
 01/10/1976,St. Lawrence,Vince Mullins,F,,1,0,0,0,1975-76
 01/13/1976,Vermont,Bill O'Neill,D,FR,1,0,0,0,1975-76
-01/13/1976,Vermont,Bob Boileau,D,FR,1,0,0,0,1975-76
+01/13/1976,Vermont,Bob Boileau,F,FR,1,0,0,0,1975-76
 01/13/1976,Vermont,Bob Sunderland,D,JR,1,0,0,0,1975-76
 01/13/1976,Vermont,Chris Bannerman,D,SR,1,0,0,0,1975-76
 01/13/1976,Vermont,Jack O'Callahan,D,FR,1,0,0,0,1975-76
@@ -11121,7 +11121,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/13/1976,Vermont,Vince Mullins,F,,1,0,0,0,1975-76
 01/16/1976,Boston College,Bill Buckton,F,SR,1,0,0,0,1975-76
 01/16/1976,Boston College,Bill O'Neill,D,FR,1,0,0,0,1975-76
-01/16/1976,Boston College,Bob Boileau,D,FR,1,0,0,0,1975-76
+01/16/1976,Boston College,Bob Boileau,F,FR,1,0,0,0,1975-76
 01/16/1976,Boston College,Bob Sunderland,D,JR,1,0,0,0,1975-76
 01/16/1976,Boston College,Chris Bannerman,D,SR,1,0,0,0,1975-76
 01/16/1976,Boston College,Gary Fay,D,JR,1,0,0,0,1975-76
@@ -11138,7 +11138,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/16/1976,Boston College,Vince Mullins,F,,1,0,0,0,1975-76
 01/20/1976,New Hampshire,Bill Buckton,F,SR,1,0,0,0,1975-76
 01/20/1976,New Hampshire,Bill O'Neill,D,FR,1,0,0,0,1975-76
-01/20/1976,New Hampshire,Bob Boileau,D,FR,1,0,0,0,1975-76
+01/20/1976,New Hampshire,Bob Boileau,F,FR,1,0,0,0,1975-76
 01/20/1976,New Hampshire,Bob Sunderland,D,JR,1,0,0,0,1975-76
 01/20/1976,New Hampshire,Chris Bannerman,D,SR,1,0,0,0,1975-76
 01/20/1976,New Hampshire,Jack O'Callahan,D,FR,1,0,0,0,1975-76
@@ -11152,7 +11152,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/20/1976,New Hampshire,Rick Meagher,F,JR,1,0,0,0,1975-76
 01/20/1976,New Hampshire,Vince Mullins,F,,1,0,0,0,1975-76
 01/23/1976,Merrimack,Bill O'Neill,D,FR,1,0,0,0,1975-76
-01/23/1976,Merrimack,Bob Boileau,D,FR,1,0,0,0,1975-76
+01/23/1976,Merrimack,Bob Boileau,F,FR,1,0,0,0,1975-76
 01/23/1976,Merrimack,Chris Bannerman,D,SR,1,0,0,0,1975-76
 01/23/1976,Merrimack,Jack O'Callahan,D,FR,1,0,0,0,1975-76
 01/23/1976,Merrimack,Jerry Gryp,D,SR,1,0,0,0,1975-76
@@ -11164,7 +11164,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/23/1976,Merrimack,Mike Fidler,F,SO,1,0,0,0,1975-76
 01/23/1976,Merrimack,Vince Mullins,F,,1,0,0,0,1975-76
 01/27/1976,Brown,Bill O'Neill,D,FR,1,0,0,0,1975-76
-01/27/1976,Brown,Bob Boileau,D,FR,1,0,0,0,1975-76
+01/27/1976,Brown,Bob Boileau,F,FR,1,0,0,0,1975-76
 01/27/1976,Brown,Chris Bannerman,D,SR,1,0,0,0,1975-76
 01/27/1976,Brown,John McClellan,F,JR,1,0,0,0,1975-76
 01/27/1976,Brown,Marc Hetnik,F,FR,1,0,0,0,1975-76
@@ -11174,7 +11174,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/30/1976,Vermont,Bill Buckton,F,SR,1,0,0,0,1975-76
 01/30/1976,Vermont,Bill O'Neill,D,FR,1,0,0,0,1975-76
 01/30/1976,Vermont,Bill Robbins,F,SR,1,0,0,0,1975-76
-01/30/1976,Vermont,Bob Boileau,D,FR,1,0,0,0,1975-76
+01/30/1976,Vermont,Bob Boileau,F,FR,1,0,0,0,1975-76
 01/30/1976,Vermont,Bob Dudley,D,JR,1,0,0,0,1975-76
 01/30/1976,Vermont,Bob Sunderland,D,JR,1,0,0,0,1975-76
 01/30/1976,Vermont,Chris Bannerman,D,SR,1,0,0,0,1975-76
@@ -11194,7 +11194,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/30/1976,Vermont,Terry Meagher,F,SR,1,0,0,0,1975-76
 01/30/1976,Vermont,Vince Mullins,F,,1,0,0,0,1975-76
 02/02/1976,Harvard,Bill O'Neill,D,FR,1,0,0,0,1975-76
-02/02/1976,Harvard,Bob Boileau,D,FR,1,0,0,0,1975-76
+02/02/1976,Harvard,Bob Boileau,F,FR,1,0,0,0,1975-76
 02/02/1976,Harvard,Chris Bannerman,D,SR,1,0,0,0,1975-76
 02/02/1976,Harvard,Gary Fay,D,JR,1,0,0,0,1975-76
 02/02/1976,Harvard,John Fox,D,FR,1,0,0,0,1975-76
@@ -11204,7 +11204,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/02/1976,Harvard,Mickey Mullen,F,FR,1,0,0,0,1975-76
 02/02/1976,Harvard,Vince Mullins,F,,1,0,0,0,1975-76
 02/06/1976,Colgate,Bill O'Neill,D,FR,1,0,0,0,1975-76
-02/06/1976,Colgate,Bob Boileau,D,FR,1,0,0,0,1975-76
+02/06/1976,Colgate,Bob Boileau,F,FR,1,0,0,0,1975-76
 02/06/1976,Colgate,Chris Bannerman,D,SR,1,0,0,0,1975-76
 02/06/1976,Colgate,John Fox,D,FR,1,0,0,0,1975-76
 02/06/1976,Colgate,Ken Kuzyk,F,SR,1,0,0,0,1975-76
@@ -11214,7 +11214,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/09/1976,Boston College,Bill Buckton,F,SR,1,0,0,0,1975-76
 02/09/1976,Boston College,Bill O'Neill,D,FR,1,0,0,0,1975-76
 02/09/1976,Boston College,Bill Robbins,F,SR,1,0,0,0,1975-76
-02/09/1976,Boston College,Bob Boileau,D,FR,1,0,0,0,1975-76
+02/09/1976,Boston College,Bob Boileau,F,FR,1,0,0,0,1975-76
 02/09/1976,Boston College,Bob Sunderland,D,JR,1,0,0,0,1975-76
 02/09/1976,Boston College,Chris Bannerman,D,SR,1,0,0,0,1975-76
 02/09/1976,Boston College,Jack O'Callahan,D,FR,1,0,0,0,1975-76
@@ -11230,7 +11230,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/09/1976,Boston College,Vince Mullins,F,,1,0,0,0,1975-76
 02/14/1976,Rensselaer,Bill O'Neill,D,FR,1,0,0,0,1975-76
 02/14/1976,Rensselaer,Bill Robbins,F,SR,1,0,0,0,1975-76
-02/14/1976,Rensselaer,Bob Boileau,D,FR,1,0,0,0,1975-76
+02/14/1976,Rensselaer,Bob Boileau,F,FR,1,0,0,0,1975-76
 02/14/1976,Rensselaer,Bob Dudley,D,JR,1,0,0,0,1975-76
 02/14/1976,Rensselaer,Chris Bannerman,D,SR,1,0,0,0,1975-76
 02/14/1976,Rensselaer,Jerry Gryp,D,SR,1,0,0,0,1975-76
@@ -11243,7 +11243,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/18/1976,Boston College,Bill Buckton,F,SR,1,0,0,0,1975-76
 02/18/1976,Boston College,Bill O'Neill,D,FR,1,0,0,0,1975-76
 02/18/1976,Boston College,Bill Robbins,F,SR,1,0,0,0,1975-76
-02/18/1976,Boston College,Bob Boileau,D,FR,1,0,0,0,1975-76
+02/18/1976,Boston College,Bob Boileau,F,FR,1,0,0,0,1975-76
 02/18/1976,Boston College,Chris Bannerman,D,SR,1,0,0,0,1975-76
 02/18/1976,Boston College,Jack O'Callahan,D,FR,1,0,0,0,1975-76
 02/18/1976,Boston College,Jerry Gryp,D,SR,1,0,0,0,1975-76
@@ -11254,7 +11254,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/18/1976,Boston College,Rick Meagher,F,JR,1,0,0,0,1975-76
 02/18/1976,Boston College,Vince Mullins,F,,1,0,0,0,1975-76
 02/21/1976,Yale,Bill O'Neill,D,FR,1,0,0,0,1975-76
-02/21/1976,Yale,Bob Boileau,D,FR,1,0,0,0,1975-76
+02/21/1976,Yale,Bob Boileau,F,FR,1,0,0,0,1975-76
 02/21/1976,Yale,Chris Bannerman,D,SR,1,0,0,0,1975-76
 02/21/1976,Yale,John Fox,D,FR,1,0,0,0,1975-76
 02/21/1976,Yale,John McClellan,F,JR,1,0,0,0,1975-76
@@ -11262,7 +11262,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/21/1976,Yale,Vince Mullins,F,,1,0,0,0,1975-76
 02/28/1976,Northeastern,Bill Buckton,F,SR,1,0,0,0,1975-76
 02/28/1976,Northeastern,Bill O'Neill,D,FR,1,0,0,0,1975-76
-02/28/1976,Northeastern,Bob Boileau,D,FR,1,0,0,0,1975-76
+02/28/1976,Northeastern,Bob Boileau,F,FR,1,0,0,0,1975-76
 02/28/1976,Northeastern,Bob Dudley,D,JR,1,0,0,0,1975-76
 02/28/1976,Northeastern,Bob Sunderland,D,JR,1,0,0,0,1975-76
 02/28/1976,Northeastern,Chris Bannerman,D,SR,1,0,0,0,1975-76
@@ -11276,7 +11276,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/28/1976,Northeastern,Terry Meagher,F,SR,1,0,0,0,1975-76
 03/02/1976,Cornell,Bill O'Neill,D,FR,1,0,0,0,1975-76
 03/02/1976,Cornell,Bill Robbins,F,SR,1,0,0,0,1975-76
-03/02/1976,Cornell,Bob Boileau,D,FR,1,0,0,0,1975-76
+03/02/1976,Cornell,Bob Boileau,F,FR,1,0,0,0,1975-76
 03/02/1976,Cornell,Chris Bannerman,D,SR,1,0,0,0,1975-76
 03/02/1976,Cornell,John Fox,D,FR,1,0,0,0,1975-76
 03/02/1976,Cornell,John McClellan,F,JR,1,0,0,0,1975-76
@@ -11288,7 +11288,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/05/1976,Providence,Bill Buckton,F,SR,1,0,0,0,1975-76
 03/05/1976,Providence,Bill O'Neill,D,FR,1,0,0,0,1975-76
 03/05/1976,Providence,Bill Robbins,F,SR,1,0,0,0,1975-76
-03/05/1976,Providence,Bob Boileau,D,FR,1,0,0,0,1975-76
+03/05/1976,Providence,Bob Boileau,F,FR,1,0,0,0,1975-76
 03/05/1976,Providence,Chris Bannerman,D,SR,1,0,0,0,1975-76
 03/05/1976,Providence,John Fox,D,FR,1,0,0,0,1975-76
 03/05/1976,Providence,John McClellan,F,JR,1,0,0,0,1975-76
@@ -11301,7 +11301,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/09/1976,Boston College,Bill Buckton,F,SR,1,0,0,0,1975-76
 03/09/1976,Boston College,Bill O'Neill,D,FR,1,0,0,0,1975-76
 03/09/1976,Boston College,Bill Robbins,F,SR,1,0,0,0,1975-76
-03/09/1976,Boston College,Bob Boileau,D,FR,1,0,0,0,1975-76
+03/09/1976,Boston College,Bob Boileau,F,FR,1,0,0,0,1975-76
 03/09/1976,Boston College,Bob Sunderland,D,JR,1,0,0,0,1975-76
 03/09/1976,Boston College,Chris Bannerman,D,SR,1,0,0,0,1975-76
 03/09/1976,Boston College,Jack O'Callahan,D,FR,1,0,0,0,1975-76
@@ -11314,7 +11314,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/09/1976,Boston College,Rick Meagher,F,JR,1,0,0,0,1975-76
 03/09/1976,Boston College,Vince Mullins,F,,1,0,0,0,1975-76
 03/12/1976,Harvard,Bill O'Neill,D,FR,1,0,0,0,1975-76
-03/12/1976,Harvard,Bob Boileau,D,FR,1,0,0,0,1975-76
+03/12/1976,Harvard,Bob Boileau,F,FR,1,0,0,0,1975-76
 03/12/1976,Harvard,Chris Bannerman,D,SR,1,0,0,0,1975-76
 03/12/1976,Harvard,John Fox,D,FR,1,0,0,0,1975-76
 03/12/1976,Harvard,John McClellan,F,JR,1,0,0,0,1975-76
@@ -11325,7 +11325,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/12/1976,Harvard,Vince Mullins,F,,1,0,0,0,1975-76
 03/13/1976,Brown,Bill O'Neill,D,FR,1,0,0,0,1975-76
 03/13/1976,Brown,Bill Robbins,F,SR,1,0,0,0,1975-76
-03/13/1976,Brown,Bob Boileau,D,FR,1,0,0,0,1975-76
+03/13/1976,Brown,Bob Boileau,F,FR,1,0,0,0,1975-76
 03/13/1976,Brown,Bob Sunderland,D,JR,1,0,0,0,1975-76
 03/13/1976,Brown,Chris Bannerman,D,SR,1,0,0,0,1975-76
 03/13/1976,Brown,Jack O'Callahan,D,FR,1,0,0,0,1975-76
@@ -11341,7 +11341,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/26/1976,Minnesota,Bill Buckton,F,SR,1,0,0,0,1975-76
 03/26/1976,Minnesota,Bill O'Neill,D,FR,1,0,0,0,1975-76
 03/26/1976,Minnesota,Bill Robbins,F,SR,1,0,0,0,1975-76
-03/26/1976,Minnesota,Bob Boileau,D,FR,1,0,0,0,1975-76
+03/26/1976,Minnesota,Bob Boileau,F,FR,1,0,0,0,1975-76
 03/26/1976,Minnesota,Bob Dudley,D,JR,1,0,0,0,1975-76
 03/26/1976,Minnesota,Bob Sunderland,D,JR,1,0,0,0,1975-76
 03/26/1976,Minnesota,Chris Bannerman,D,SR,1,0,0,0,1975-76
@@ -11357,7 +11357,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/26/1976,Minnesota,Terry Meagher,F,SR,1,0,0,0,1975-76
 03/26/1976,Minnesota,Vince Mullins,F,,1,0,0,0,1975-76
 03/27/1976,Brown,Bill O'Neill,D,FR,1,0,0,0,1975-76
-03/27/1976,Brown,Bob Boileau,D,FR,1,0,0,0,1975-76
+03/27/1976,Brown,Bob Boileau,F,FR,1,0,0,0,1975-76
 03/27/1976,Brown,Bob Dudley,D,JR,1,0,0,0,1975-76
 03/27/1976,Brown,Chris Bannerman,D,SR,1,0,0,0,1975-76
 03/27/1976,Brown,John Fox,D,FR,1,0,0,0,1975-76
@@ -11368,7 +11368,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/27/1976,Brown,Vince Mullins,F,,1,0,0,0,1975-76
 11/19/1976,Bowling Green,Bill LeBlond,F,FR,1,0,0,0,1976-77
 11/19/1976,Bowling Green,Bill O'Neill,D,SO,1,0,0,0,1976-77
-11/19/1976,Bowling Green,Bob Boileau,D,SO,1,0,0,0,1976-77
+11/19/1976,Bowling Green,Bob Boileau,F,SO,1,0,0,0,1976-77
 11/19/1976,Bowling Green,Dave Silk,F,FR,1,0,0,0,1976-77
 11/19/1976,Bowling Green,Dick Lamby,D,JR,1,0,0,0,1976-77
 11/19/1976,Bowling Green,Gary Fay,D,SR,1,0,0,0,1976-77
@@ -11386,7 +11386,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 11/19/1976,Bowling Green,Tony Meagher,F,FR,1,0,0,0,1976-77
 11/19/1976,Bowling Green,Vince Mullins,F,,1,0,0,0,1976-77
 11/20/1976,Bowling Green,Bill LeBlond,F,FR,1,0,0,0,1976-77
-11/20/1976,Bowling Green,Bob Boileau,D,SO,1,0,0,0,1976-77
+11/20/1976,Bowling Green,Bob Boileau,F,SO,1,0,0,0,1976-77
 11/20/1976,Bowling Green,Dick Lamby,D,JR,1,0,0,0,1976-77
 11/20/1976,Bowling Green,Gary Fay,D,SR,1,0,0,0,1976-77
 11/20/1976,Bowling Green,Jack O'Callahan,D,SO,1,0,0,0,1976-77
@@ -11403,7 +11403,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 11/20/1976,Bowling Green,Tony Meagher,F,FR,1,0,0,0,1976-77
 11/20/1976,Bowling Green,Vince Mullins,F,,1,0,0,0,1976-77
 11/28/1976,Providence,Bill LeBlond,F,FR,1,0,0,0,1976-77
-11/28/1976,Providence,Bob Boileau,D,SO,1,0,0,0,1976-77
+11/28/1976,Providence,Bob Boileau,F,SO,1,0,0,0,1976-77
 11/28/1976,Providence,Bob Dudley,D,SR,1,0,0,0,1976-77
 11/28/1976,Providence,Dick Lamby,D,JR,1,0,0,0,1976-77
 11/28/1976,Providence,Jack O'Callahan,D,SO,1,0,0,0,1976-77
@@ -11419,7 +11419,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 11/28/1976,Providence,Tony Meagher,F,FR,1,0,0,0,1976-77
 11/28/1976,Providence,Vince Mullins,F,,1,0,0,0,1976-77
 12/01/1976,Dartmouth,Bill LeBlond,F,FR,1,0,0,0,1976-77
-12/01/1976,Dartmouth,Bob Boileau,D,SO,1,0,0,0,1976-77
+12/01/1976,Dartmouth,Bob Boileau,F,SO,1,0,0,0,1976-77
 12/01/1976,Dartmouth,Dick Lamby,D,JR,1,0,0,0,1976-77
 12/01/1976,Dartmouth,Jim Craig,G,SO,1,0,0,0,1976-77
 12/01/1976,Dartmouth,John Fox,D,SO,1,0,0,0,1976-77
@@ -11434,7 +11434,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/01/1976,Dartmouth,Tony Meagher,F,FR,1,0,0,0,1976-77
 12/01/1976,Dartmouth,Vince Mullins,F,,1,0,0,0,1976-77
 12/04/1976,New Hampshire,Bill LeBlond,F,FR,1,0,0,0,1976-77
-12/04/1976,New Hampshire,Bob Boileau,D,SO,1,0,0,0,1976-77
+12/04/1976,New Hampshire,Bob Boileau,F,SO,1,0,0,0,1976-77
 12/04/1976,New Hampshire,Bob Dudley,D,SR,1,0,0,0,1976-77
 12/04/1976,New Hampshire,Dick Lamby,D,JR,1,0,0,0,1976-77
 12/04/1976,New Hampshire,Gary Fay,D,SR,1,0,0,0,1976-77
@@ -11478,7 +11478,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/10/1976,Princeton,Steve Gibson,F,,1,0,0,0,1976-77
 12/10/1976,Princeton,Vince Mullins,F,,1,0,0,0,1976-77
 12/27/1976,Minnesota Duluth,Bill LeBlond,F,FR,1,0,0,0,1976-77
-12/27/1976,Minnesota Duluth,Bob Boileau,D,SO,1,0,0,0,1976-77
+12/27/1976,Minnesota Duluth,Bob Boileau,F,SO,1,0,0,0,1976-77
 12/27/1976,Minnesota Duluth,Gary Fay,D,SR,1,0,0,0,1976-77
 12/27/1976,Minnesota Duluth,Jack O'Callahan,D,SO,1,0,0,0,1976-77
 12/27/1976,Minnesota Duluth,Jim Craig,G,SO,1,0,0,0,1976-77
@@ -11526,7 +11526,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/03/1977,St. Lawrence,Pat McMahon,D,,1,0,0,0,1976-77
 01/03/1977,St. Lawrence,Steve Gibson,F,,1,0,0,0,1976-77
 01/03/1977,St. Lawrence,Vince Mullins,F,,1,0,0,0,1976-77
-01/08/1977,Cornell,Bob Boileau,D,SO,1,0,0,0,1976-77
+01/08/1977,Cornell,Bob Boileau,F,SO,1,0,0,0,1976-77
 01/08/1977,Cornell,Dick Lamby,D,JR,1,0,0,0,1976-77
 01/08/1977,Cornell,Jack O'Callahan,D,SO,1,0,0,0,1976-77
 01/08/1977,Cornell,Jim Craig,G,SO,1,0,0,0,1976-77
@@ -11551,7 +11551,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/12/1977,New Hampshire,Pat McMahon,D,,1,0,0,0,1976-77
 01/12/1977,New Hampshire,Steve Gibson,F,,1,0,0,0,1976-77
 01/12/1977,New Hampshire,Vince Mullins,F,,1,0,0,0,1976-77
-01/14/1977,Colgate,Bob Boileau,D,SO,1,0,0,0,1976-77
+01/14/1977,Colgate,Bob Boileau,F,SO,1,0,0,0,1976-77
 01/14/1977,Colgate,Dave Silk,F,FR,1,0,0,0,1976-77
 01/14/1977,Colgate,Jack O'Callahan,D,SO,1,0,0,0,1976-77
 01/14/1977,Colgate,Jim Craig,G,SO,1,0,0,0,1976-77
@@ -11621,7 +11621,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/29/1977,St. Lawrence,Steve Gibson,F,,1,0,0,0,1976-77
 01/29/1977,St. Lawrence,Tony Meagher,F,FR,1,0,0,0,1976-77
 01/29/1977,St. Lawrence,Vince Mullins,F,,1,0,0,0,1976-77
-02/03/1977,Brown,Bob Boileau,D,SO,1,0,0,0,1976-77
+02/03/1977,Brown,Bob Boileau,F,SO,1,0,0,0,1976-77
 02/03/1977,Brown,Gary Fay,D,SR,1,0,0,0,1976-77
 02/03/1977,Brown,Jim Craig,G,SO,1,0,0,0,1976-77
 02/03/1977,Brown,John McClellan,F,SR,1,0,0,0,1976-77
@@ -11645,7 +11645,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/07/1977,Northeastern,Vince Mullins,F,,1,0,0,0,1976-77
 02/09/1977,Merrimack,Bill LeBlond,F,FR,1,0,0,0,1976-77
 02/09/1977,Merrimack,Bill O'Neill,D,SO,1,0,0,0,1976-77
-02/09/1977,Merrimack,Bob Boileau,D,SO,1,0,0,0,1976-77
+02/09/1977,Merrimack,Bob Boileau,F,SO,1,0,0,0,1976-77
 02/09/1977,Merrimack,Gary Fay,D,SR,1,0,0,0,1976-77
 02/09/1977,Merrimack,Jim Craig,G,SO,1,0,0,0,1976-77
 02/09/1977,Merrimack,John Fox,D,SO,1,0,0,0,1976-77
@@ -11656,7 +11656,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/09/1977,Merrimack,Steve Gibson,F,,1,0,0,0,1976-77
 02/09/1977,Merrimack,Vince Mullins,F,,1,0,0,0,1976-77
 02/11/1977,Rensselaer,Bill O'Neill,D,SO,1,0,0,0,1976-77
-02/11/1977,Rensselaer,Bob Boileau,D,SO,1,0,0,0,1976-77
+02/11/1977,Rensselaer,Bob Boileau,F,SO,1,0,0,0,1976-77
 02/11/1977,Rensselaer,Dave Silk,F,FR,1,0,0,0,1976-77
 02/11/1977,Rensselaer,John Fox,D,SO,1,0,0,0,1976-77
 02/11/1977,Rensselaer,John McClellan,F,SR,1,0,0,0,1976-77
@@ -11670,7 +11670,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/11/1977,Rensselaer,Vince Mullins,F,,1,0,0,0,1976-77
 02/14/1977,Harvard,Bill LeBlond,F,FR,1,0,0,0,1976-77
 02/14/1977,Harvard,Bill O'Neill,D,SO,1,0,0,0,1976-77
-02/14/1977,Harvard,Bob Boileau,D,SO,1,0,0,0,1976-77
+02/14/1977,Harvard,Bob Boileau,F,SO,1,0,0,0,1976-77
 02/14/1977,Harvard,Gary Fay,D,SR,1,0,0,0,1976-77
 02/14/1977,Harvard,Jack O'Callahan,D,SO,1,0,0,0,1976-77
 02/14/1977,Harvard,Jim Craig,G,SO,1,0,0,0,1976-77
@@ -11696,7 +11696,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/19/1977,Yale,Steve Gibson,F,,1,0,0,0,1976-77
 02/20/1977,Clarkson,Bill LeBlond,F,FR,1,0,0,0,1976-77
 02/20/1977,Clarkson,Bill O'Neill,D,SO,1,0,0,0,1976-77
-02/20/1977,Clarkson,Bob Boileau,D,SO,1,0,0,0,1976-77
+02/20/1977,Clarkson,Bob Boileau,F,SO,1,0,0,0,1976-77
 02/20/1977,Clarkson,Jack O'Callahan,D,SO,1,0,0,0,1976-77
 02/20/1977,Clarkson,Jim Craig,G,SO,1,0,0,0,1976-77
 02/20/1977,Clarkson,John Fox,D,SO,1,0,0,0,1976-77
@@ -11735,7 +11735,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/26/1977,Boston College,Steve Gibson,F,,1,0,0,0,1976-77
 02/26/1977,Boston College,Tony Meagher,F,FR,1,0,0,0,1976-77
 02/26/1977,Boston College,Vince Mullins,F,,1,0,0,0,1976-77
-02/28/1977,Vermont,Bob Boileau,D,SO,1,0,0,0,1976-77
+02/28/1977,Vermont,Bob Boileau,F,SO,1,0,0,0,1976-77
 02/28/1977,Vermont,Bob Dudley,D,SR,1,0,0,0,1976-77
 02/28/1977,Vermont,Dick Lamby,D,JR,1,0,0,0,1976-77
 02/28/1977,Vermont,Jim Craig,G,SO,1,0,0,0,1976-77
@@ -11751,7 +11751,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/28/1977,Vermont,Steve Gibson,F,,1,0,0,0,1976-77
 02/28/1977,Vermont,Vince Mullins,F,,1,0,0,0,1976-77
 03/05/1977,Providence,Bill LeBlond,F,FR,1,0,0,0,1976-77
-03/05/1977,Providence,Bob Boileau,D,SO,1,0,0,0,1976-77
+03/05/1977,Providence,Bob Boileau,F,SO,1,0,0,0,1976-77
 03/05/1977,Providence,Bob Dudley,D,SR,1,0,0,0,1976-77
 03/05/1977,Providence,Gary Fay,D,SR,1,0,0,0,1976-77
 03/05/1977,Providence,Jim Craig,G,SO,1,0,0,0,1976-77
@@ -11768,7 +11768,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/05/1977,Providence,Vince Mullins,F,,1,0,0,0,1976-77
 03/08/1977,Boston College,Bill LeBlond,F,FR,1,0,0,0,1976-77
 03/08/1977,Boston College,Bill O'Neill,D,SO,1,0,0,0,1976-77
-03/08/1977,Boston College,Bob Boileau,D,SO,1,0,0,0,1976-77
+03/08/1977,Boston College,Bob Boileau,F,SO,1,0,0,0,1976-77
 03/08/1977,Boston College,Jim Craig,G,SO,1,0,0,0,1976-77
 03/08/1977,Boston College,John Fox,D,SO,1,0,0,0,1976-77
 03/08/1977,Boston College,John McClellan,F,SR,1,0,0,0,1976-77
@@ -11788,7 +11788,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/11/1977,Clarkson,Steve Gibson,F,,1,0,0,0,1976-77
 03/11/1977,Clarkson,Vince Mullins,F,,1,0,0,0,1976-77
 03/12/1977,New Hampshire,Bill LeBlond,F,FR,1,0,0,0,1976-77
-03/12/1977,New Hampshire,Bob Boileau,D,SO,1,0,0,0,1976-77
+03/12/1977,New Hampshire,Bob Boileau,F,SO,1,0,0,0,1976-77
 03/12/1977,New Hampshire,Bob Dudley,D,SR,1,0,0,0,1976-77
 03/12/1977,New Hampshire,Dick Lamby,D,JR,1,0,0,0,1976-77
 03/12/1977,New Hampshire,Jim Craig,G,SO,1,0,0,0,1976-77
@@ -11801,7 +11801,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/12/1977,New Hampshire,Vince Mullins,F,,1,0,0,0,1976-77
 03/24/1977,Michigan,Bill LeBlond,F,FR,1,0,0,0,1976-77
 03/24/1977,Michigan,Bill O'Neill,D,SO,1,0,0,0,1976-77
-03/24/1977,Michigan,Bob Boileau,D,SO,1,0,0,0,1976-77
+03/24/1977,Michigan,Bob Boileau,F,SO,1,0,0,0,1976-77
 03/24/1977,Michigan,Bob Dudley,D,SR,1,0,0,0,1976-77
 03/24/1977,Michigan,Gary Fay,D,SR,1,0,0,0,1976-77
 03/24/1977,Michigan,Jack O'Callahan,D,SO,1,0,0,0,1976-77
@@ -11818,7 +11818,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/24/1977,Michigan,Tony Meagher,F,FR,1,0,0,0,1976-77
 03/24/1977,Michigan,Vince Mullins,F,,1,0,0,0,1976-77
 03/26/1977,New Hampshire,Bill LeBlond,F,FR,1,0,0,0,1976-77
-03/26/1977,New Hampshire,Bob Boileau,D,SO,1,0,0,0,1976-77
+03/26/1977,New Hampshire,Bob Boileau,F,SO,1,0,0,0,1976-77
 03/26/1977,New Hampshire,Dick Lamby,D,JR,1,0,0,0,1976-77
 03/26/1977,New Hampshire,Jack O'Callahan,D,SO,1,0,0,0,1976-77
 03/26/1977,New Hampshire,Jim Craig,G,SO,1,0,0,0,1976-77
@@ -11850,7 +11850,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 11/27/1977,Providence,Tim Kimball,F,FR,1,0,0,0,1977-78
 11/27/1977,Providence,Todd Johnson,F,FR,1,0,0,0,1977-78
 11/30/1977,Dartmouth,Bill O'Neill,D,JR,1,0,0,0,1977-78
-11/30/1977,Dartmouth,Bob Boileau,D,JR,1,0,0,0,1977-78
+11/30/1977,Dartmouth,Bob Boileau,F,JR,1,0,0,0,1977-78
 11/30/1977,Dartmouth,Dick Lamby,D,SR,1,0,0,0,1977-78
 11/30/1977,Dartmouth,Jack O'Callahan,D,JR,1,0,0,0,1977-78
 11/30/1977,Dartmouth,Jim Craig,G,JR,1,0,0,0,1977-78
@@ -11944,7 +11944,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/04/1978,Cornell,Tony Meagher,F,SO,1,0,0,0,1977-78
 01/07/1978,Princeton,Bill Cotter,F,FR,1,0,0,0,1977-78
 01/07/1978,Princeton,Bill O'Neill,D,JR,1,0,0,0,1977-78
-01/07/1978,Princeton,Bob Boileau,D,JR,1,0,0,0,1977-78
+01/07/1978,Princeton,Bob Boileau,F,JR,1,0,0,0,1977-78
 01/07/1978,Princeton,Daryl MacLeod,F,FR,1,0,0,0,1977-78
 01/07/1978,Princeton,Dave Silk,F,SO,1,0,0,0,1977-78
 01/07/1978,Princeton,Jack O'Callahan,D,JR,1,0,0,0,1977-78
@@ -11958,7 +11958,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/07/1978,Princeton,Todd Johnson,F,FR,1,0,0,0,1977-78
 01/11/1978,New Hampshire,Bill Cotter,F,FR,1,0,0,0,1977-78
 01/11/1978,New Hampshire,Bill LeBlond,F,SO,1,0,0,0,1977-78
-01/11/1978,New Hampshire,Bob Boileau,D,JR,1,0,0,0,1977-78
+01/11/1978,New Hampshire,Bob Boileau,F,JR,1,0,0,0,1977-78
 01/11/1978,New Hampshire,Daryl MacLeod,F,FR,1,0,0,0,1977-78
 01/11/1978,New Hampshire,Dave Silk,F,SO,1,0,0,0,1977-78
 01/11/1978,New Hampshire,Jack O'Callahan,D,JR,1,0,0,0,1977-78
@@ -11973,7 +11973,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/11/1978,New Hampshire,Todd Johnson,F,FR,1,0,0,0,1977-78
 01/13/1978,St. Lawrence,Bill Cotter,F,FR,1,0,0,0,1977-78
 01/13/1978,St. Lawrence,Bill O'Neill,D,JR,1,0,0,0,1977-78
-01/13/1978,St. Lawrence,Bob Boileau,D,JR,1,0,0,0,1977-78
+01/13/1978,St. Lawrence,Bob Boileau,F,JR,1,0,0,0,1977-78
 01/13/1978,St. Lawrence,Daryl MacLeod,F,FR,1,0,0,0,1977-78
 01/13/1978,St. Lawrence,Dave Silk,F,SO,1,0,0,0,1977-78
 01/13/1978,St. Lawrence,Jim Craig,G,JR,1,0,0,0,1977-78
@@ -11987,7 +11987,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/13/1978,St. Lawrence,Todd Johnson,F,FR,1,0,0,0,1977-78
 01/14/1978,Clarkson,Bill LeBlond,F,SO,1,0,0,0,1977-78
 01/14/1978,Clarkson,Bill O'Neill,D,JR,1,0,0,0,1977-78
-01/14/1978,Clarkson,Bob Boileau,D,JR,1,0,0,0,1977-78
+01/14/1978,Clarkson,Bob Boileau,F,JR,1,0,0,0,1977-78
 01/14/1978,Clarkson,Daryl MacLeod,F,FR,1,0,0,0,1977-78
 01/14/1978,Clarkson,Dave Silk,F,SO,1,0,0,0,1977-78
 01/14/1978,Clarkson,Jim Craig,G,JR,1,0,0,0,1977-78
@@ -12004,7 +12004,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/14/1978,Clarkson,Tony Meagher,F,SO,1,0,0,0,1977-78
 01/17/1978,Northeastern,Bill Cotter,F,FR,1,0,0,0,1977-78
 01/17/1978,Northeastern,Bill O'Neill,D,JR,1,0,0,0,1977-78
-01/17/1978,Northeastern,Bob Boileau,D,JR,1,0,0,0,1977-78
+01/17/1978,Northeastern,Bob Boileau,F,JR,1,0,0,0,1977-78
 01/17/1978,Northeastern,Daryl MacLeod,F,FR,1,0,0,0,1977-78
 01/17/1978,Northeastern,Jim Craig,G,JR,1,0,0,0,1977-78
 01/17/1978,Northeastern,John Corriveau,F,JR,1,0,0,0,1977-78
@@ -12018,7 +12018,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/21/1978,Boston College,Bill Cotter,F,FR,1,0,0,0,1977-78
 01/21/1978,Boston College,Bill LeBlond,F,SO,1,0,0,0,1977-78
 01/21/1978,Boston College,Bill O'Neill,D,JR,1,0,0,0,1977-78
-01/21/1978,Boston College,Bob Boileau,D,JR,1,0,0,0,1977-78
+01/21/1978,Boston College,Bob Boileau,F,JR,1,0,0,0,1977-78
 01/21/1978,Boston College,Daryl MacLeod,F,FR,1,0,0,0,1977-78
 01/21/1978,Boston College,Jim Craig,G,JR,1,0,0,0,1977-78
 01/21/1978,Boston College,John Fox,D,JR,1,0,0,0,1977-78
@@ -12032,7 +12032,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/24/1978,Rensselaer,Bill Cotter,F,FR,1,0,0,0,1977-78
 01/24/1978,Rensselaer,Bill LeBlond,F,SO,1,0,0,0,1977-78
 01/24/1978,Rensselaer,Bill O'Neill,D,JR,1,0,0,0,1977-78
-01/24/1978,Rensselaer,Bob Boileau,D,JR,1,0,0,0,1977-78
+01/24/1978,Rensselaer,Bob Boileau,F,JR,1,0,0,0,1977-78
 01/24/1978,Rensselaer,Daryl MacLeod,F,FR,1,0,0,0,1977-78
 01/24/1978,Rensselaer,Jim Craig,G,JR,1,0,0,0,1977-78
 01/24/1978,Rensselaer,John Corriveau,F,JR,1,0,0,0,1977-78
@@ -12044,7 +12044,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/24/1978,Rensselaer,Tim Kimball,F,FR,1,0,0,0,1977-78
 01/24/1978,Rensselaer,Todd Johnson,F,FR,1,0,0,0,1977-78
 01/28/1978,Vermont,Bill Cotter,F,FR,1,0,0,0,1977-78
-01/28/1978,Vermont,Bob Boileau,D,JR,1,0,0,0,1977-78
+01/28/1978,Vermont,Bob Boileau,F,JR,1,0,0,0,1977-78
 01/28/1978,Vermont,Daryl MacLeod,F,FR,1,0,0,0,1977-78
 01/28/1978,Vermont,Dave Silk,F,SO,1,0,0,0,1977-78
 01/28/1978,Vermont,Jim Craig,G,JR,1,0,0,0,1977-78
@@ -12061,7 +12061,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/01/1978,Brown,Bill Cotter,F,FR,1,0,0,0,1977-78
 02/01/1978,Brown,Bill LeBlond,F,SO,1,0,0,0,1977-78
 02/01/1978,Brown,Bill O'Neill,D,JR,1,0,0,0,1977-78
-02/01/1978,Brown,Bob Boileau,D,JR,1,0,0,0,1977-78
+02/01/1978,Brown,Bob Boileau,F,JR,1,0,0,0,1977-78
 02/01/1978,Brown,Dick Lamby,D,SR,1,0,0,0,1977-78
 02/01/1978,Brown,Jack O'Callahan,D,JR,1,0,0,0,1977-78
 02/01/1978,Brown,Jim Craig,G,JR,1,0,0,0,1977-78
@@ -12077,7 +12077,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/04/1978,Providence,Bill Cotter,F,FR,1,0,0,0,1977-78
 02/04/1978,Providence,Bill LeBlond,F,SO,1,0,0,0,1977-78
 02/04/1978,Providence,Bill O'Neill,D,JR,1,0,0,0,1977-78
-02/04/1978,Providence,Bob Boileau,D,JR,1,0,0,0,1977-78
+02/04/1978,Providence,Bob Boileau,F,JR,1,0,0,0,1977-78
 02/04/1978,Providence,Daryl MacLeod,F,FR,1,0,0,0,1977-78
 02/04/1978,Providence,Dick Lamby,D,SR,1,0,0,0,1977-78
 02/04/1978,Providence,Jack O'Callahan,D,JR,1,0,0,0,1977-78
@@ -12110,7 +12110,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/16/1978,Boston College,Todd Johnson,F,FR,1,0,0,0,1977-78
 02/16/1978,Boston College,Tony Meagher,F,SO,1,0,0,0,1977-78
 02/18/1978,Yale,Bill Cotter,F,FR,1,0,0,0,1977-78
-02/18/1978,Yale,Bob Boileau,D,JR,1,0,0,0,1977-78
+02/18/1978,Yale,Bob Boileau,F,JR,1,0,0,0,1977-78
 02/18/1978,Yale,Daryl MacLeod,F,FR,1,0,0,0,1977-78
 02/18/1978,Yale,Jim Craig,G,JR,1,0,0,0,1977-78
 02/18/1978,Yale,John Corriveau,F,JR,1,0,0,0,1977-78
@@ -12148,7 +12148,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/25/1978,Colgate,Tim Kimball,F,FR,1,0,0,0,1977-78
 02/25/1978,Colgate,Todd Johnson,F,FR,1,0,0,0,1977-78
 03/01/1978,Harvard,Bill Cotter,F,FR,1,0,0,0,1977-78
-03/01/1978,Harvard,Bob Boileau,D,JR,1,0,0,0,1977-78
+03/01/1978,Harvard,Bob Boileau,F,JR,1,0,0,0,1977-78
 03/01/1978,Harvard,Jim Craig,G,JR,1,0,0,0,1977-78
 03/01/1978,Harvard,John Bethel,F,SO,1,0,0,0,1977-78
 03/01/1978,Harvard,John Corriveau,F,JR,1,0,0,0,1977-78
@@ -12160,7 +12160,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/01/1978,Harvard,Tim Kimball,F,FR,1,0,0,0,1977-78
 03/01/1978,Harvard,Todd Johnson,F,FR,1,0,0,0,1977-78
 03/01/1978,Harvard,Tony Meagher,F,SO,1,0,0,0,1977-78
-03/04/1978,Vermont,Bob Boileau,D,JR,1,0,0,0,1977-78
+03/04/1978,Vermont,Bob Boileau,F,JR,1,0,0,0,1977-78
 03/04/1978,Vermont,Daryl MacLeod,F,FR,1,0,0,0,1977-78
 03/04/1978,Vermont,Dave Silk,F,SO,1,0,0,0,1977-78
 03/04/1978,Vermont,Dick Lamby,D,SR,1,0,0,0,1977-78
@@ -12186,7 +12186,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/10/1978,Providence,Bill Cotter,F,FR,1,0,0,0,1977-78
 03/10/1978,Providence,Bill LeBlond,F,SO,1,0,0,0,1977-78
 03/10/1978,Providence,Bill O'Neill,D,JR,1,0,0,0,1977-78
-03/10/1978,Providence,Bob Boileau,D,JR,1,0,0,0,1977-78
+03/10/1978,Providence,Bob Boileau,F,JR,1,0,0,0,1977-78
 03/10/1978,Providence,Daryl MacLeod,F,FR,1,0,0,0,1977-78
 03/10/1978,Providence,Dave Silk,F,SO,1,0,0,0,1977-78
 03/10/1978,Providence,Jim Craig,G,JR,1,0,0,0,1977-78
@@ -12204,7 +12204,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/10/1978,Providence,Tony Meagher,F,SO,1,0,0,0,1977-78
 03/11/1978,Brown,Bill Cotter,F,FR,1,0,0,0,1977-78
 03/11/1978,Brown,Bill O'Neill,D,JR,1,0,0,0,1977-78
-03/11/1978,Brown,Bob Boileau,D,JR,1,0,0,0,1977-78
+03/11/1978,Brown,Bob Boileau,F,JR,1,0,0,0,1977-78
 03/11/1978,Brown,Daryl MacLeod,F,FR,1,0,0,0,1977-78
 03/11/1978,Brown,Jim Craig,G,JR,1,0,0,0,1977-78
 03/11/1978,Brown,John Corriveau,F,JR,1,0,0,0,1977-78
@@ -12215,7 +12215,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/19/1978,Providence,Bill Cotter,F,FR,1,0,0,0,1977-78
 03/19/1978,Providence,Bill LeBlond,F,SO,1,0,0,0,1977-78
 03/19/1978,Providence,Bill O'Neill,D,JR,1,0,0,0,1977-78
-03/19/1978,Providence,Bob Boileau,D,JR,1,0,0,0,1977-78
+03/19/1978,Providence,Bob Boileau,F,JR,1,0,0,0,1977-78
 03/19/1978,Providence,Daryl MacLeod,F,FR,1,0,0,0,1977-78
 03/19/1978,Providence,Jim Craig,G,JR,1,0,0,0,1977-78
 03/19/1978,Providence,John Corriveau,F,JR,1,0,0,0,1977-78
@@ -12231,7 +12231,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/23/1978,Wisconsin,Bill Cotter,F,FR,1,0,0,0,1977-78
 03/23/1978,Wisconsin,Bill LeBlond,F,SO,1,0,0,0,1977-78
 03/23/1978,Wisconsin,Bill O'Neill,D,JR,1,0,0,0,1977-78
-03/23/1978,Wisconsin,Bob Boileau,D,JR,1,0,0,0,1977-78
+03/23/1978,Wisconsin,Bob Boileau,F,JR,1,0,0,0,1977-78
 03/23/1978,Wisconsin,Daryl MacLeod,F,FR,1,0,0,0,1977-78
 03/23/1978,Wisconsin,Dick Lamby,D,SR,1,0,0,0,1977-78
 03/23/1978,Wisconsin,Jim Craig,G,JR,1,0,0,0,1977-78
@@ -12259,7 +12259,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/25/1978,Boston College,Scott Nieland,D,SO,1,0,0,0,1977-78
 03/25/1978,Boston College,Tim Kimball,F,FR,1,0,0,0,1977-78
 03/25/1978,Boston College,Todd Johnson,F,FR,1,0,0,0,1977-78
-11/18/1978,Toronto,Bob Boileau,D,SR,1,0,0,0,1978-79
+11/18/1978,Toronto,Bob Boileau,F,SR,1,0,0,0,1978-79
 11/18/1978,Toronto,Daryl MacLeod,F,SO,1,0,0,0,1978-79
 11/18/1978,Toronto,Dave Silk,F,JR,1,0,0,0,1978-79
 11/18/1978,Toronto,Jack O'Callahan,D,SR,1,0,0,0,1978-79
@@ -12275,7 +12275,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 11/21/1978,Rensselaer,Bill Cotter,F,SO,1,0,0,0,1978-79
 11/21/1978,Rensselaer,Bill LeBlond,F,JR,1,0,0,0,1978-79
 11/21/1978,Rensselaer,Bill Whelton,D,FR,1,0,0,0,1978-79
-11/21/1978,Rensselaer,Bob Boileau,D,SR,1,0,0,0,1978-79
+11/21/1978,Rensselaer,Bob Boileau,F,SR,1,0,0,0,1978-79
 11/21/1978,Rensselaer,Daryl MacLeod,F,SO,1,0,0,0,1978-79
 11/21/1978,Rensselaer,Dave Silk,F,JR,1,0,0,0,1978-79
 11/21/1978,Rensselaer,Grant Goegan,F,JR,1,0,0,0,1978-79
@@ -12294,7 +12294,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 11/26/1978,Providence,Bill Cotter,F,SO,1,0,0,0,1978-79
 11/26/1978,Providence,Bill LeBlond,F,JR,1,0,0,0,1978-79
 11/26/1978,Providence,Bill Whelton,D,FR,1,0,0,0,1978-79
-11/26/1978,Providence,Bob Boileau,D,SR,1,0,0,0,1978-79
+11/26/1978,Providence,Bob Boileau,F,SR,1,0,0,0,1978-79
 11/26/1978,Providence,Dave Silk,F,JR,1,0,0,0,1978-79
 11/26/1978,Providence,Grant Goegan,F,JR,1,0,0,0,1978-79
 11/26/1978,Providence,Jack O'Callahan,D,SR,1,0,0,0,1978-79
@@ -12311,7 +12311,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 11/29/1978,Dartmouth,Bill LeBlond,F,JR,1,0,0,0,1978-79
 11/29/1978,Dartmouth,Bill O'Neill,D,SR,1,0,0,0,1978-79
 11/29/1978,Dartmouth,Bill Whelton,D,FR,1,0,0,0,1978-79
-11/29/1978,Dartmouth,Bob Boileau,D,SR,1,0,0,0,1978-79
+11/29/1978,Dartmouth,Bob Boileau,F,SR,1,0,0,0,1978-79
 11/29/1978,Dartmouth,Dave Silk,F,JR,1,0,0,0,1978-79
 11/29/1978,Dartmouth,Grant Goegan,F,JR,1,0,0,0,1978-79
 11/29/1978,Dartmouth,Jack O'Callahan,D,SR,1,0,0,0,1978-79
@@ -12324,7 +12324,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/03/1978,Harvard,Bill Cotter,F,SO,1,0,0,0,1978-79
 12/03/1978,Harvard,Bill LeBlond,F,JR,1,0,0,0,1978-79
 12/03/1978,Harvard,Bill Whelton,D,FR,1,0,0,0,1978-79
-12/03/1978,Harvard,Bob Boileau,D,SR,1,0,0,0,1978-79
+12/03/1978,Harvard,Bob Boileau,F,SR,1,0,0,0,1978-79
 12/03/1978,Harvard,Dave Silk,F,JR,1,0,0,0,1978-79
 12/03/1978,Harvard,Grant Goegan,F,JR,1,0,0,0,1978-79
 12/03/1978,Harvard,Jeff Weisman,G,SO,1,0,0,0,1978-79
@@ -12333,7 +12333,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/03/1978,Harvard,John Fox,D,SR,1,0,0,0,1978-79
 12/03/1978,Harvard,Mickey Mullen,F,SR,1,0,0,0,1978-79
 12/03/1978,Harvard,Paul Miller,F,SO,1,0,0,0,1978-79
-12/07/1978,Merrimack,Bob Boileau,D,SR,1,0,0,0,1978-79
+12/07/1978,Merrimack,Bob Boileau,F,SR,1,0,0,0,1978-79
 12/07/1978,Merrimack,Dave Silk,F,JR,1,0,0,0,1978-79
 12/07/1978,Merrimack,Grant Goegan,F,JR,1,0,0,0,1978-79
 12/07/1978,Merrimack,Jeff Weisman,G,SO,1,0,0,0,1978-79
@@ -12344,7 +12344,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/07/1978,Merrimack,Tony Meagher,F,JR,1,0,0,0,1978-79
 12/09/1978,Princeton,Bill Cotter,F,SO,1,0,0,0,1978-79
 12/09/1978,Princeton,Bill Whelton,D,FR,1,0,0,0,1978-79
-12/09/1978,Princeton,Bob Boileau,D,SR,1,0,0,0,1978-79
+12/09/1978,Princeton,Bob Boileau,F,SR,1,0,0,0,1978-79
 12/09/1978,Princeton,Daryl MacLeod,F,SO,1,0,0,0,1978-79
 12/09/1978,Princeton,Dave Silk,F,JR,1,0,0,0,1978-79
 12/09/1978,Princeton,Jack O'Callahan,D,SR,1,0,0,0,1978-79
@@ -12358,7 +12358,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/29/1978,Michigan Tech,Bill LeBlond,F,JR,1,0,0,0,1978-79
 12/29/1978,Michigan Tech,Bill O'Neill,D,SR,1,0,0,0,1978-79
 12/29/1978,Michigan Tech,Bill Whelton,D,FR,1,0,0,0,1978-79
-12/29/1978,Michigan Tech,Bob Boileau,D,SR,1,0,0,0,1978-79
+12/29/1978,Michigan Tech,Bob Boileau,F,SR,1,0,0,0,1978-79
 12/29/1978,Michigan Tech,Daryl MacLeod,F,SO,1,0,0,0,1978-79
 12/29/1978,Michigan Tech,Grant Goegan,F,JR,1,0,0,0,1978-79
 12/29/1978,Michigan Tech,Jeff Weisman,G,SO,1,0,0,0,1978-79
@@ -12372,7 +12372,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/29/1978,Michigan Tech,Tony Meagher,F,JR,1,0,0,0,1978-79
 12/30/1978,Michigan,Bill LeBlond,F,JR,1,0,0,0,1978-79
 12/30/1978,Michigan,Bill Whelton,D,FR,1,0,0,0,1978-79
-12/30/1978,Michigan,Bob Boileau,D,SR,1,0,0,0,1978-79
+12/30/1978,Michigan,Bob Boileau,F,SR,1,0,0,0,1978-79
 12/30/1978,Michigan,Daryl MacLeod,F,SO,1,0,0,0,1978-79
 12/30/1978,Michigan,Grant Goegan,F,JR,1,0,0,0,1978-79
 12/30/1978,Michigan,Jim Craig,G,SR,1,0,0,0,1978-79
@@ -12386,7 +12386,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/06/1979,Cornell,Bill LeBlond,F,JR,1,0,0,0,1978-79
 01/06/1979,Cornell,Bill O'Neill,D,SR,1,0,0,0,1978-79
 01/06/1979,Cornell,Bill Whelton,D,FR,1,0,0,0,1978-79
-01/06/1979,Cornell,Bob Boileau,D,SR,1,0,0,0,1978-79
+01/06/1979,Cornell,Bob Boileau,F,SR,1,0,0,0,1978-79
 01/06/1979,Cornell,Daryl MacLeod,F,SO,1,0,0,0,1978-79
 01/06/1979,Cornell,Grant Goegan,F,JR,1,0,0,0,1978-79
 01/06/1979,Cornell,Jack O'Callahan,D,SR,1,0,0,0,1978-79
@@ -12404,7 +12404,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/06/1979,Cornell,Tony Meagher,F,JR,1,0,0,0,1978-79
 01/10/1979,Northeastern,Bill LeBlond,F,JR,1,0,0,0,1978-79
 01/10/1979,Northeastern,Bill Whelton,D,FR,1,0,0,0,1978-79
-01/10/1979,Northeastern,Bob Boileau,D,SR,1,0,0,0,1978-79
+01/10/1979,Northeastern,Bob Boileau,F,SR,1,0,0,0,1978-79
 01/10/1979,Northeastern,Daryl MacLeod,F,SO,1,0,0,0,1978-79
 01/10/1979,Northeastern,Dave Silk,F,JR,1,0,0,0,1978-79
 01/10/1979,Northeastern,Jack O'Callahan,D,SR,1,0,0,0,1978-79
@@ -12418,7 +12418,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/10/1979,Northeastern,Tony Meagher,F,JR,1,0,0,0,1978-79
 01/13/1979,Colgate,Bill O'Neill,D,SR,1,0,0,0,1978-79
 01/13/1979,Colgate,Bill Whelton,D,FR,1,0,0,0,1978-79
-01/13/1979,Colgate,Bob Boileau,D,SR,1,0,0,0,1978-79
+01/13/1979,Colgate,Bob Boileau,F,SR,1,0,0,0,1978-79
 01/13/1979,Colgate,Daryl MacLeod,F,SO,1,0,0,0,1978-79
 01/13/1979,Colgate,Grant Goegan,F,JR,1,0,0,0,1978-79
 01/13/1979,Colgate,Jeff Weisman,G,SO,1,0,0,0,1978-79
@@ -12429,7 +12429,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/13/1979,Colgate,Tim Kimball,F,SO,1,0,0,0,1978-79
 01/16/1979,New Hampshire,Bill Cotter,F,SO,1,0,0,0,1978-79
 01/16/1979,New Hampshire,Bill Whelton,D,FR,1,0,0,0,1978-79
-01/16/1979,New Hampshire,Bob Boileau,D,SR,1,0,0,0,1978-79
+01/16/1979,New Hampshire,Bob Boileau,F,SR,1,0,0,0,1978-79
 01/16/1979,New Hampshire,Daryl MacLeod,F,SO,1,0,0,0,1978-79
 01/16/1979,New Hampshire,Dave Silk,F,JR,1,0,0,0,1978-79
 01/16/1979,New Hampshire,Grant Goegan,F,JR,1,0,0,0,1978-79
@@ -12456,7 +12456,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/20/1979,Boston College,Todd Johnson,F,SO,1,0,0,0,1978-79
 01/24/1979,Rensselaer,Bill O'Neill,D,SR,1,0,0,0,1978-79
 01/24/1979,Rensselaer,Bill Whelton,D,FR,1,0,0,0,1978-79
-01/24/1979,Rensselaer,Bob Boileau,D,SR,1,0,0,0,1978-79
+01/24/1979,Rensselaer,Bob Boileau,F,SR,1,0,0,0,1978-79
 01/24/1979,Rensselaer,Dave Silk,F,JR,1,0,0,0,1978-79
 01/24/1979,Rensselaer,Jack O'Callahan,D,SR,1,0,0,0,1978-79
 01/24/1979,Rensselaer,Jeff Weisman,G,SO,1,0,0,0,1978-79
@@ -12470,7 +12470,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/24/1979,Rensselaer,Tony Meagher,F,JR,1,0,0,0,1978-79
 01/27/1979,St. Lawrence,Bill LeBlond,F,JR,1,0,0,0,1978-79
 01/27/1979,St. Lawrence,Bill Whelton,D,FR,1,0,0,0,1978-79
-01/27/1979,St. Lawrence,Bob Boileau,D,SR,1,0,0,0,1978-79
+01/27/1979,St. Lawrence,Bob Boileau,F,SR,1,0,0,0,1978-79
 01/27/1979,St. Lawrence,Daryl MacLeod,F,SO,1,0,0,0,1978-79
 01/27/1979,St. Lawrence,Jeff Weisman,G,SO,1,0,0,0,1978-79
 01/27/1979,St. Lawrence,Jim Craig,G,SR,1,0,0,0,1978-79
@@ -12485,7 +12485,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/31/1979,Brown,Bill Cotter,F,SO,1,0,0,0,1978-79
 01/31/1979,Brown,Bill O'Neill,D,SR,1,0,0,0,1978-79
 01/31/1979,Brown,Bill Whelton,D,FR,1,0,0,0,1978-79
-01/31/1979,Brown,Bob Boileau,D,SR,1,0,0,0,1978-79
+01/31/1979,Brown,Bob Boileau,F,SR,1,0,0,0,1978-79
 01/31/1979,Brown,Daryl MacLeod,F,SO,1,0,0,0,1978-79
 01/31/1979,Brown,Jeff Weisman,G,SO,1,0,0,0,1978-79
 01/31/1979,Brown,Jim Craig,G,SR,1,0,0,0,1978-79
@@ -12500,7 +12500,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/31/1979,Brown,Tim Kimball,F,SO,1,0,0,0,1978-79
 01/31/1979,Brown,Todd Johnson,F,SO,1,0,0,0,1978-79
 02/02/1979,Vermont,Bill Whelton,D,FR,1,0,0,0,1978-79
-02/02/1979,Vermont,Bob Boileau,D,SR,1,0,0,0,1978-79
+02/02/1979,Vermont,Bob Boileau,F,SR,1,0,0,0,1978-79
 02/02/1979,Vermont,Jack O'Callahan,D,SR,1,0,0,0,1978-79
 02/02/1979,Vermont,Jeff Weisman,G,SO,1,0,0,0,1978-79
 02/02/1979,Vermont,Jim Craig,G,SR,1,0,0,0,1978-79
@@ -12511,7 +12511,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/02/1979,Vermont,Rob Davies,F,FR,1,0,0,0,1978-79
 02/02/1979,Vermont,Scott Nieland,D,JR,1,0,0,0,1978-79
 02/05/1979,Harvard,Bill O'Neill,D,SR,1,0,0,0,1978-79
-02/05/1979,Harvard,Bob Boileau,D,SR,1,0,0,0,1978-79
+02/05/1979,Harvard,Bob Boileau,F,SR,1,0,0,0,1978-79
 02/05/1979,Harvard,Grant Goegan,F,JR,1,0,0,0,1978-79
 02/05/1979,Harvard,Jeff Weisman,G,SO,1,0,0,0,1978-79
 02/05/1979,Harvard,Jim Craig,G,SR,1,0,0,0,1978-79
@@ -12527,7 +12527,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/05/1979,Harvard,Tony Meagher,F,JR,1,0,0,0,1978-79
 02/09/1979,Providence,Bill O'Neill,D,SR,1,0,0,0,1978-79
 02/09/1979,Providence,Bill Whelton,D,FR,1,0,0,0,1978-79
-02/09/1979,Providence,Bob Boileau,D,SR,1,0,0,0,1978-79
+02/09/1979,Providence,Bob Boileau,F,SR,1,0,0,0,1978-79
 02/09/1979,Providence,Daryl MacLeod,F,SO,1,0,0,0,1978-79
 02/09/1979,Providence,Jeff Weisman,G,SO,1,0,0,0,1978-79
 02/09/1979,Providence,Jim Craig,G,SR,1,0,0,0,1978-79
@@ -12540,7 +12540,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/12/1979,Boston College,Bill LeBlond,F,JR,1,0,0,0,1978-79
 02/12/1979,Boston College,Bill O'Neill,D,SR,1,0,0,0,1978-79
 02/12/1979,Boston College,Bill Whelton,D,FR,1,0,0,0,1978-79
-02/12/1979,Boston College,Bob Boileau,D,SR,1,0,0,0,1978-79
+02/12/1979,Boston College,Bob Boileau,F,SR,1,0,0,0,1978-79
 02/12/1979,Boston College,Grant Goegan,F,JR,1,0,0,0,1978-79
 02/12/1979,Boston College,Jack O'Callahan,D,SR,1,0,0,0,1978-79
 02/12/1979,Boston College,Jeff Weisman,G,SO,1,0,0,0,1978-79
@@ -12553,7 +12553,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/12/1979,Boston College,Tim Kimball,F,SO,1,0,0,0,1978-79
 02/17/1979,Yale,Bill Cotter,F,SO,1,0,0,0,1978-79
 02/17/1979,Yale,Bill O'Neill,D,SR,1,0,0,0,1978-79
-02/17/1979,Yale,Bob Boileau,D,SR,1,0,0,0,1978-79
+02/17/1979,Yale,Bob Boileau,F,SR,1,0,0,0,1978-79
 02/17/1979,Yale,Daryl MacLeod,F,SO,1,0,0,0,1978-79
 02/17/1979,Yale,Grant Goegan,F,JR,1,0,0,0,1978-79
 02/17/1979,Yale,Jack O'Callahan,D,SR,1,0,0,0,1978-79
@@ -12567,7 +12567,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/17/1979,Yale,Scott Nieland,D,JR,1,0,0,0,1978-79
 02/17/1979,Yale,Tim Kimball,F,SO,1,0,0,0,1978-79
 02/17/1979,Yale,Todd Johnson,F,SO,1,0,0,0,1978-79
-02/18/1979,Clarkson,Bob Boileau,D,SR,1,0,0,0,1978-79
+02/18/1979,Clarkson,Bob Boileau,F,SR,1,0,0,0,1978-79
 02/18/1979,Clarkson,Dave Silk,F,JR,1,0,0,0,1978-79
 02/18/1979,Clarkson,Grant Goegan,F,JR,1,0,0,0,1978-79
 02/18/1979,Clarkson,Jack O'Callahan,D,SR,1,0,0,0,1978-79
@@ -12595,7 +12595,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/24/1979,New Hampshire,Bill LeBlond,F,JR,1,0,0,0,1978-79
 02/24/1979,New Hampshire,Bill O'Neill,D,SR,1,0,0,0,1978-79
 02/24/1979,New Hampshire,Bill Whelton,D,FR,1,0,0,0,1978-79
-02/24/1979,New Hampshire,Bob Boileau,D,SR,1,0,0,0,1978-79
+02/24/1979,New Hampshire,Bob Boileau,F,SR,1,0,0,0,1978-79
 02/24/1979,New Hampshire,Grant Goegan,F,JR,1,0,0,0,1978-79
 02/24/1979,New Hampshire,Jack O'Callahan,D,SR,1,0,0,0,1978-79
 02/24/1979,New Hampshire,Jeff Weisman,G,SO,1,0,0,0,1978-79
@@ -12626,7 +12626,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/03/1979,Vermont,Bill LeBlond,F,JR,1,0,0,0,1978-79
 03/03/1979,Vermont,Bill O'Neill,D,SR,1,0,0,0,1978-79
 03/03/1979,Vermont,Bill Whelton,D,FR,1,0,0,0,1978-79
-03/03/1979,Vermont,Bob Boileau,D,SR,1,0,0,0,1978-79
+03/03/1979,Vermont,Bob Boileau,F,SR,1,0,0,0,1978-79
 03/03/1979,Vermont,Daryl MacLeod,F,SO,1,0,0,0,1978-79
 03/03/1979,Vermont,Grant Goegan,F,JR,1,0,0,0,1978-79
 03/03/1979,Vermont,Jack O'Callahan,D,SR,1,0,0,0,1978-79
@@ -12658,7 +12658,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/06/1979,Vermont,Tim Kimball,F,SO,1,0,0,0,1978-79
 03/06/1979,Vermont,Todd Johnson,F,SO,1,0,0,0,1978-79
 03/09/1979,Dartmouth,Bill Cotter,F,SO,1,0,0,0,1978-79
-03/09/1979,Dartmouth,Bob Boileau,D,SR,1,0,0,0,1978-79
+03/09/1979,Dartmouth,Bob Boileau,F,SR,1,0,0,0,1978-79
 03/09/1979,Dartmouth,Daryl MacLeod,F,SO,1,0,0,0,1978-79
 03/09/1979,Dartmouth,Dave Silk,F,JR,1,0,0,0,1978-79
 03/09/1979,Dartmouth,Grant Goegan,F,JR,1,0,0,0,1978-79

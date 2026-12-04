@@ -559,7 +559,7 @@
 2	Peter Brown	D	SR	30	9	42	51	—/54	1975-76
 11	Peter Marzo	F	SR	30	18	26	44	—/16	1975-76
 15	Rick Meagher	F	JR	28	12	25	37	—/22	1975-76
-24	Bob Boileau	D	FR	2	0	0	0	—/0	1975-76
+24	Bob Boileau	F	FR	2	0	0	0	—/0	1975-76
 8	Terry Meagher	F	SR	29	30	25	55	—/20	1975-76
 22	Vince Mullins	F		1	0	1	1	—/0	1975-76
 30	Jim Craig	G	SO	27	0	1	1	—/—	1976-77
@@ -581,7 +581,7 @@
 19	Mike Pidgeon	F	FR	32	7	10	17	—/18	1976-77
 6	Pat McMahon	D		3	0	0	0	—/2	1976-77
 15	Rick Meagher	F	SR	34	34	46	80	—/42	1976-77
-11	Bob Boileau	D	SO	34	9	12	21	—/22	1976-77
+11	Bob Boileau	F	SO	34	9	12	21	—/22	1976-77
 12	Steve Gibson	F		12	1	2	3	—/6	1976-77
 18	Tony Meagher	F	FR	27	5	12	17	—/51	1976-77
 22	Vince Mullins	F		3	1	0	1	—/2	1976-77
@@ -602,7 +602,7 @@
 20	Matt Marden	F	SR	28	10	11	21	—/22	1977-78
 16	Mickey Mullen	F	JR	18	9	5	14	—/0	1977-78
 8	Paul Miller	F	FR	31	10	14	24	—/28	1977-78
-11	Bob Boileau	D	JR	25	9	18	27	—/20	1977-78
+11	Bob Boileau	F	JR	25	9	18	27	—/20	1977-78
 6	Scott Nieland	D	SO	22	0	3	3	—/10	1977-78
 5	Tim Kimball	F	FR	11	0	3	3	—/0	1977-78
 24	Todd Johnson	F	FR	29	2	2	4	—/2	1977-78
@@ -624,7 +624,7 @@
 12	Mark Fidler	F	SO	29	17	23	40	—/30	1978-79
 16	Mickey Mullen	F	SR	28	7	14	21	—/6	1978-79
 8	Paul Miller	F	SO	29	15	20	35	—/10	1978-79
-11	Bob Boileau	D	SR	18	2	4	6	—/4	1978-79
+11	Bob Boileau	F	SR	18	2	4	6	—/4	1978-79
 20	Rob Davies	F	FR	25	4	10	14	—/22	1978-79
 6	Scott Nieland	D	JR	20	2	6	8	—/18	1978-79
 5	Tim Kimball	F	SO	28	4	2	6	—/12	1978-79

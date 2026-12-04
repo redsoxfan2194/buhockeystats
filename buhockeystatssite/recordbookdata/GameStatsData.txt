@@ -6466,9 +6466,9 @@
 12/08/1976,Harvard,Marc Hetnik,F,SO,0,1,1,1976-77
 12/08/1976,Harvard,Mike Eruzione,F,SR,0,1,1,1976-77
 12/08/1976,Harvard,Rick Meagher,F,SR,0,1,1,1976-77
-12/08/1976,Harvard,Bob Boileau,D,SO,1,0,1,1976-77
+12/08/1976,Harvard,Bob Boileau,F,SO,1,0,1,1976-77
 12/08/1976,Harvard,Tony Meagher,F,FR,1,0,1,1976-77
-12/10/1976,Princeton,Bob Boileau,D,SO,0,1,1,1976-77
+12/10/1976,Princeton,Bob Boileau,F,SO,0,1,1,1976-77
 12/10/1976,Princeton,Rick Meagher,F,SR,1,0,1,1976-77
 12/10/1976,Princeton,Tony Meagher,F,FR,1,0,1,1976-77
 12/10/1976,Princeton,Mickey Mullen,F,SO,1,0,1,1976-77
@@ -6494,9 +6494,9 @@
 12/28/1976,Minnesota Duluth,Matt Marden,F,JR,1,0,1,1976-77
 12/28/1976,Minnesota Duluth,Marc Hetnik,F,SO,1,0,1,1976-77
 12/28/1976,Minnesota Duluth,Gary Fay,D,SR,0,1,1,1976-77
-12/28/1976,Minnesota Duluth,Bob Boileau,D,SO,0,1,1,1976-77
+12/28/1976,Minnesota Duluth,Bob Boileau,F,SO,0,1,1,1976-77
 01/02/1977,Colgate,Mike Pidgeon,F,FR,0,1,1,1976-77
-01/02/1977,Colgate,Bob Boileau,D,SO,1,1,2,1976-77
+01/02/1977,Colgate,Bob Boileau,F,SO,1,1,2,1976-77
 01/02/1977,Colgate,Rick Meagher,F,SR,1,2,3,1976-77
 01/02/1977,Colgate,Mike Eruzione,F,SR,1,1,2,1976-77
 01/02/1977,Colgate,Bill O'Neill,D,SO,0,1,1,1976-77
@@ -6511,7 +6511,7 @@
 01/02/1977,Colgate,Mickey Mullen,F,SO,1,0,1,1976-77
 01/03/1977,St. Lawrence,Rick Meagher,F,SR,1,0,1,1976-77
 01/03/1977,St. Lawrence,Tony Meagher,F,FR,1,0,1,1976-77
-01/03/1977,St. Lawrence,Bob Boileau,D,SO,0,1,1,1976-77
+01/03/1977,St. Lawrence,Bob Boileau,F,SO,0,1,1,1976-77
 01/03/1977,St. Lawrence,Mike Pidgeon,F,FR,0,1,1,1976-77
 01/03/1977,St. Lawrence,Bob Dudley,D,SR,1,1,2,1976-77
 01/03/1977,St. Lawrence,Mickey Mullen,F,SO,0,1,1,1976-77
@@ -6535,7 +6535,7 @@
 01/12/1977,New Hampshire,Dave Silk,F,FR,3,0,3,1976-77
 01/12/1977,New Hampshire,Tony Meagher,F,FR,0,1,1,1976-77
 01/12/1977,New Hampshire,Bill O'Neill,D,SO,0,1,1,1976-77
-01/12/1977,New Hampshire,Bob Boileau,D,SO,0,1,1,1976-77
+01/12/1977,New Hampshire,Bob Boileau,F,SO,0,1,1,1976-77
 01/12/1977,New Hampshire,Mike Pidgeon,F,FR,1,0,1,1976-77
 01/12/1977,New Hampshire,Mike Eruzione,F,SR,0,1,1,1976-77
 01/12/1977,New Hampshire,Matt Marden,F,JR,1,0,1,1976-77
@@ -6551,7 +6551,7 @@
 01/14/1977,Colgate,Mickey Mullen,F,SO,0,2,2,1976-77
 01/14/1977,Colgate,Mike Eruzione,F,SR,1,0,1,1976-77
 01/14/1977,Colgate,Bill O'Neill,D,SO,0,1,1,1976-77
-01/18/1977,Vermont,Bob Boileau,D,SO,0,1,1,1976-77
+01/18/1977,Vermont,Bob Boileau,F,SO,0,1,1,1976-77
 01/18/1977,Vermont,Mike Eruzione,F,SR,0,1,1,1976-77
 01/18/1977,Vermont,Rick Meagher,F,SR,0,1,1,1976-77
 01/18/1977,Vermont,Marc Hetnik,F,SO,1,0,1,1976-77
@@ -6560,7 +6560,7 @@
 01/18/1977,Vermont,Dave Silk,F,FR,1,0,1,1976-77
 01/22/1977,Boston College,Tony Meagher,F,FR,1,0,1,1976-77
 01/22/1977,Boston College,Rick Meagher,F,SR,2,2,4,1976-77
-01/22/1977,Boston College,Bob Boileau,D,SO,1,0,1,1976-77
+01/22/1977,Boston College,Bob Boileau,F,SO,1,0,1,1976-77
 01/22/1977,Boston College,Marc Hetnik,F,SO,0,1,1,1976-77
 01/22/1977,Boston College,John Fox,D,SO,1,2,3,1976-77
 01/22/1977,Boston College,Jack O'Callahan,D,SO,0,1,1,1976-77
@@ -6569,7 +6569,7 @@
 01/22/1977,Boston College,Bill LeBlond,F,FR,1,1,2,1976-77
 01/22/1977,Boston College,Mike Pidgeon,F,FR,0,1,1,1976-77
 01/25/1977,Rensselaer,Rick Meagher,F,SR,0,2,2,1976-77
-01/25/1977,Rensselaer,Bob Boileau,D,SO,2,1,3,1976-77
+01/25/1977,Rensselaer,Bob Boileau,F,SO,2,1,3,1976-77
 01/25/1977,Rensselaer,Mike Eruzione,F,SR,1,1,2,1976-77
 01/25/1977,Rensselaer,John Fox,D,SO,1,0,1,1976-77
 01/25/1977,Rensselaer,Matt Marden,F,JR,0,1,1,1976-77
@@ -6580,7 +6580,7 @@
 01/25/1977,Rensselaer,Bill LeBlond,F,FR,1,0,1,1976-77
 01/25/1977,Rensselaer,Mickey Mullen,F,SO,0,1,1,1976-77
 01/29/1977,St. Lawrence,Mike Eruzione,F,SR,1,1,2,1976-77
-01/29/1977,St. Lawrence,Bob Boileau,D,SO,1,0,1,1976-77
+01/29/1977,St. Lawrence,Bob Boileau,F,SO,1,0,1,1976-77
 01/29/1977,St. Lawrence,Rick Meagher,F,SR,1,0,1,1976-77
 01/29/1977,St. Lawrence,Matt Marden,F,JR,1,1,2,1976-77
 01/29/1977,St. Lawrence,Gary Fay,D,SR,2,1,3,1976-77
@@ -6611,7 +6611,7 @@
 02/07/1977,Northeastern,Mike Eruzione,F,SR,0,1,1,1976-77
 02/07/1977,Northeastern,Mike Pidgeon,F,FR,1,1,2,1976-77
 02/07/1977,Northeastern,Rick Meagher,F,SR,3,1,4,1976-77
-02/07/1977,Northeastern,Bob Boileau,D,SO,1,0,1,1976-77
+02/07/1977,Northeastern,Bob Boileau,F,SO,1,0,1,1976-77
 02/09/1977,Merrimack,Bob Dudley,D,SR,0,2,2,1976-77
 02/09/1977,Merrimack,Tony Meagher,F,FR,1,2,3,1976-77
 02/09/1977,Merrimack,Rick Meagher,F,SR,0,3,3,1976-77
@@ -6642,7 +6642,7 @@
 02/14/1977,Harvard,John McClellan,F,SR,0,1,1,1976-77
 02/19/1977,Yale,Vince Mullins,F,,1,0,1,1976-77
 02/19/1977,Yale,Tony Meagher,F,FR,0,1,1,1976-77
-02/19/1977,Yale,Bob Boileau,D,SO,1,2,3,1976-77
+02/19/1977,Yale,Bob Boileau,F,SO,1,2,3,1976-77
 02/19/1977,Yale,Mike Pidgeon,F,FR,1,1,2,1976-77
 02/19/1977,Yale,Mike Eruzione,F,SR,1,2,3,1976-77
 02/19/1977,Yale,Mickey Mullen,F,SO,0,1,1,1976-77
@@ -6664,7 +6664,7 @@
 02/24/1977,Northeastern,Matt Marden,F,JR,1,0,1,1976-77
 02/24/1977,Northeastern,Mike Eruzione,F,SR,0,2,2,1976-77
 02/24/1977,Northeastern,Rick Meagher,F,SR,0,2,2,1976-77
-02/24/1977,Northeastern,Bob Boileau,D,SO,0,2,2,1976-77
+02/24/1977,Northeastern,Bob Boileau,F,SO,0,2,2,1976-77
 02/24/1977,Northeastern,John Bethel,F,FR,1,0,1,1976-77
 02/24/1977,Northeastern,Jack O'Callahan,D,SO,0,1,1,1976-77
 02/24/1977,Northeastern,Gary Fay,D,SR,0,2,2,1976-77
@@ -6672,7 +6672,7 @@
 02/24/1977,Northeastern,Dave Silk,F,FR,1,1,2,1976-77
 02/24/1977,Northeastern,John Melanson,F,SO,1,0,1,1976-77
 02/24/1977,Northeastern,Mike Pidgeon,F,FR,3,0,3,1976-77
-02/26/1977,Boston College,Bob Boileau,D,SO,1,0,1,1976-77
+02/26/1977,Boston College,Bob Boileau,F,SO,1,0,1,1976-77
 02/26/1977,Boston College,Mike Eruzione,F,SR,2,1,3,1976-77
 02/26/1977,Boston College,Rick Meagher,F,SR,2,0,2,1976-77
 02/26/1977,Boston College,Matt Marden,F,JR,1,1,2,1976-77
@@ -6719,7 +6719,7 @@
 03/11/1977,Clarkson,John McClellan,F,SR,0,1,1,1976-77
 03/11/1977,Clarkson,Gary Fay,D,SR,0,2,2,1976-77
 03/11/1977,Clarkson,Dick Lamby,D,JR,0,5,5,1976-77
-03/11/1977,Clarkson,Bob Boileau,D,SO,0,1,1,1976-77
+03/11/1977,Clarkson,Bob Boileau,F,SO,0,1,1,1976-77
 03/11/1977,Clarkson,John Melanson,F,SO,0,1,1,1976-77
 03/12/1977,New Hampshire,Bill O'Neill,D,SO,1,0,1,1976-77
 03/12/1977,New Hampshire,Gary Fay,D,SR,1,0,1,1976-77
@@ -6746,7 +6746,7 @@
 03/26/1977,New Hampshire,Tony Meagher,F,FR,0,1,1,1976-77
 03/26/1977,New Hampshire,Dave Silk,F,FR,2,1,3,1976-77
 11/22/1977,Merrimack,Bill Cotter,F,FR,0,2,2,1977-78
-11/22/1977,Merrimack,Bob Boileau,D,JR,0,4,4,1977-78
+11/22/1977,Merrimack,Bob Boileau,F,JR,0,4,4,1977-78
 11/22/1977,Merrimack,Paul Miller,F,FR,1,2,3,1977-78
 11/22/1977,Merrimack,Mickey Mullen,F,JR,1,1,2,1977-78
 11/22/1977,Merrimack,Matt Marden,F,SR,2,0,2,1977-78
@@ -6761,7 +6761,7 @@
 11/22/1977,Merrimack,Bill LeBlond,F,SO,1,1,2,1977-78
 11/22/1977,Merrimack,John Bethel,F,SO,1,1,2,1977-78
 11/27/1977,Providence,Tony Meagher,F,SO,1,0,1,1977-78
-11/27/1977,Providence,Bob Boileau,D,JR,0,1,1,1977-78
+11/27/1977,Providence,Bob Boileau,F,JR,0,1,1,1977-78
 11/27/1977,Providence,Paul Miller,F,FR,1,0,1,1977-78
 11/27/1977,Providence,Mickey Mullen,F,JR,0,1,1,1977-78
 11/27/1977,Providence,Matt Marden,F,SR,1,0,1,1977-78
@@ -6783,11 +6783,11 @@
 12/03/1977,New Hampshire,John Bethel,F,SO,1,0,1,1977-78
 12/03/1977,New Hampshire,Mark Fidler,F,FR,1,1,2,1977-78
 12/03/1977,New Hampshire,Daryl MacLeod,F,FR,1,0,1,1977-78
-12/03/1977,New Hampshire,Bob Boileau,D,JR,1,1,2,1977-78
+12/03/1977,New Hampshire,Bob Boileau,F,JR,1,1,2,1977-78
 12/03/1977,New Hampshire,Dick Lamby,D,SR,0,3,3,1977-78
 12/03/1977,New Hampshire,Tony Meagher,F,SO,0,1,1,1977-78
 12/03/1977,New Hampshire,Jack O'Callahan,D,JR,0,1,1,1977-78
-12/07/1977,Harvard,Bob Boileau,D,JR,0,1,1,1977-78
+12/07/1977,Harvard,Bob Boileau,F,JR,0,1,1,1977-78
 12/07/1977,Harvard,Marc Hetnik,F,JR,0,1,1,1977-78
 12/07/1977,Harvard,John Bethel,F,SO,2,0,2,1977-78
 12/07/1977,Harvard,Mark Fidler,F,FR,0,2,2,1977-78
@@ -6803,18 +6803,18 @@
 12/27/1977,Air Force,Marc Hetnik,F,JR,1,0,1,1977-78
 12/27/1977,Air Force,Mark Fidler,F,FR,1,1,2,1977-78
 12/27/1977,Air Force,Paul Miller,F,FR,1,0,1,1977-78
-12/27/1977,Air Force,Bob Boileau,D,JR,1,2,3,1977-78
+12/27/1977,Air Force,Bob Boileau,F,JR,1,2,3,1977-78
 12/29/1977,Michigan State,Marc Hetnik,F,JR,0,2,2,1977-78
 12/29/1977,Michigan State,John Melanson,F,JR,1,0,1,1977-78
 12/29/1977,Michigan State,Matt Marden,F,SR,2,2,4,1977-78
 12/29/1977,Michigan State,John Bethel,F,SO,0,1,1,1977-78
-12/29/1977,Michigan State,Bob Boileau,D,JR,1,1,2,1977-78
+12/29/1977,Michigan State,Bob Boileau,F,JR,1,1,2,1977-78
 12/29/1977,Michigan State,Dave Silk,F,SO,2,2,4,1977-78
 12/29/1977,Michigan State,Bill O'Neill,D,JR,0,1,1,1977-78
 12/29/1977,Michigan State,Bill LeBlond,F,SO,1,0,1,1977-78
 12/29/1977,Michigan State,Bill Cotter,F,FR,0,1,1,1977-78
 12/29/1977,Michigan State,Dick Lamby,D,SR,0,3,3,1977-78
-12/30/1977,Michigan State,Bob Boileau,D,JR,0,1,1,1977-78
+12/30/1977,Michigan State,Bob Boileau,F,JR,0,1,1,1977-78
 12/30/1977,Michigan State,Paul Miller,F,FR,1,2,3,1977-78
 12/30/1977,Michigan State,Matt Marden,F,SR,1,0,1,1977-78
 12/30/1977,Michigan State,Mark Fidler,F,FR,1,0,1,1977-78
@@ -6827,7 +6827,7 @@
 12/30/1977,Michigan State,John Melanson,F,JR,1,0,1,1977-78
 01/04/1978,Cornell,Mark Fidler,F,FR,0,2,2,1977-78
 01/04/1978,Cornell,Paul Miller,F,FR,1,0,1,1977-78
-01/04/1978,Cornell,Bob Boileau,D,JR,1,1,2,1977-78
+01/04/1978,Cornell,Bob Boileau,F,JR,1,1,2,1977-78
 01/04/1978,Cornell,Marc Hetnik,F,JR,1,0,1,1977-78
 01/04/1978,Cornell,Dave Silk,F,SO,1,0,1,1977-78
 01/04/1978,Cornell,Jack O'Callahan,D,JR,0,1,1,1977-78
@@ -6909,7 +6909,7 @@
 02/06/1978,Boston College,Todd Johnson,F,FR,1,1,2,1977-78
 02/06/1978,Boston College,Tim Kimball,F,FR,0,1,1,1977-78
 02/06/1978,Boston College,Scott Nieland,D,SO,0,1,1,1977-78
-02/06/1978,Boston College,Bob Boileau,D,JR,2,1,3,1977-78
+02/06/1978,Boston College,Bob Boileau,F,JR,2,1,3,1977-78
 02/06/1978,Boston College,Mickey Mullen,F,JR,1,1,2,1977-78
 02/06/1978,Boston College,Daryl MacLeod,F,FR,0,1,1,1977-78
 02/06/1978,Boston College,John Melanson,F,JR,1,0,1,1977-78
@@ -6922,7 +6922,7 @@
 02/16/1978,Boston College,Marc Hetnik,F,JR,1,1,2,1977-78
 02/16/1978,Boston College,Paul Miller,F,FR,2,2,4,1977-78
 02/16/1978,Boston College,Mark Fidler,F,FR,1,1,2,1977-78
-02/16/1978,Boston College,Bob Boileau,D,JR,1,1,2,1977-78
+02/16/1978,Boston College,Bob Boileau,F,JR,1,1,2,1977-78
 02/16/1978,Boston College,John Melanson,F,JR,1,0,1,1977-78
 02/16/1978,Boston College,Dave Silk,F,SO,2,0,2,1977-78
 02/16/1978,Boston College,Jack O'Callahan,D,JR,1,3,4,1977-78
@@ -6939,7 +6939,7 @@
 02/18/1978,Yale,Bill O'Neill,D,JR,0,2,2,1977-78
 02/18/1978,Yale,Bill LeBlond,F,SO,1,0,1,1977-78
 02/18/1978,Yale,Dick Lamby,D,SR,0,1,1,1977-78
-02/22/1978,Northeastern,Bob Boileau,D,JR,0,1,1,1977-78
+02/22/1978,Northeastern,Bob Boileau,F,JR,0,1,1,1977-78
 02/22/1978,Northeastern,Mickey Mullen,F,JR,1,0,1,1977-78
 02/22/1978,Northeastern,Mark Fidler,F,FR,0,2,2,1977-78
 02/22/1978,Northeastern,Marc Hetnik,F,JR,2,0,2,1977-78
@@ -6953,7 +6953,7 @@
 02/25/1978,Colgate,Matt Marden,F,SR,1,0,1,1977-78
 02/25/1978,Colgate,Tony Meagher,F,SO,1,1,2,1977-78
 02/25/1978,Colgate,Paul Miller,F,FR,1,2,3,1977-78
-02/25/1978,Colgate,Bob Boileau,D,JR,1,1,2,1977-78
+02/25/1978,Colgate,Bob Boileau,F,JR,1,1,2,1977-78
 02/25/1978,Colgate,Marc Hetnik,F,JR,0,2,2,1977-78
 02/25/1978,Colgate,Dave Silk,F,SO,0,1,1,1977-78
 02/25/1978,Colgate,Mark Fidler,F,FR,0,3,3,1977-78
@@ -6979,7 +6979,7 @@
 03/04/1978,Vermont,John Fox,D,JR,0,1,1,1977-78
 03/07/1978,New Hampshire,Mark Fidler,F,FR,1,0,1,1977-78
 03/07/1978,New Hampshire,Tony Meagher,F,SO,2,1,3,1977-78
-03/07/1978,New Hampshire,Bob Boileau,D,JR,1,1,2,1977-78
+03/07/1978,New Hampshire,Bob Boileau,F,JR,1,1,2,1977-78
 03/07/1978,New Hampshire,Paul Miller,F,FR,0,1,1,1977-78
 03/07/1978,New Hampshire,Marc Hetnik,F,JR,0,1,1,1977-78
 03/07/1978,New Hampshire,Dave Silk,F,SO,0,1,1,1977-78
@@ -7015,7 +7015,7 @@
 03/23/1978,Wisconsin,Dave Silk,F,SO,2,2,4,1977-78
 03/23/1978,Wisconsin,Jack O'Callahan,D,JR,0,4,4,1977-78
 03/23/1978,Wisconsin,John Bethel,F,SO,1,2,3,1977-78
-03/25/1978,Boston College,Bob Boileau,D,JR,0,1,1,1977-78
+03/25/1978,Boston College,Bob Boileau,F,JR,0,1,1,1977-78
 03/25/1978,Boston College,Dave Silk,F,SO,1,1,2,1977-78
 03/25/1978,Boston College,Dick Lamby,D,SR,0,3,3,1977-78
 03/25/1978,Boston College,Jack O'Callahan,D,JR,0,2,2,1977-78
@@ -7141,7 +7141,7 @@
 01/16/1979,New Hampshire,Bill LeBlond,F,JR,0,2,2,1978-79
 01/16/1979,New Hampshire,Bill O'Neill,D,SR,0,1,1,1978-79
 01/20/1979,Boston College,Tony Meagher,F,JR,2,0,2,1978-79
-01/20/1979,Boston College,Bob Boileau,D,SR,0,2,2,1978-79
+01/20/1979,Boston College,Bob Boileau,F,SR,0,2,2,1978-79
 01/20/1979,Boston College,Paul Miller,F,SO,1,0,1,1978-79
 01/20/1979,Boston College,Marc Hetnik,F,SR,1,1,2,1978-79
 01/20/1979,Boston College,Mark Fidler,F,SO,0,1,1,1978-79
@@ -7231,7 +7231,7 @@
 02/18/1979,Clarkson,Bill Cotter,F,SO,1,1,2,1978-79
 02/21/1979,Northeastern,Todd Johnson,F,SO,1,0,1,1978-79
 02/21/1979,Northeastern,Tim Kimball,F,SO,1,0,1,1978-79
-02/21/1979,Northeastern,Bob Boileau,D,SR,0,1,1,1978-79
+02/21/1979,Northeastern,Bob Boileau,F,SR,0,1,1,1978-79
 02/21/1979,Northeastern,Rob Davies,F,FR,0,2,2,1978-79
 02/21/1979,Northeastern,Mickey Mullen,F,SR,0,1,1,1978-79
 02/21/1979,Northeastern,Mark Fidler,F,SO,1,1,2,1978-79
@@ -7251,7 +7251,7 @@
 02/24/1979,New Hampshire,Daryl MacLeod,F,SO,0,1,1,1978-79
 02/27/1979,Boston College,Tony Meagher,F,JR,1,0,1,1978-79
 02/27/1979,Boston College,Rob Davies,F,FR,0,1,1,1978-79
-02/27/1979,Boston College,Bob Boileau,D,SR,1,0,1,1978-79
+02/27/1979,Boston College,Bob Boileau,F,SR,1,0,1,1978-79
 02/27/1979,Boston College,Marc Hetnik,F,SR,0,2,2,1978-79
 02/27/1979,Boston College,Jack O'Callahan,D,SR,1,0,1,1978-79
 02/27/1979,Boston College,Dave Silk,F,JR,0,1,1,1978-79
@@ -7262,7 +7262,7 @@
 03/03/1979,Vermont,Paul Miller,F,SO,0,2,2,1978-79
 03/03/1979,Vermont,Tony Meagher,F,JR,2,0,2,1978-79
 03/06/1979,Vermont,Tony Meagher,F,JR,0,1,1,1978-79
-03/06/1979,Vermont,Bob Boileau,D,SR,0,1,1,1978-79
+03/06/1979,Vermont,Bob Boileau,F,SR,0,1,1,1978-79
 03/06/1979,Vermont,Mickey Mullen,F,SR,0,1,1,1978-79
 03/06/1979,Vermont,Mark Fidler,F,SO,0,1,1,1978-79
 03/06/1979,Vermont,Dave Silk,F,JR,0,2,2,1978-79
@@ -7280,7 +7280,7 @@
 03/10/1979,Cornell,Mark Fidler,F,SO,1,1,2,1978-79
 03/10/1979,Cornell,Paul Miller,F,SO,0,1,1,1978-79
 03/10/1979,Cornell,Rob Davies,F,FR,0,1,1,1978-79
-03/10/1979,Cornell,Bob Boileau,D,SR,1,0,1,1978-79
+03/10/1979,Cornell,Bob Boileau,F,SR,1,0,1,1978-79
 03/10/1979,Cornell,Scott Nieland,D,JR,0,1,1,1978-79
 03/10/1979,Cornell,Tony Meagher,F,JR,1,1,2,1978-79
 11/20/1979,Maine,Bill Whelton,D,SO,1,1,2,1979-80
