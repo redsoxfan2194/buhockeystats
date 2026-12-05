@@ -1651,7 +1651,6 @@ def prostats():
         seasS = formData['seasonStart']
         seasE = formData['seasonEnd']
         dfStat['year']=dfStat['season'].str[:4].astype(int)+1
-        # season range (a bound that isn't a season is ignored)
         sYear = formNumber(formData['seasonStart'][:4])
         eYear = formNumber(formData['seasonEnd'][:4])
         if sYear is not None:
