@@ -4176,6 +4176,55 @@ def updateNHLStats():
   dfNHLSkate.to_csv(RECBOOK_DATA_PATH+"nhlskaterseasonstats.csv",index=False)
   dfNHLGoalie.to_csv(RECBOOK_DATA_PATH+"nhlgoalieseasonstats.csv",index=False)
 
+def updatePWHLStats():
+  rosterList=[]
+  for tId in range(1,13):
+      sId=10
+      url=f"https://lscluster.hockeytech.com/feed/index.php?feed=modulekit&view=roster&team_id={tId}&season_id={sId}&key=446521baf8c38984&client_code=pwhl"
+      resp=validateRequest(url)
+      data=resp.json()
+      for i in data['SiteKit']['Roster']:
+          try:
+              rosterList.append({'name':i['name'],'id':i['id'],'team':i['team_name']})
+          except:
+              continue
+  dfPlayers=pd.DataFrame(rosterList).drop_duplicates()
+  dfIds=pd.merge(dfPlayers,getPWHLers().rename(columns={'Name':'name'}))[['name','id','pos']].drop_duplicates()
+  dfPwhlSeasData=pd.DataFrame()
+  for i in dfIds.iloc:
+      pid=i['id']
+      url=f"https://lscluster.hockeytech.com/feed/index.php?feed=modulekit&view=player&category=seasonstats&player_id={pid}&key=446521baf8c38984&client_code=pwhl"
+      resp=validateRequest(url)
+      data=resp.json()
+      data=resp.json()
+      sData=data['SiteKit']['Player']
+      df=pd.DataFrame()
+      for k in sData.keys():
+          if k != 'exhibition':
+              df=pd.concat([df,pd.DataFrame(sData[k])])
+      df['name']=i['name']
+      df['pos']=i['pos']
+      dfPwhlSeasData=pd.concat([dfPwhlSeasData,df])
+  
+  dfPwhlSeasData[['season', 'seasonType']] = dfPwhlSeasData['season_name'].str.split(' ', n=1, expand=True).to_numpy()
+  
+  dfPWHLSkateSeason=dfPwhlSeasData[['name','pos','seasonType','season','team_name','games_played','goals','assists', 'points']].query(f'season=="{currSeason}"')
+  
+  dfPWHLGoalieSeason=dfPwhlSeasData.query('pos=="G"')[['name','seasonType','season','team_name','games_played','goals_against', 'goals_against_average','saves', 'savepct', 'wins', 'total_losses','ties','shutouts']].query(f'season=="{currSeason}"')
+
+  dfPWHLSkateSeason = dfPWHLSkateSeason.rename(columns={'team_name':'team','games_played':'gp','points':'pts'})
+
+  dfPWHLGoalieSeason = dfPWHLGoalieSeason.rename(columns={'team_name':'team','games_played':'gp','goals_against':'ga', 'goals_against_average':'gaa','savepct':'sv%', 'wins':'w', 'total_losses':'l','ties':'t','shutouts':'SO'})
+  
+  dfPWHLSkate = getProStats('pwhl','skater')
+  dfPWHLSkate = pd.concat([dfPWHLSkate.query(f'season!="{currSeason}"'),dfPWHLSkateSeason])
+  dfPWHLGoalie = getProStats('pwhl','goalie')
+  dfPWHLGoalie = pd.concat([dfPWHLGoalie.query(f'season!="{currSeason}"'),dfPWHLGoalieSeason])
+  
+  dfPWHLSkate.to_csv(RECBOOK_DATA_PATH+"pwhlskaterseasonstats.csv",index=False)
+  dfPWHLGoalie.to_csv(RECBOOK_DATA_PATH+"pwhlgoalieseasonstats.csv",index=False)
+  
+  
 def getShutoutList(gender):
   ''' returns Shutout List for given gender '''
   dfRes = pd.read_csv(RECBOOK_DATA_PATH + f"{gender[0]}Shutouts.csv")
@@ -4369,6 +4418,7 @@ def refreshStats():
   updatePolls('Mens')
   updatePolls('Womens')
   updateNHLStats()
+  updatePWHLStats()
   initializeRecordBook()
   print("Stats Refreshed")
 

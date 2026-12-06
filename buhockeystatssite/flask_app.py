@@ -1726,7 +1726,7 @@ def pwhlers():
       Flask Template : flask template containing pwhlteammates.html
     '''
     return render_template(
-    'pwhlers.html',pwhlers=formatTable(burb.getPWHLers()),titletag=' - PWHLers')
+    'pwhlers.html',pwhlers=formatTable(burb.getPWHLers().drop('pos',axis=1)),titletag=' - PWHLers')
 
 @app.route('/pwhlcaptains')
 def pwhlcaptains():
