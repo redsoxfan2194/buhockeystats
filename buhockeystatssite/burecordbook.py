@@ -4210,11 +4210,13 @@ def updatePWHLStats():
   
   dfPWHLSkateSeason=dfPwhlSeasData[['name','pos','seasonType','season','team_name','games_played','goals','assists', 'points']].query(f'season=="{currSeason}"')
   
-  dfPWHLGoalieSeason=dfPwhlSeasData.query('pos=="G"')[['name','seasonType','season','team_name','games_played','goals_against', 'goals_against_average','saves', 'savepct', 'wins', 'total_losses','ties','shutouts']].query(f'season=="{currSeason}"')
+  dfPWHLGoalieSeason=dfPwhlSeasData.query('pos=="G"')[['name','seasonType','season','team_name','games_played','seconds_played','goals_against', 'goals_against_average','saves', 'savepct', 'wins', 'total_losses','ties','shutouts']].query(f'season=="{currSeason}"')
+  
+  dfPWHLGoalieSeason['seconds_played']=dfPWHLGoalieSeason['seconds_played'].astype(int)/60
 
   dfPWHLSkateSeason = dfPWHLSkateSeason.rename(columns={'team_name':'team','games_played':'gp','points':'pts'})
 
-  dfPWHLGoalieSeason = dfPWHLGoalieSeason.rename(columns={'team_name':'team','games_played':'gp','goals_against':'ga', 'goals_against_average':'gaa','savepct':'sv%', 'wins':'w', 'total_losses':'l','ties':'t','shutouts':'SO'})
+  dfPWHLGoalieSeason = dfPWHLGoalieSeason.rename(columns={'team_name':'team','games_played':'gp','goals_against':'ga', 'goals_against_average':'gaa','savepct':'sv%', 'wins':'w', 'total_losses':'l','ties':'t','shutouts':'SO','seconds_played':'mins'})
   
   dfPWHLSkate = getProStats('pwhl','skater')
   dfPWHLSkate = pd.concat([dfPWHLSkate.query(f'season!="{currSeason}"'),dfPWHLSkateSeason])
