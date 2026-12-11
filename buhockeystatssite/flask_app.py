@@ -388,7 +388,8 @@ def players():
             elif formData['type'] == 'game' or formData['type']=='streak':
                 if formData['position'] == 'skater':
                     gameStats = burb.dfGameStatsMens
-                    if formData['type'] == 'streak' or formData['group'] in ['splits', 'firstseason', 'firstcareer']:
+                    if formData['type'] == 'streak' or formData['group'] in ['splits', 'firstseason', 'firstcareer',
+                                                                   'opponent', 'arena', 'tourney', 'name', 'season']:
                         gameStats = pd.concat([gameStats, burb.getEmptyGameStats()])
                     dfStat = pd.merge(gameStats,burb.dfGames[['date','location','arena','tourney']],on='date')
                 elif formData['position'] == 'goalie':
