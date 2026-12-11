@@ -5291,7 +5291,7 @@
 11/23/1972,Air Force,Steve Dolloff,F,SR,0,1,1,1972-73
 11/23/1972,Air Force,Jim Glover,F,SO,1,2,3,1972-73
 11/23/1972,Air Force,Ray Cournoyea,F,JR,1,0,1,1972-73
-11/23/1972,Air Force,Pete McCann,D,,1,2,3,1972-73
+11/23/1972,Air Force,Peter McCann,D,,1,2,3,1972-73
 11/23/1972,Air Force,Dick Decloe,F,,1,3,4,1972-73
 11/23/1972,Air Force,Vic Stanfield,D,SO,1,1,2,1972-73
 11/23/1972,Air Force,Buddy Powers,F/D,SO,1,0,1,1972-73
@@ -5338,8 +5338,8 @@
 12/06/1972,Harvard,Ray Cournoyea,F,JR,1,0,1,1972-73
 12/06/1972,Harvard,Bill Burlington,F,SO,0,1,1,1972-73
 12/06/1972,Harvard,Vic Stanfield,D,SO,0,1,1,1972-73
-12/06/1972,Harvard,Pete McCann,D,,0,1,1,1972-73
-12/09/1972,Princeton,Pete McCann,D,,0,1,1,1972-73
+12/06/1972,Harvard,Peter McCann,D,,0,1,1,1972-73
+12/09/1972,Princeton,Peter McCann,D,,0,1,1,1972-73
 12/09/1972,Princeton,Ken Kuzyk,F,FR,0,1,1,1972-73
 12/09/1972,Princeton,Bill Burlington,F,SO,1,1,2,1972-73
 12/09/1972,Princeton,Bill Robbins,F,FR,1,1,2,1972-73
@@ -5374,7 +5374,7 @@
 12/21/1972,Merrimack,Paul O'Neil,F,SO,1,1,2,1972-73
 12/27/1972,Michigan Tech,Vic Stanfield,D,SO,0,1,1,1972-73
 12/27/1972,Michigan Tech,Paul O'Neil,F,SO,3,0,3,1972-73
-12/27/1972,Michigan Tech,Pete McCann,D,,1,2,3,1972-73
+12/27/1972,Michigan Tech,Peter McCann,D,,1,2,3,1972-73
 12/27/1972,Michigan Tech,Mike LaGarde,D,SR,0,1,1,1972-73
 12/27/1972,Michigan Tech,Buddy Powers,F/D,SO,0,1,1,1972-73
 12/27/1972,Michigan Tech,Jerry Gryp,D,FR,0,1,1,1972-73
@@ -5386,7 +5386,7 @@
 12/28/1972,Michigan,Vic Stanfield,D,SO,0,2,2,1972-73
 12/28/1972,Michigan,Jerry Gryp,D,FR,0,1,1,1972-73
 12/28/1972,Michigan,David Wisener,F,SR,0,1,1,1972-73
-12/28/1972,Michigan,Pete McCann,D,,0,2,2,1972-73
+12/28/1972,Michigan,Peter McCann,D,,0,2,2,1972-73
 12/28/1972,Michigan,Dick Decloe,F,,0,1,1,1972-73
 01/03/1973,Rensselaer,David Warner,D,SR,0,1,1,1972-73
 01/03/1973,Rensselaer,Vic Stanfield,D,SO,0,1,1,1972-73
@@ -5432,7 +5432,7 @@
 01/17/1973,Northeastern,Mike LaGarde,D,SR,0,2,2,1972-73
 01/17/1973,Northeastern,David Wisener,F,SR,1,1,2,1972-73
 01/17/1973,Northeastern,Peter Brown,D,FR,1,1,2,1972-73
-01/17/1973,Northeastern,Pete McCann,D,,1,0,1,1972-73
+01/17/1973,Northeastern,Peter McCann,D,,1,0,1,1972-73
 01/17/1973,Northeastern,David Warner,D,SR,1,0,1,1972-73
 01/17/1973,Northeastern,Paul O'Neil,F,SO,1,2,3,1972-73
 01/17/1973,Northeastern,Bill Bishop,F,SO,1,0,1,1972-73
@@ -5445,7 +5445,7 @@
 01/20/1973,Vermont,Steve Dolloff,F,SR,1,0,1,1972-73
 01/20/1973,Vermont,Mike LaGarde,D,SR,1,0,1,1972-73
 01/20/1973,Vermont,Vic Stanfield,D,SO,1,0,1,1972-73
-01/23/1973,Northeastern,Pete McCann,D,,0,1,1,1972-73
+01/23/1973,Northeastern,Peter McCann,D,,0,1,1,1972-73
 01/23/1973,Northeastern,Steve Dolloff,F,SR,0,1,1,1972-73
 01/23/1973,Northeastern,Peter Brown,D,FR,0,1,1,1972-73
 01/23/1973,Northeastern,Bill Burlington,F,SO,1,0,1,1972-73

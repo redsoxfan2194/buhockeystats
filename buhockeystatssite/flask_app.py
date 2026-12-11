@@ -618,21 +618,23 @@ def players():
         if (formData['type']=='game' and formData['group'] not in ['', 'splits', 'records']
                 and formData['position'] == 'skater' and 'name' in dfStat.columns
                 and formData['group'] in dfStat.columns):
+            # Group by: Name is just the player; anything else is player + that column
+            groupKeys = list(dict.fromkeys(['name', formData['group']]))
             dfStat = dfStat[dfStat[formData['group']] != ''].groupby(
-                ['name', formData['group']]).sum(numeric_only=True)
+                groupKeys).sum(numeric_only=True)
             dfStat = dfStat.reset_index()
-            dfStat = dfStat[['name', formData['group'],
-                             'gp', 'goals', 'assists', 'pts']]
+            dfStat = dfStat[groupKeys + ['gp', 'goals', 'assists', 'pts']]
         if (formData['type']=='game' and formData['group'] not in ['', 'splits', 'records']
                 and formData['position'] == 'goalie' and 'name' in dfStat.columns
                 and formData['group'] in dfStat.columns):
+            groupKeys = list(dict.fromkeys(['name', formData['group']]))
             dfStat = determineRecord(dfStat,formData['group'])
             dfStat = dfStat[dfStat[formData['group']] != ''].groupby(
-                ['name', formData['group']]).sum(numeric_only=True)
+                groupKeys).sum(numeric_only=True)
             dfStat = dfStat.reset_index()
             dfStat['sv%'] = dfStat['sv'] / (dfStat['sv'] + dfStat['ga'])
             dfStat['gaa'] = (dfStat['ga'] / dfStat['mins']) * 60
-            dfStat = dfStat[['name', formData['group'], 'gp', 'ga',
+            dfStat = dfStat[groupKeys + ['gp', 'ga',
                              'gaa', 'sv', 'sv%', 'SO', 'W', 'L', 'T']]
         if (formData['group'] in ['splits', 'records']
                 and formData['name'] in ['', 'Name']):
@@ -2629,27 +2631,28 @@ def determineRecord(dfRes,grpCol):
       DataFrame: DataFrame containing W-L-T
 
     '''
-    dfStat = dfRes.groupby(['name', grpCol]).sum(numeric_only=True)
+    # grpCol 'name' groups by player only
+    keys = list(dict.fromkeys(['name', grpCol]))
+    dfStat = dfRes.groupby(keys).sum(numeric_only=True)
     dfStat.reset_index(inplace=True)
     dfStat['W'] = 0
     dfStat['L'] = 0
     dfStat['T'] = 0
-    dfRec = dfRes.groupby(['name', grpCol, 'result']).count()
+    dfRec = dfRes.groupby(keys + ['result']).count()
     dfRec.reset_index(inplace=True)
     for res in ['W', 'L', 'T']:
         dfRec[res] = dfRec.query(f'result=="{res}"')['date']
         dfRec[res] = dfRec[res].fillna(0).astype(int)
-    dfRec = dfRec.groupby(['name', grpCol]).sum(numeric_only=True)
+    dfRec = dfRec.groupby(keys).sum(numeric_only=True)
     dfRec.reset_index(inplace=True)
     # Merge dfStat and dfRec based on name and opponent columns
-    mergedDf = pd.merge(dfStat, dfRec[['name', grpCol, 'W', 'L', 'T']], on=[
-        'name', grpCol], how='left')
+    mergedDf = pd.merge(dfStat, dfRec[keys + ['W', 'L', 'T']], on=keys, how='left')
 
     # Sum the 'W', 'L', 'T' columns from dfRec and assign the values to
     # corresponding columns in dfStat
-    dfStat['W'] = mergedDf.groupby(['name', grpCol])['W_y'].transform(sum, numeric_only=True)
-    dfStat['L'] = mergedDf.groupby(['name', grpCol])['L_y'].transform(sum, numeric_only=True)
-    dfStat['T'] = mergedDf.groupby(['name', grpCol])['T_y'].transform(sum, numeric_only=True)
+    dfStat['W'] = mergedDf.groupby(keys)['W_y'].transform(sum, numeric_only=True)
+    dfStat['L'] = mergedDf.groupby(keys)['L_y'].transform(sum, numeric_only=True)
+    dfStat['T'] = mergedDf.groupby(keys)['T_y'].transform(sum, numeric_only=True)
 
     return dfStat
 
