@@ -4227,17 +4227,26 @@ def updatePWHLStats():
   dfPWHLGoalie.to_csv(RECBOOK_DATA_PATH+"pwhlgoalieseasonstats.csv",index=False)
   
   
+def numberByDate(dfRes, dates=None, numCol='number'):
+  ''' sorts a list by date and numbers it 1, 2, 3... in a first column (numCol),
+  so the count is worked out here instead of typed into the file
+  dates (Series) : the dates to order by, when the list has no date column '''
+  dates = dfRes['date'] if dates is None else dates
+  dfRes = dfRes.iloc[dates.argsort(kind='stable')].reset_index(drop=True)
+  dfRes.insert(0, numCol, range(1, len(dfRes) + 1))
+  return dfRes
+
 def getShutoutList(gender):
   ''' returns Shutout List for given gender '''
   dfRes = pd.read_csv(RECBOOK_DATA_PATH + f"{gender[0]}Shutouts.csv")
   dfRes['date'] = pd.to_datetime(dfRes['date'])
-  return dfRes
+  return numberByDate(dfRes)
 
 def getHatTrickList(gender):
   ''' returns Hat Trick List for given gender '''
   dfRes = pd.read_csv(RECBOOK_DATA_PATH + f"{gender[0]}Hattricks.csv")
   dfRes['date'] = pd.to_datetime(dfRes['date'])
-  return dfRes
+  return numberByDate(dfRes)
 
 def getMissingDates():
   ''' returns Missing Dates '''
@@ -4323,7 +4332,7 @@ def getGSBreakdown():
 def getNHLers():
   ''' returns NHLers'''
   dfRes = pd.read_csv(RECBOOK_DATA_PATH + f"nhlers.csv")
-  return dfRes
+  return numberByDate(dfRes, pd.to_datetime(dfRes['First Game'], format='%m/%d/%Y'), 'NHLer #')
   
 def getProStats(league,sType):
   ''' returns ProStats'''
@@ -4334,13 +4343,13 @@ def getProHatTricksList(league):
   ''' returns ProHatTricks'''
   dfRes = pd.read_csv(RECBOOK_DATA_PATH + f"{league.lower()}hattricks.csv")
   dfRes['date'] = pd.to_datetime(dfRes['date'])
-  return dfRes
+  return numberByDate(dfRes)
   
 def getProShutoutsList(league):
   ''' returns ProShutouts'''
   dfRes = pd.read_csv(RECBOOK_DATA_PATH + f"{league.lower()}shutouts.csv")
   dfRes['date'] = pd.to_datetime(dfRes['date'])
-  return dfRes
+  return numberByDate(dfRes)
 
 def getDraftData(draft):
   ''' returns Draft Datas'''
@@ -4355,7 +4364,7 @@ def getPWHLTeammates():
 def getPWHLers():
   ''' returns PWHLers'''
   dfRes = pd.read_csv(RECBOOK_DATA_PATH + f"pwhlers.csv")
-  return dfRes
+  return numberByDate(dfRes, pd.to_datetime(dfRes['First Game'], format='%m/%d/%Y'), 'PWHLer #')
 
 def getCupWinners(cup):
   ''' returns Cup Winners'''
