@@ -1,0 +1,22 @@
+{% extends "layout.html" %}
+{% block content %}
+<div>
+<h3 class="stat-table">Hockey East Officials' Numbers</h3>
+<div class="nav nav-tabs" id="nav-tab" role="tablist">
+      <button class="nav-link active note-nav" id="referees-tab" data-bs-toggle="tab" data-bs-target="#nav-referees" type="button" role="tab" aria-controls="referees" aria-selected="true">Referees</button>
+      <button class="nav-link note-nav" id="linesmen-tab" data-bs-toggle="tab" data-bs-target="#nav-linesmen" type="button" role="tab" aria-controls="linesmen" aria-selected="false">Linesmen</button>
+</div>
+   <div class="tab-content" id="nav-tabContent">
+      <div class="tab-pane fade show active" id="nav-referees" role="tabpanel" aria-labelledby="referees-tab">
+        {% autoescape false %}
+        {{referees}}
+        {% endautoescape %}
+        </div>
+      <div class="tab-pane fade" id="nav-linesmen" role="tabpanel" aria-labelledby="linesmen-tab">
+        {% autoescape false %}
+        {{linesmen}}
+        {% endautoescape %}
+        </div>
+    </div>
+</div>
+{% endblock %}

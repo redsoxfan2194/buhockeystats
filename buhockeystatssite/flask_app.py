@@ -53,7 +53,7 @@ cache = Cache(app)
 
 @app.route('/sitemap.xml', methods=['GET'])
 def generate_sitemap():
-    pages = ['', 'about' ,'feedback' ,'missingdates' ,'players' ,'statsbot' ,'records' ,'notables' ,'trio' ,'tidbits' ,'captains' ,'bloodlines' ,'cupwinners' ,'transfers' ,'awards' ,'trophies' ,'worldjuniors' ,'olympians' ,'nhldraft' ,'nhlteammates' ,'nhlers' ,'nhlawards' ,'prostats' ,'pwhlteammates' ,'pwhlers' ,'pwhldraft' ,'pwhlawards' ,'winterclassic' ,'shutouts' ,'hattricks' ,'prohattricks' ,'proshutouts' ,'birthday' ,'birthdays' ,'jacksboxes' ,'trivia' , 'triviagame', 'cwhldraft', 'cwhlawards', 'interactives']
+    pages = ['', 'about' ,'feedback' ,'missingdates' ,'players' ,'statsbot' ,'records' ,'notables' ,'trio' ,'tidbits' ,'captains' ,'bloodlines' ,'cupwinners' ,'transfers' ,'awards' ,'trophies' ,'worldjuniors' ,'olympians' ,'nhldraft' ,'nhlteammates' ,'nhlers' ,'nhlawards' ,'prostats' ,'pwhlteammates' ,'pwhlers' ,'pwhldraft' ,'pwhlawards' ,'winterclassic' ,'shutouts' ,'hattricks' ,'prohattricks' ,'proshutouts' ,'birthday' ,'birthdays' ,'jacksboxes' ,'trivia' , 'triviagame', 'cwhldraft', 'cwhlawards', 'interactives', 'hearefnumbers']
 
     xml_sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n'
     xml_sitemap += '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -1798,6 +1798,19 @@ def winterclassic():
     '''
     return render_template(
     'winterclassic.html',stattable=formatTable(burb.getWinterClassic()),titletag=' - Terriers in the Winter Classic')
+
+
+@app.route('/hearefnumbers')
+def hearefnumbers():
+    ''' Renders "Hockey East Officials' Numbers" Page
+
+    Returns:
+      Flask Template : flask template containing hearefnumbers.html
+    '''
+    return render_template(
+    'hearefnumbers.html',
+    referees=formatTable(burb.getHEAOfficialNumbers('referee')),
+    linesmen=formatTable(burb.getHEAOfficialNumbers('linesman')),titletag=' - Hockey East Officials\' Numbers')
 
 
 @app.route('/shutouts')
