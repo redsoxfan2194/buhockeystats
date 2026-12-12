@@ -2164,3 +2164,4 @@
 11/28/2026,Denver,Mikhail Yegorov,JR,30,2,1,0,60.95,W,2026-27
 12/04/2026,Cornell,Mikhail Yegorov,JR,30,3,1,0,62.8,L,2026-27
 12/05/2026,Colgate,Max Lacroix,SR,18,5,1,0,57.67,L,2026-27
+12/11/2026,Northeastern,Mikhail Yegorov,JR,30,3,1,0,57.03,L,2026-27
