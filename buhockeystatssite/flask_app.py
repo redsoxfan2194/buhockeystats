@@ -1906,7 +1906,7 @@ def birthdays():
 
     return render_template(
         'birthdays.html',
-        titletag='- Birthdays',
+        titletag=' - Birthdays',
         year=year,
         month=cal.month_name[month],
         calendar=calendar,

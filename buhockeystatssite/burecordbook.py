@@ -4375,7 +4375,8 @@ def getCupWinners(cup):
 def getHEAOfficialNumbers(role):
   ''' returns the Hockey East referees' or linesmen's sweater numbers (role 'referee' or 'linesman') '''
   # numbers as text, so 9 stays 9 (not 9.0) and an official with no number shows blank
-  return pd.read_csv(RECBOOK_DATA_PATH + f"hea{role}numbers.csv", dtype=str, keep_default_na=False)
+  dfRes = pd.read_csv(RECBOOK_DATA_PATH + f"hea{role}numbers.csv", dtype=str, keep_default_na=False)
+  return dfRes.loc[order].reset_index(drop=True)
 
 def getWinterClassic():
   ''' returns PWHL Teammates'''
