@@ -1,0 +1,7 @@
+gameNumber,grid,score,gaveup,guessesLeft,timestamp
+99,"['Jay Pandolfo (1992-96)', 'John Bethel (1976-79)', 'Eric Thomassian (2003-07)', 'Tom Willander (2023-25)', 'Viktor Nörringer (2026-27)', 'Wilmer Skoog (2019-23)', 'Kamil Bednarik (2024-27)', 'Ryder Ritchie (2025-27)', 'Sydney Healey (2022-26)']",9,False,0,2026-12-13T13:52:17.892Z
+99,"['Jay Pandolfo (1992-96)', None, None, 'Sascha Boumedienne (2024-26)', 'Wilmer Skoog (2019-23)', 'Jakob Forsbacka Karlsson (2015-17)', 'Ryder Ritchie (2025-27)', 'Macklin Celebrini (2023-24)', 'Quinn Hutson (2022-25)']",7,False,0,2026-12-13T15:27:29.435Z
+99,"['Nick Bonino (2007-10)', 'Matt Grzelcyk (2012-16)', 'Jay Pandolfo (1992-96)', 'Jakob Forsbacka Karlsson (2015-17)', None, 'Wilmer Skoog (2019-23)', 'Cole Hutson (2024-26)', 'Lane Hutson (2022-24)', None]",7,False,0,2026-12-13T16:37:18.155Z
+99,"['Nick Bonino (2007-10)', 'Kevin Shattenkirk (2007-10)', None, 'Wilmer Skoog (2019-23)', None, None, 'Marie-Philip Poulin (2010-15)', 'Victoria Bach (2014-18)', None]",5,False,0,2026-12-13T16:45:32.944Z
+99,"['Jacques Joubert (1992-95)', 'Mike Pandolfo (1998-02)', 'Jay Pandolfo (1992-96)', 'Wilmer Skoog (2019-23)', 'Tom Willander (2023-25)', None, 'Deziray De Sousa (2016-20)', 'Jesse Compher (2017-21)', 'Sammy Davis (2015-20)']",8,False,0,2026-12-13T17:11:21.219Z
+99,"[None, None, None, 'Jakob Forsbacka Karlsson (2015-17)', 'Kasper Kotkansalo (2017-20)', 'Wilmer Skoog (2019-23)', 'Tynan Lawrence (2025-27)', 'Ryder Ritchie (2025-27)', 'Patrick Curry (2016-20)']",6,False,0,2026-12-13T17:32:05.573Z
