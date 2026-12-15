@@ -69,7 +69,7 @@ function clearFilers(event) {
     document.getElementById("burank").value = "";
     document.getElementById("opprankop").value = "==";
     document.getElementById("opprank").value = "";
-    document.getElementById("endYear").value = "{{maxYear}}";
+    document.getElementById("endYear").value = document.getElementById("endYear").max;
 
     if (document.getElementById("gender").value === "Womens") {
         document.getElementById("seasonStart").value = "2005-06";
