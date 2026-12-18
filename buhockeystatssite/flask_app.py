@@ -53,7 +53,7 @@ cache = Cache(app)
 
 @app.route('/sitemap.xml', methods=['GET'])
 def generate_sitemap():
-    pages = ['', 'about' ,'feedback' ,'missingdates' ,'players' ,'statsbot' ,'records' ,'notables' ,'trio' ,'tidbits' ,'captains' ,'bloodlines' ,'cupwinners' ,'transfers' ,'awards' ,'trophies' ,'worldjuniors' ,'olympians' ,'nhldraft' ,'nhlteammates' ,'nhlers' ,'nhlawards' ,'prostats' ,'pwhlteammates' ,'pwhlers' ,'pwhldraft' ,'pwhlawards' ,'winterclassic' ,'shutouts' ,'hattricks' ,'prohattricks' ,'proshutouts' ,'birthday' ,'birthdays' ,'jacksboxes' ,'trivia' , 'triviagame', 'cwhldraft', 'cwhlawards', 'interactives', 'hearefnumbers']
+    pages = ['', 'about' ,'feedback' ,'missingdates' ,'players' ,'statsbot' ,'records' ,'notables' ,'trio' ,'tidbits' ,'captains' ,'bloodlines' ,'cupwinners' ,'transfers' ,'awards' ,'trophies' ,'worldjuniors' ,'olympians' ,'nhldraft' ,'nhlteammates' ,'nhlers' ,'nhlawards' ,'prostats' ,'pwhlteammates' ,'pwhlers' ,'pwhldraft' ,'pwhlawards' ,'winterclassic' ,'shutouts' ,'hattricks' ,'prohattricks' ,'proshutouts' ,'birthday' ,'birthdays' ,'jacksboxes' ,'trivia' , 'triviagame', 'cwhldraft', 'cwhlawards', 'interactives', 'hearefnumbers', 'pwhlagganisgoals']
 
     xml_sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n'
     xml_sitemap += '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -1730,6 +1730,16 @@ def pwhlers():
     '''
     return render_template(
     'pwhlers.html',pwhlers=formatTable(burb.getPWHLers().drop('pos',axis=1)),titletag=' - PWHLers')
+
+@app.route('/pwhlagganisgoals')
+def pwhlagganisgoals():
+    ''' Renders "Terrier PWHLer Goals at Agganis Arena" Page
+
+    Returns:
+      Flask Template : flask template containing pwhlagganisgoals.html
+    '''
+    return render_template(
+    'pwhlagganisgoals.html',goals=formatTable(burb.getPWHLAgganisGoals()),titletag=' - Terrier PWHLer Goals at Agganis Arena')
 
 @app.route('/pwhlcaptains')
 def pwhlcaptains():

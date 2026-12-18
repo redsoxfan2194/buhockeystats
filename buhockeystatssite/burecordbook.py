@@ -4366,6 +4366,12 @@ def getPWHLers():
   dfRes = pd.read_csv(RECBOOK_DATA_PATH + f"pwhlers.csv")
   return numberByDate(dfRes, pd.to_datetime(dfRes['First Game'], format='%m/%d/%Y'), 'PWHLer #')
 
+def getPWHLAgganisGoals():
+  ''' returns goals Terriers scored in PWHL games at Agganis Arena, numbered by date '''
+  dfRes = pd.read_csv(RECBOOK_DATA_PATH + "pwhlagganisgoals.csv", dtype=str, keep_default_na=False)
+  dfRes['date'] = pd.to_datetime(dfRes['date'])
+  return numberByDate(dfRes)
+
 def getCupWinners(cup):
   ''' returns Cup Winners'''
   dfRes = pd.read_csv(RECBOOK_DATA_PATH + f"{cup}cupwinners.csv")
