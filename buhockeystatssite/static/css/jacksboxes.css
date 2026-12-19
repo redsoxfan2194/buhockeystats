@@ -1320,3 +1320,42 @@
     width: 100%;
     height: 170px;
 }
+
+/* your player usage in the game-over popup: same rows as the overall page, in a shorter list */
+.my-player-usage {
+    max-height: 240px;
+    text-align: left;
+}
+
+/* the popup is narrow, so always use the compact rows: name and count, first game underneath */
+.my-player-usage .player-usage-row {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 2px 8px;
+    padding: 6px 8px;
+}
+
+.my-player-usage .player-name {
+    font-size: 12px;
+}
+
+.my-player-usage .player-count {
+    font-size: 10px;
+    padding: 2px 6px;
+    min-width: 22px;
+}
+
+.my-player-usage .first-game {
+    grid-column: 1 / -1;
+    text-align: left;
+    font-size: 10px;
+}
+
+.my-player-usage .latest-badge {
+    font-size: 8px;
+    padding: 1px 5px;
+}
+
+.my-usage-since {
+    margin-top: -12px;
+    font-style: italic;
+}

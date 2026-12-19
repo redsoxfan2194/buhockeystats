@@ -107,6 +107,8 @@ function restoreGame()
     if (score >= 9 || guessesLeft <= 0 || localStorage.getItem("jacksBoxesGaveUp"))
     {
         disableGame();
+        // a game finished before player usage was tracked still gets counted (only once)
+        savePlayerUsage();
         showGameOver();
     }
 }
@@ -159,6 +161,105 @@ function updateStats()
   lastGamePlayed = gameNumber;
   
   saveStats();
+  savePlayerUsage();
+}
+
+// PLAYER USAGE: how many times this browser has used each player, and the first game it used them in
+
+function getPlayerUsage()
+{
+    try
+    {
+        return JSON.parse(localStorage.getItem("jacksBoxesPlayerUsage") || "{}");
+    }
+    catch (e)
+    {
+        return {};
+    }
+}
+
+// the last game added to the usage counts, so a game is never counted twice
+function lastUsageGame(usage)
+{
+    const saved = localStorage.getItem("jacksBoxesUsageGame");
+    if (saved !== null)
+    {
+        return Number(saved);
+    }
+    // counts saved before this was tracked: the newest first game is the game they came from
+    return Math.max(0, ...Object.values(usage).map(info => info.firstGame));
+}
+
+function savePlayerUsage()
+{
+    const usage = getPlayerUsage();
+    if (lastUsageGame(usage) >= gameNumber)
+    {
+        return;
+    }
+    currentGrid().forEach(player => {
+        if (!player)
+        {
+            return;
+        }
+        if (!usage[player])
+        {
+            usage[player] = { count: 0, firstGame: gameNumber };
+        }
+        usage[player].count += 1;
+    });
+    localStorage.setItem("jacksBoxesPlayerUsage", JSON.stringify(usage));
+    localStorage.setItem("jacksBoxesUsageGame", gameNumber);
+}
+
+function buildPlayerUsage()
+{
+    const list = document.getElementById("myPlayerUsage");
+    if (!list)
+    {
+        return;
+    }
+    list.innerHTML = "";
+
+    // most used first, then the earliest first game, then by name (same order as the overall stats page)
+    const usage = Object.entries(getPlayerUsage()).sort((a, b) =>
+        b[1].count - a[1].count || a[1].firstGame - b[1].firstGame || a[0].localeCompare(b[0]));
+
+    if (usage.length === 0)
+    {
+        const empty = document.createElement("div");
+        empty.className = "player-usage-row";
+        empty.textContent = "Your player usage starts with your next game.";
+        list.appendChild(empty);
+        return;
+    }
+
+    usage.forEach(([player, info]) => {
+        const row = document.createElement("div");
+        row.className = "player-usage-row" + (info.firstGame === gameNumber ? " latest-player" : "");
+
+        const name = document.createElement("span");
+        name.className = "player-name";
+        name.textContent = player;
+
+        const count = document.createElement("span");
+        count.className = "player-count";
+        count.textContent = info.count;
+
+        const first = document.createElement("span");
+        first.className = "first-game";
+        first.textContent = `Game #${info.firstGame}`;
+        if (info.firstGame === gameNumber)
+        {
+            const badge = document.createElement("span");
+            badge.className = "latest-badge";
+            badge.textContent = "LATEST";
+            first.appendChild(badge);
+        }
+
+        row.append(name, count, first);
+        list.appendChild(row);
+    });
 }
 
 
@@ -648,6 +749,7 @@ function showGameOver()
     updateScore();
     updateGuesses();
     buildResultGrid();
+    buildPlayerUsage();
     showPossibleAnswers();
 
     const modal = document.getElementById("gameOverModal");
