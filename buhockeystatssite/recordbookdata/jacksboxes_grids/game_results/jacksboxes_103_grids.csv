@@ -1,0 +1,9 @@
+gameNumber,grid,score,gaveup,guessesLeft,timestamp
+103,"['Bob Marquis (1957-60)', 'Mike Eruzione (1973-77)', 'Mark Fidler (1977-81)', 'Ed Cahoon (1948-51)', 'Dick Rodenhiser (1951-53)', 'Ralph Vito (1955-56)', 'Matt Marden (1975-78)', 'Bill Pierce (1993-97)', 'Bob Brown (1970-72)']",9,False,0,2026-12-17T11:40:35.819Z
+103,"['Mike Eruzione (1973-77)', 'Victoria Bach (2014-18)', 'Marie-Philip Poulin (2010-15)', 'Don Aiken (1954-55)', None, None, 'Brian Durocher (1974-78)', 'Matt Gilroy (2005-09)', 'Jacques Joubert (1992-95)']",7,False,0,2026-12-17T13:15:54.155Z
+103,"['John Cullen (1983-87)', None, None, 'Jack Garrity (1949-51)', None, None, 'Tim Kimball (1977-81)', None, None]",3,False,0,2026-12-17T14:05:17.022Z
+103,"[None, None, None, 'Bob Barrett (1949-52)', None, None, 'Zach Cohen (2006-10)', 'Dave Silk (1976-79)', None]",3,False,0,2026-12-17T15:26:12.104Z
+103,"['Mark Fidler (1977-81)', ""Danny O'Regan (2012-16)"", 'John Danby (1969-72)', 'Jack Kelley (1949-52)', 'Bob Marquis (1957-60)', 'Paul Kelley (1951-53)', 'Bob Murray (1969-72)', 'Jacques Joubert (1992-95)', 'Bob Brown (1970-72)']",9,False,0,2026-12-17T16:58:17.621Z
+103,"['Mike Eruzione (1973-77)', None, None, 'Ray Kelley (1951-54)', 'Bill Quinn (1958-61)', None, 'Matt Gilroy (2005-09)', 'Dave Silk (1976-79)', None]",5,False,0,2026-12-17T17:15:40.470Z
+103,"['Mike Eruzione (1973-77)', 'Victoria Bach (2014-18)', 'Marie-Philip Poulin (2010-15)', 'Jack Garrity (1949-51)', 'Bill Quinn (1958-61)', 'Paul Kelley (1951-53)', 'Matt Gilroy (2005-09)', 'Dave Silk (1976-79)', 'Bob Brown (1970-72)']",9,False,0,2026-12-17T17:18:08.943Z
+103,"['Mike Eruzione (1973-77)', 'Victoria Bach (2014-18)', 'Marie-Philip Poulin (2010-15)', None, None, None, 'Brian Durocher (1974-78)', 'Matt Gilroy (2005-09)', None]",5,False,0,2026-12-18T01:40:32.386Z
