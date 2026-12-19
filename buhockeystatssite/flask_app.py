@@ -347,7 +347,7 @@ def players():
         sortVal = ''
         
         if formData['gender'] == 'Mens':
-            mergeGames = burb.dfGames.copy()
+            mergeGames = burb.dfGames.drop_duplicates('date').copy()
             if (formData['showCapsStatus'] == 'true'):
               dfCaps = burb.getCaptains('M')
             if (formData['showProsStatus'] == 'true'):
@@ -391,11 +391,11 @@ def players():
                     if formData['type'] == 'streak' or formData['group'] in ['splits', 'firstseason', 'firstcareer',
                                                                    'opponent', 'arena', 'tourney', 'name', 'season']:
                         gameStats = pd.concat([gameStats, burb.getEmptyGameStats()])
-                    dfStat = pd.merge(gameStats,burb.dfGames[['date','location','arena','tourney']],on='date')
+                    dfStat = pd.merge(gameStats,burb.dfGames.drop_duplicates('date')[['date','location','arena','tourney']],on='date')
                 elif formData['position'] == 'goalie':
-                    dfStat = pd.merge(burb.dfGameStatsGoalieMens,burb.dfGames[['date','location','arena','tourney']],on='date')
+                    dfStat = pd.merge(burb.dfGameStatsGoalieMens,burb.dfGames.drop_duplicates('date')[['date','location','arena','tourney']],on='date')
         elif formData['gender'] == 'Womens':
-            mergeGames = burb.dfGamesWomens.copy()
+            mergeGames = burb.dfGamesWomens.drop_duplicates('date').copy()
             if (formData['showCapsStatus'] == 'true'):
               dfCaps = burb.getCaptains('W')
             if (formData['showProsStatus'] == 'true'):
@@ -434,9 +434,9 @@ def players():
                     dfStat['T'] = rec[2].astype(int)
             elif formData['type'] == 'game' or formData['type']=='streak':
                 if formData['position'] == 'skater':
-                    dfStat = pd.merge(burb.dfGameStatsWomens,burb.dfGamesWomens[['date','location','arena','tourney']],on='date')
+                    dfStat = pd.merge(burb.dfGameStatsWomens,burb.dfGamesWomens.drop_duplicates('date')[['date','location','arena','tourney']],on='date')
                 elif formData['position'] == 'goalie':
-                    dfStat = pd.merge(burb.dfGameStatsGoalieWomens,burb.dfGamesWomens[['date','location','arena','tourney']],on='date')
+                    dfStat = pd.merge(burb.dfGameStatsGoalieWomens,burb.dfGamesWomens.drop_duplicates('date')[['date','location','arena','tourney']],on='date')
         if seasVals == []:
             seasVals = list(dfStat.season.unique())
             

@@ -9256,9 +9256,10 @@
 12/28/1986,Denver,Jeff Sveen,F,JR,1,0,1,1986-87
 12/28/1986,Denver,Scott Sanders,F,JR,1,0,1,1986-87
 12/28/1986,Denver,David Quinn,D,JR,0,1,1,1986-87
-12/29/1986,Colorado College,John Cullen,F,SR,1,0,1,1986-87
-12/29/1986,Colorado College,Ville Kentala,F,SO,1,0,1,1986-87
-12/29/1986,Colorado College,Ed Lowney,F,SR,2,0,2,1986-87
+12/29/1986,Colorado College,John Cullen,F,SR,1,1,2,1986-87
+12/29/1986,Colorado College,Ville Kentala,F,SO,1,1,2,1986-87
+12/29/1986,Colorado College,Ed Lowney,F,SR,2,2,4,1986-87
+12/29/1986,Colorado College,Mike Sullivan,F,FR,0,1,1,1986-87
 01/02/1987,Wisconsin,Ed Lowney,F,SR,1,0,1,1986-87
 01/02/1987,Wisconsin,Jay Octeau,D,SR,0,1,1,1986-87
 01/04/1987,North Dakota,Clark Donatelli,F,JR,1,0,1,1986-87
@@ -9316,8 +9317,11 @@
 01/23/1987,Boston College,Eric Labrosse,F,JR,1,0,1,1986-87
 01/27/1987,New Hampshire,Mike Sullivan,F,FR,2,0,2,1986-87
 01/27/1987,New Hampshire,Mike Kelfer,F,SO,1,0,1,1986-87
-01/27/1987,New Hampshire,Clark Donatelli,F,JR,0,1,1,1986-87
 01/27/1987,New Hampshire,Ed Lowney,F,SR,1,2,3,1986-87
+01/27/1987,New Hampshire,Eric Labrosse,F,JR,0,1,1,1986-87
+01/27/1987,New Hampshire,Scott Young,F,SO,0,1,1,1986-87
+01/27/1987,New Hampshire,Clark Donatelli,F,JR,0,1,1,1986-87
+01/27/1987,New Hampshire,Jay Octeau,D,SR,0,3,3,1986-87
 01/30/1987,New Hampshire,Clark Donatelli,F,JR,1,0,1,1986-87
 01/30/1987,New Hampshire,Ed Lowney,F,SR,1,0,1,1986-87
 01/30/1987,New Hampshire,Eric Labrosse,F,JR,1,0,1,1986-87
@@ -9330,6 +9334,7 @@
 02/02/1987,Boston College,Mike Kelfer,F,SO,1,1,2,1986-87
 02/02/1987,Boston College,Mike Sullivan,F,FR,1,0,1,1986-87
 02/02/1987,Boston College,Scott Young,F,SO,1,1,2,1986-87
+02/02/1987,Boston College,Clark Donatelli,F,JR,0,1,1,1986-87
 02/09/1987,Northeastern,Mike Sullivan,F,FR,0,1,1,1986-87
 02/09/1987,Northeastern,Mike Kelfer,F,SO,1,0,1,1986-87
 02/09/1987,Northeastern,David Thiesing,D,SR,1,0,1,1986-87
@@ -10608,11 +10613,15 @@
 03/28/1991,Clarkson,David Sacco,F,SO,0,1,1,1990-91
 03/28/1991,Clarkson,Chris McCann,F,SR,1,0,1,1990-91
 03/28/1991,Clarkson,Mike Bavis,F,SO,0,1,1,1990-91
-03/30/1991,Northern Michigan,Shawn McEachern,F,JR,1,1,2,1990-91
-03/30/1991,Northern Michigan,David Sacco,F,SO,2,0,2,1990-91
-03/30/1991,Northern Michigan,David Tomlinson,F,SR,1,1,2,1990-91
 03/30/1991,Northern Michigan,Ed Ronan,F,SR,2,0,2,1990-91
+03/30/1991,Northern Michigan,David Sacco,F,SO,2,0,2,1990-91
+03/30/1991,Northern Michigan,David Tomlinson,F,SR,1,2,3,1990-91
 03/30/1991,Northern Michigan,Tony Amonte,F,SO,1,1,2,1990-91
+03/30/1991,Northern Michigan,Shawn McEachern,F,JR,1,2,3,1990-91
+03/30/1991,Northern Michigan,Chris McCann,F,SR,0,1,1,1990-91
+03/30/1991,Northern Michigan,Peter Ahola,D,SO,0,1,1,1990-91
+03/30/1991,Northern Michigan,Mike Bavis,F,SO,0,1,1,1990-91
+03/30/1991,Northern Michigan,Keith Tkachuk,F,FR,0,1,1,1990-91
 10/26/1991,Rensselaer,Dave Dahlberg,F,JR,1,0,1,1991-92
 10/26/1991,Rensselaer,Petteri Koskimäki,F,JR,0,2,2,1991-92
 10/26/1991,Rensselaer,Nick Vachon,F,SO,0,1,1,1991-92

@@ -16352,7 +16352,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/29/1986,Colorado College,Kris Werner,D,SO,1,0,0,0,1986-87
 12/29/1986,Colorado College,Matt Pesklewis,F,FR,1,0,0,0,1986-87
 12/29/1986,Colorado College,Mike Kelfer,F,SO,1,0,0,0,1986-87
-12/29/1986,Colorado College,Mike Sullivan,F,FR,1,0,0,0,1986-87
 12/29/1986,Colorado College,Peter Headon,F,SO,1,0,0,0,1986-87
 12/29/1986,Colorado College,Rob Regan,F,FR,1,0,0,0,1986-87
 12/29/1986,Colorado College,Scott Sanders,F,JR,1,0,0,0,1986-87
@@ -16508,9 +16507,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/27/1987,New Hampshire,Brian Foreman,F,JR,1,0,0,0,1986-87
 01/27/1987,New Hampshire,David Quinn,D,JR,1,0,0,0,1986-87
 01/27/1987,New Hampshire,David Thiesing,D,SR,1,0,0,0,1986-87
-01/27/1987,New Hampshire,Eric Labrosse,F,JR,1,0,0,0,1986-87
 01/27/1987,New Hampshire,Ian Wood,F,SO,1,0,0,0,1986-87
-01/27/1987,New Hampshire,Jay Octeau,D,SR,1,0,0,0,1986-87
 01/27/1987,New Hampshire,Jeff Sveen,F,JR,1,0,0,0,1986-87
 01/27/1987,New Hampshire,Jim Ennis,D,SO,1,0,0,0,1986-87
 01/27/1987,New Hampshire,John Cullen,F,SR,1,0,0,0,1986-87
@@ -16522,7 +16519,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/27/1987,New Hampshire,Rob Regan,F,FR,1,0,0,0,1986-87
 01/27/1987,New Hampshire,Scott Sanders,F,JR,1,0,0,0,1986-87
 01/27/1987,New Hampshire,Scott Shaunessy,D,SR,1,0,0,0,1986-87
-01/27/1987,New Hampshire,Scott Young,F,SO,1,0,0,0,1986-87
 01/27/1987,New Hampshire,Steve Shaunessy,D,SO,1,0,0,0,1986-87
 01/27/1987,New Hampshire,Tom Ryan,D,JR,1,0,0,0,1986-87
 01/27/1987,New Hampshire,Ville Kentala,F,SO,1,0,0,0,1986-87
@@ -16547,7 +16543,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/30/1987,New Hampshire,Tom Ryan,D,JR,1,0,0,0,1986-87
 01/30/1987,New Hampshire,Ville Kentala,F,SO,1,0,0,0,1986-87
 02/02/1987,Boston College,Brian Foreman,F,JR,1,0,0,0,1986-87
-02/02/1987,Boston College,Clark Donatelli,F,JR,1,0,0,0,1986-87
 02/02/1987,Boston College,David Quinn,D,JR,1,0,0,0,1986-87
 02/02/1987,Boston College,David Thiesing,D,SR,1,0,0,0,1986-87
 02/02/1987,Boston College,Ed Lowney,F,SR,1,0,0,0,1986-87
@@ -19342,20 +19337,16 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/28/1991,Clarkson,Scott Cashman,G,SO,1,0,0,0,1990-91
 03/28/1991,Clarkson,Scott Lachance,D,FR,1,0,0,0,1990-91
 03/30/1991,Northern Michigan,Alexandre Legault,D,SO,1,0,0,0,1990-91
-03/30/1991,Northern Michigan,Chris McCann,F,SR,1,0,0,0,1990-91
 03/30/1991,Northern Michigan,Darin MacDonald,F,SR,1,0,0,0,1990-91
 03/30/1991,Northern Michigan,Dave Dahlberg,F,SO,1,0,0,0,1990-91
 03/30/1991,Northern Michigan,Doug Friedman,F,FR,1,0,0,0,1990-91
 03/30/1991,Northern Michigan,John Bradley,G,SR,1,0,0,0,1990-91
 03/30/1991,Northern Michigan,Jon Pratt,F,FR,1,0,0,0,1990-91
-03/30/1991,Northern Michigan,Keith Tkachuk,F,FR,1,0,0,0,1990-91
 03/30/1991,Northern Michigan,Kevin O'Sullivan,D,SO,1,0,0,0,1990-91
 03/30/1991,Northern Michigan,Mark Bavis,F,SO,1,0,0,0,1990-91
 03/30/1991,Northern Michigan,Mark Brownschidle,D,JR,1,0,0,0,1990-91
 03/30/1991,Northern Michigan,Mark Krys,D,SR,1,0,0,0,1990-91
-03/30/1991,Northern Michigan,Mike Bavis,F,SO,1,0,0,0,1990-91
 03/30/1991,Northern Michigan,Nick Vachon,F,FR,1,0,0,0,1990-91
-03/30/1991,Northern Michigan,Peter Ahola,D,SO,1,0,0,0,1990-91
 03/30/1991,Northern Michigan,Petteri Koskimäki,F,SO,1,0,0,0,1990-91
 03/30/1991,Northern Michigan,Phil Von Stefenelli,D,SR,1,0,0,0,1990-91
 03/30/1991,Northern Michigan,Scott Cashman,G,SO,1,0,0,0,1990-91
