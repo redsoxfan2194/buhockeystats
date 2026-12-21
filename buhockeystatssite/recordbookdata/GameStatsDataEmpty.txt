@@ -1818,7 +1818,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/14/1940,Princeton,John Chambers,F,,1,0,0,0,1940-41
 12/14/1940,Princeton,Will Brown,F,,1,0,0,0,1940-41
 12/17/1940,Harvard,Bill Pollard,F,,1,0,0,0,1940-41
-12/17/1940,Harvard,Burt MacArthur,F,,1,0,0,0,1940-41
 12/17/1940,Harvard,Howard Blasenak,F,,1,0,0,0,1940-41
 12/17/1940,Harvard,James Davidson,F,,1,0,0,0,1940-41
 12/17/1940,Harvard,Will Brown,F,,1,0,0,0,1940-41
@@ -2547,7 +2546,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/20/1948,Mass. Devens,Dick Grant,F,,1,0,0,0,1947-48
 01/20/1948,Mass. Devens,Donald Dockrell,F,,1,0,0,0,1947-48
 01/20/1948,Mass. Devens,Francis Anderson,F,,1,0,0,0,1947-48
-01/20/1948,Mass. Devens,Jerome Gleason,D,,1,0,0,0,1947-48
 01/20/1948,Mass. Devens,John Pynchon,F,JR,1,0,0,0,1947-48
 01/20/1948,Mass. Devens,Larry Dutton,F,,1,0,0,0,1947-48
 01/20/1948,Mass. Devens,Lloyd Robinson,F,,1,0,0,0,1947-48
@@ -5056,7 +5054,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/28/1959,Colby,John Dooley,F,,1,0,0,0,1958-59
 02/28/1959,Colby,John Leahy,F,,1,0,0,0,1958-59
 02/28/1959,Colby,Pat Enright,D,,1,0,0,0,1958-59
-02/28/1959,Colby,Pete McCann,D,,1,0,0,0,1958-59
 02/28/1959,Colby,Russ McCurdy,D,,1,0,0,0,1958-59
 03/02/1959,Harvard,Allen Jarasitis,F,,1,0,0,0,1958-59
 03/02/1959,Harvard,Andy Giuliotti,F,,1,0,0,0,1958-59
@@ -6026,7 +6023,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/20/1962,Boston College,Dave Mahoney,F,SR,1,0,0,0,1961-62
 02/20/1962,Boston College,Don Goguen,D,,1,0,0,0,1961-62
 02/20/1962,Boston College,Don Spinney,F,,1,0,0,0,1961-62
-02/20/1962,Boston College,Edmund Connors,F,JR,1,0,0,0,1961-62
 02/20/1962,Boston College,Francis McFaun,D,JR,1,0,0,0,1961-62
 02/20/1962,Boston College,Jim Higgins,D,JR,1,0,0,0,1961-62
 02/20/1962,Boston College,John McBride,F,JR,1,0,0,0,1961-62
@@ -6335,7 +6331,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/11/1963,Northeastern,John McBride,F,SR,1,0,0,0,1962-63
 02/11/1963,Northeastern,Ken Ross,F,JR,1,0,0,0,1962-63
 02/11/1963,Northeastern,Leo Maloney,F,,1,0,0,0,1962-63
-02/11/1963,Northeastern,Richie Green,D,,1,0,0,0,1962-63
 02/16/1963,Colby,Alden Sampson,D,JR,1,0,0,0,1962-63
 02/16/1963,Colby,Allen Comeau,D,JR,1,0,0,0,1962-63
 02/16/1963,Colby,Bennett McInnis,D,SR,1,0,0,0,1962-63
@@ -8024,7 +8019,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 11/25/1967,New Brunswick,John Crawley,F,SR,1,0,0,0,1967-68
 11/25/1967,New Brunswick,Terry Kirby,D,,1,0,0,0,1967-68
 11/25/1967,New Brunswick,Wayne Decker,D,SO,1,0,0,0,1967-68
-11/29/1967,Yale,Bill Hinch,D,JR,1,0,0,0,1967-68
 11/29/1967,Yale,Bill Riley Jr.,F,SR,1,0,0,0,1967-68
 11/29/1967,Yale,Blaine Maus,F,JR,1,0,0,0,1967-68
 11/29/1967,Yale,Glen Gama,F,,1,0,0,0,1967-68
@@ -10257,7 +10251,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/05/1974,St. Lawrence,Jim Lowell,F,JR,1,0,0,0,1973-74
 01/05/1974,St. Lawrence,Ken Kuzyk,F,SO,1,0,0,0,1973-74
 01/05/1974,St. Lawrence,Ray Cournoyea,F,SR,1,0,0,0,1973-74
-01/05/1974,St. Lawrence,Rick Meagher,F,FR,1,0,0,0,1973-74
 01/05/1974,St. Lawrence,Stan Mescon,F,,1,0,0,0,1973-74
 01/05/1974,St. Lawrence,Vic Stanfield,D,JR,1,0,0,0,1973-74
 01/09/1974,Yale,Bill Bishop,F,JR,1,0,0,0,1973-74
@@ -10970,7 +10963,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/09/1976,Clarkson,Bill O'Neill,D,FR,1,0,0,0,1975-76
 01/09/1976,Clarkson,Bob Boileau,F,FR,1,0,0,0,1975-76
 01/09/1976,Clarkson,Bob Dudley,D,JR,1,0,0,0,1975-76
-01/09/1976,Clarkson,Bob Sunderland,D,JR,1,0,0,0,1975-76
 01/09/1976,Clarkson,Chris Bannerman,D,SR,1,0,0,0,1975-76
 01/09/1976,Clarkson,Jack O'Callahan,D,FR,1,0,0,0,1975-76
 01/09/1976,Clarkson,Jerry Gryp,D,SR,1,0,0,0,1975-76
@@ -11210,19 +11202,13 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/12/1976,Harvard,Mike Eruzione,F,JR,1,0,0,0,1975-76
 03/12/1976,Harvard,Vince Mullins,F,,1,0,0,0,1975-76
 03/13/1976,Brown,Bill O'Neill,D,FR,1,0,0,0,1975-76
-03/13/1976,Brown,Bill Robbins,F,SR,1,0,0,0,1975-76
 03/13/1976,Brown,Bob Boileau,F,FR,1,0,0,0,1975-76
-03/13/1976,Brown,Bob Sunderland,D,JR,1,0,0,0,1975-76
 03/13/1976,Brown,Chris Bannerman,D,SR,1,0,0,0,1975-76
-03/13/1976,Brown,Jack O'Callahan,D,FR,1,0,0,0,1975-76
-03/13/1976,Brown,Jerry Gryp,D,SR,1,0,0,0,1975-76
 03/13/1976,Brown,John Fox,D,FR,1,0,0,0,1975-76
 03/13/1976,Brown,John McClellan,F,JR,1,0,0,0,1975-76
 03/13/1976,Brown,Marc Hetnik,F,FR,1,0,0,0,1975-76
 03/13/1976,Brown,Matt Marden,F,SO,1,0,0,0,1975-76
 03/13/1976,Brown,Mickey Mullen,F,FR,1,0,0,0,1975-76
-03/13/1976,Brown,Mike Fidler,F,SO,1,0,0,0,1975-76
-03/13/1976,Brown,Peter Marzo,F,SR,1,0,0,0,1975-76
 03/13/1976,Brown,Vince Mullins,F,,1,0,0,0,1975-76
 03/26/1976,Minnesota,Bill Buckton,F,SR,1,0,0,0,1975-76
 03/26/1976,Minnesota,Bill O'Neill,D,FR,1,0,0,0,1975-76
@@ -11878,12 +11864,8 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/14/1978,Clarkson,Dave Silk,F,SO,1,0,0,0,1977-78
 01/14/1978,Clarkson,Jim Craig,G,JR,1,0,0,0,1977-78
 01/14/1978,Clarkson,John Corriveau,F,JR,1,0,0,0,1977-78
-01/14/1978,Clarkson,John Fox,D,JR,1,0,0,0,1977-78
 01/14/1978,Clarkson,John Melanson,F,JR,1,0,0,0,1977-78
-01/14/1978,Clarkson,Marc Hetnik,F,JR,1,0,0,0,1977-78
-01/14/1978,Clarkson,Matt Marden,F,SR,1,0,0,0,1977-78
 01/14/1978,Clarkson,Mickey Mullen,F,JR,1,0,0,0,1977-78
-01/14/1978,Clarkson,Paul Miller,F,FR,1,0,0,0,1977-78
 01/14/1978,Clarkson,Scott Nieland,D,SO,1,0,0,0,1977-78
 01/14/1978,Clarkson,Tim Kimball,F,FR,1,0,0,0,1977-78
 01/14/1978,Clarkson,Todd Johnson,F,FR,1,0,0,0,1977-78
@@ -17172,19 +17154,14 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/05/1988,New Hampshire,Chris Lappin,D,FR,1,0,0,0,1987-88
 02/05/1988,New Hampshire,Chris McCann,F,FR,1,0,0,0,1987-88
 02/05/1988,New Hampshire,Darin MacDonald,F,FR,1,0,0,0,1987-88
-02/05/1988,New Hampshire,David Tomlinson,F,FR,1,0,0,0,1987-88
 02/05/1988,New Hampshire,Ed Ronan,F,FR,1,0,0,0,1987-88
 02/05/1988,New Hampshire,Eric Labrosse,F,SR,1,0,0,0,1987-88
 02/05/1988,New Hampshire,Ian Wood,F,JR,1,0,0,0,1987-88
 02/05/1988,New Hampshire,Jeff Sveen,F,SR,1,0,0,0,1987-88
-02/05/1988,New Hampshire,Joe Sacco,F,FR,1,0,0,0,1987-88
 02/05/1988,New Hampshire,Kris Werner,D,JR,1,0,0,0,1987-88
 02/05/1988,New Hampshire,Mark Krys,D,FR,1,0,0,0,1987-88
 02/05/1988,New Hampshire,Matt Pesklewis,F,SO,1,0,0,0,1987-88
-02/05/1988,New Hampshire,Mike Lappin,F,FR,1,0,0,0,1987-88
 02/05/1988,New Hampshire,Peter Fish,G,JR,1,0,0,0,1987-88
-02/05/1988,New Hampshire,Peter Headon,F,JR,1,0,0,0,1987-88
-02/05/1988,New Hampshire,Phil Von Stefenelli,D,FR,1,0,0,0,1987-88
 02/05/1988,New Hampshire,Rob Regan,F,SO,1,0,0,0,1987-88
 02/05/1988,New Hampshire,Scott Sanders,F,SR,1,0,0,0,1987-88
 02/05/1988,New Hampshire,Steve Shaunessy,D,JR,1,0,0,0,1987-88
@@ -19350,7 +19327,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/30/1991,Northern Michigan,Petteri Koskimäki,F,SO,1,0,0,0,1990-91
 03/30/1991,Northern Michigan,Phil Von Stefenelli,D,SR,1,0,0,0,1990-91
 03/30/1991,Northern Michigan,Scott Cashman,G,SO,1,0,0,0,1990-91
-03/30/1991,Northern Michigan,Scott Lachance,D,FR,1,0,0,0,1990-91
 03/30/1991,Northern Michigan,Tom Dion,D,JR,1,0,0,0,1990-91
 10/19/1991,U.S. National Team,Adrian Aucoin,D,FR,1,0,0,0,1991-92
 10/19/1991,U.S. National Team,Dan Donato,D,SO,1,0,0,0,1991-92

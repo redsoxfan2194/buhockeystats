@@ -695,6 +695,8 @@
 12/17/1940,Harvard,John Chambers,F,,2,2,4,1940-41
 12/17/1940,Harvard,Bud Hines,F,,1,4,5,1940-41
 12/17/1940,Harvard,Bill Shoemaker,F,,1,0,1,1940-41
+12/17/1940,Harvard,Burt MacArthur,F,,0,1,1,1940-41
+12/17/1940,Harvard,Dick Fitzgerald,F,,0,1,1,1940-41
 01/07/1941,Middlebury,John Chambers,F,,3,5,8,1940-41
 01/07/1941,Middlebury,Howard Blasenak,F,,1,0,1,1940-41
 01/07/1941,Middlebury,Paul Brown,F,SR,2,4,6,1940-41
@@ -1097,6 +1099,7 @@
 01/20/1948,Mass. Devens,Benjamin Forbes,F,SR,1,1,2,1947-48
 01/20/1948,Mass. Devens,Dana Hixon,F,SO,0,3,3,1947-48
 01/20/1948,Mass. Devens,Jack Clopeck,F,,0,3,3,1947-48
+01/20/1948,Mass. Devens,Jerome Gleason,D,,0,1,1,1947-48
 01/24/1948,New Hampshire,Benjamin Forbes,F,SR,0,1,1,1947-48
 01/24/1948,New Hampshire,Bob Bell,F,,1,0,1,1947-48
 01/24/1948,New Hampshire,Dana Hixon,F,SO,1,0,1,1947-48
@@ -2728,6 +2731,7 @@
 02/28/1959,Colby,Ron DiVincenzo,D,,0,1,1,1958-59
 02/28/1959,Colby,Larry Creighton,F,SR,0,1,1,1958-59
 02/28/1959,Colby,Forbes Keith,F,,0,2,2,1958-59
+02/28/1959,Colby,Pete McCann,D,,0,2,2,1958-59
 03/02/1959,Harvard,Forbes Keith,F,,0,1,1,1958-59
 03/02/1959,Harvard,Bob Marquis,F,JR,2,0,2,1958-59
 03/02/1959,Harvard,Larry Creighton,F,SR,0,1,1,1958-59
@@ -3115,7 +3119,8 @@
 02/15/1962,Providence,Alden Sampson,D,SO,0,1,1,1961-62
 02/20/1962,Boston College,Mike Denihan,F,JR,2,1,3,1961-62
 02/20/1962,Boston College,Bob Smith,D,JR,1,1,2,1961-62
-02/20/1962,Boston College,Ken Ross,F,SO,1,2,3,1961-62
+02/20/1962,Boston College,Ken Ross,F,SO,0,2,2,1961-62
+02/20/1962,Boston College,Edmund Connors,F,JR,1,0,1,1961-62
 02/23/1962,Clarkson,John McBride,F,JR,1,0,1,1961-62
 02/23/1962,Clarkson,Francis McFaun,D,JR,0,1,1,1961-62
 02/23/1962,Clarkson,Bob Rowan,F,JR,0,1,1,1961-62
@@ -3229,6 +3234,7 @@
 02/11/1963,Northeastern,Bob Smith,D,SR,0,1,1,1962-63
 02/11/1963,Northeastern,Bob Sylvia,F,SO,0,1,1,1962-63
 02/11/1963,Northeastern,Mike Denihan,F,SR,1,0,1,1962-63
+02/11/1963,Northeastern,Richie Green,D,,0,1,1,1962-63
 02/20/1963,Dartmouth,Mike Denihan,F,SR,2,1,3,1962-63
 02/20/1963,Dartmouth,Jack McGarry,F,,0,1,1,1962-63
 02/20/1963,Dartmouth,Francis McFaun,D,SR,0,1,1,1962-63
@@ -4110,7 +4116,7 @@
 03/18/1967,Cornell,Fred Bassi,F,SR,0,1,1,1966-67
 03/18/1967,Cornell,Mike Sobeski,F,SR,1,0,1,1966-67
 11/24/1967,Memorial Univ.,Serge Boily,F,JR,4,0,4,1967-68
-11/24/1967,Memorial Univ.,Dick Toomey,F,SO,1,0,1,1967-68
+11/24/1967,Memorial Univ.,Dick Toomey,F,SO,1,1,2,1967-68
 11/24/1967,Memorial Univ.,Mickey Gray,F,JR,1,0,1,1967-68
 11/24/1967,Memorial Univ.,Jack Parker,F,SR,1,0,1,1967-68
 11/24/1967,Memorial Univ.,Herb Wakabayashi,F,JR,1,0,1,1967-68
@@ -4130,7 +4136,7 @@
 11/25/1967,New Brunswick,Herb Wakabayashi,F,JR,0,3,3,1967-68
 11/25/1967,New Brunswick,Jack Parker,F,SR,0,1,1,1967-68
 11/25/1967,New Brunswick,Larry Davenport,F,SO,0,6,6,1967-68
-11/25/1967,Yale,Bill Hinch,D,JR,0,1,1,1967-68
+11/29/1967,Yale,Bill Hinch,D,JR,0,1,1,1967-68
 11/29/1967,Yale,Darrell Abbott,D,JR,0,1,1,1967-68
 11/29/1967,Yale,Dick Toomey,F,SO,2,0,2,1967-68
 11/29/1967,Yale,Eddie Wright,F,JR,0,1,1,1967-68
@@ -5618,6 +5624,7 @@
 01/05/1974,St. Lawrence,Bill Robbins,F,SO,0,2,2,1973-74
 01/05/1974,St. Lawrence,Terry Meagher,F,SO,0,2,2,1973-74
 01/05/1974,St. Lawrence,Peter Brown,D,SO,0,2,2,1973-74
+01/05/1974,St. Lawrence,Rick Meagher,F,FR,0,1,1,1973-74
 01/05/1974,St. Lawrence,Bill Bishop,F,JR,0,1,1,1973-74
 01/09/1974,Yale,Rick Meagher,F,FR,1,0,1,1973-74
 01/09/1974,Yale,Peter Marzo,F,SO,1,0,1,1973-74
@@ -6217,6 +6224,7 @@
 01/09/1976,Clarkson,Gary Fay,D,JR,1,2,3,1975-76
 01/09/1976,Clarkson,John McClellan,F,JR,1,0,1,1975-76
 01/09/1976,Clarkson,Terry Meagher,F,SR,0,4,4,1975-76
+01/09/1976,Clarkson,Bob Sunderland,D,JR,0,1,1,1975-76
 01/10/1976,St. Lawrence,Ken Kuzyk,F,SR,0,1,1,1975-76
 01/10/1976,St. Lawrence,Gary Fay,D,JR,0,1,1,1975-76
 01/10/1976,St. Lawrence,Jerry Gryp,D,SR,0,1,1,1975-76
@@ -6371,12 +6379,12 @@
 03/02/1976,Cornell,Peter Marzo,F,SR,1,3,4,1975-76
 03/02/1976,Cornell,Peter Brown,D,SR,2,1,3,1975-76
 03/02/1976,Cornell,Mike Fidler,F,SO,3,1,4,1975-76
-03/02/1976,Cornell,Bill Buckton,F,SR,1,2,3,1975-76
+03/02/1976,Cornell,Bill Buckton,F,SR,1,3,4,1975-76
 03/05/1976,Providence,Bob Dudley,D,JR,0,1,1,1975-76
 03/05/1976,Providence,Peter Brown,D,SR,0,1,1,1975-76
 03/05/1976,Providence,Jerry Gryp,D,SR,0,1,1,1975-76
 03/05/1976,Providence,Gary Fay,D,JR,0,1,1,1975-76
-03/05/1976,Providence,Bob Sunderland,D,JR,0,1,1,1975-76
+03/05/1976,Providence,Bob Sunderland,D,JR,0,2,2,1975-76
 03/05/1976,Providence,Jack O'Callahan,D,FR,0,2,2,1975-76
 03/05/1976,Providence,Mike Fidler,F,SO,1,1,2,1975-76
 03/05/1976,Providence,Peter Marzo,F,SR,1,0,1,1975-76
@@ -6391,7 +6399,7 @@
 03/09/1976,Boston College,Peter Marzo,F,SR,0,1,1,1975-76
 03/09/1976,Boston College,Jerry Gryp,D,SR,0,1,1,1975-76
 03/12/1976,Harvard,Jack O'Callahan,D,FR,0,1,1,1975-76
-03/12/1976,Harvard,Gary Fay,D,JR,0,1,1,1975-76
+03/12/1976,Harvard,Gary Fay,D,JR,0,2,2,1975-76
 03/12/1976,Harvard,Ken Kuzyk,F,SR,0,1,1,1975-76
 03/12/1976,Harvard,Jerry Gryp,D,SR,0,1,1,1975-76
 03/12/1976,Harvard,Bob Sunderland,D,JR,0,1,1,1975-76
@@ -6405,12 +6413,18 @@
 03/12/1976,Harvard,Peter Brown,D,SR,0,3,3,1975-76
 03/13/1976,Brown,Bob Dudley,D,JR,1,0,1,1975-76
 03/13/1976,Brown,Peter Brown,D,SR,1,1,2,1975-76
-03/13/1976,Brown,Terry Meagher,F,SR,2,0,2,1975-76
+03/13/1976,Brown,Terry Meagher,F,SR,2,1,3,1975-76
 03/13/1976,Brown,Ken Kuzyk,F,SR,1,0,1,1975-76
 03/13/1976,Brown,Rick Meagher,F,JR,1,0,1,1975-76
-03/13/1976,Brown,Mike Eruzione,F,JR,2,0,2,1975-76
+03/13/1976,Brown,Mike Eruzione,F,JR,2,3,5,1975-76
 03/13/1976,Brown,Bill Buckton,F,SR,1,0,1,1975-76
-03/13/1976,Brown,Gary Fay,D,JR,0,1,1,1975-76
+03/13/1976,Brown,Gary Fay,D,JR,0,4,4,1975-76
+03/13/1976,Brown,Bill Robbins,F,SR,0,1,1,1975-76
+03/13/1976,Brown,Bob Sunderland,D,JR,0,1,1,1975-76
+03/13/1976,Brown,Jack O'Callahan,D,FR,0,1,1,1975-76
+03/13/1976,Brown,Jerry Gryp,D,SR,0,1,1,1975-76
+03/13/1976,Brown,Mike Fidler,F,SO,0,3,3,1975-76
+03/13/1976,Brown,Peter Marzo,F,SR,0,1,1,1975-76
 03/26/1976,Minnesota,Peter Marzo,F,SR,0,1,1,1975-76
 03/26/1976,Minnesota,Peter Brown,D,SR,0,2,2,1975-76
 03/26/1976,Minnesota,Mike Fidler,F,SO,1,0,1,1975-76
@@ -6419,7 +6433,7 @@
 03/27/1976,Brown,Gary Fay,D,JR,0,1,1,1975-76
 03/27/1976,Brown,Peter Marzo,F,SR,2,0,2,1975-76
 03/27/1976,Brown,Ken Kuzyk,F,SR,1,2,3,1975-76
-03/27/1976,Brown,Bill Robbins,F,SR,1,0,1,1975-76
+03/27/1976,Brown,Bill Robbins,F,SR,1,2,3,1975-76
 03/27/1976,Brown,Marc Hetnik,F,FR,1,0,1,1975-76
 03/27/1976,Brown,Jerry Gryp,D,SR,1,0,1,1975-76
 03/27/1976,Brown,Mike Fidler,F,SO,1,0,1,1975-76
@@ -7859,7 +7873,7 @@
 01/29/1982,Vermont,Mark Pierog,F,SO,1,0,1,1981-82
 01/29/1982,Vermont,Rob Davies,F,SR,0,3,3,1981-82
 01/29/1982,Vermont,Bruce Milton,D,SO,1,3,4,1981-82
-01/29/1982,Vermont,Bob Darling,F,SO,2,1,3,1981-82
+01/29/1982,Vermont,Bob Darling,F,SO,2,2,4,1981-82
 01/29/1982,Vermont,Marc Sinclair,F,JR,0,2,2,1981-82
 02/01/1982,Harvard,Bob Darling,F,SO,3,0,3,1981-82
 02/01/1982,Harvard,Bruce Milton,D,SO,1,2,3,1981-82
@@ -8264,7 +8278,7 @@
 11/19/1983,Rensselaer,John Cullen,F,FR,0,1,1,1983-84
 11/27/1983,Providence,Joe Cappellano,D,SO,1,1,2,1983-84
 11/27/1983,Providence,Kevin Mutch,F,JR,1,0,1,1983-84
-11/27/1983,Providence,Mark Pierog,F,SR,1,0,1,1983-84
+11/27/1983,Providence,Mark Pierog,F,SR,1,1,2,1983-84
 11/27/1983,Providence,T.J. Connolly,D,SR,0,1,1,1983-84
 11/27/1983,Providence,Joe Delorey,D,JR,0,1,1,1983-84
 11/30/1983,Harvard,Chris Matchett,D,SO,0,1,1,1983-84
@@ -9699,7 +9713,7 @@
 11/08/1988,Providence,Mark Brownschidle,D,FR,0,1,1,1988-89
 11/08/1988,Providence,Joe Sacco,F,SO,2,2,4,1988-89
 11/08/1988,Providence,Ian Wood,F,SR,0,1,1,1988-89
-11/08/1988,Providence,David Tomlinson,F,SO,3,4,7,1988-89
+11/08/1988,Providence,David Tomlinson,F,SO,3,3,6,1988-89
 11/08/1988,Providence,David Sacco,F,FR,1,3,4,1988-89
 11/11/1988,Denver,Tom Dion,D,SO,0,1,1,1988-89
 11/11/1988,Denver,Shawn McEachern,F,FR,1,0,1,1988-89
@@ -10303,7 +10317,7 @@
 11/17/1990,Denver,Tony Amonte,F,SO,1,1,2,1990-91
 11/17/1990,Denver,Shawn McEachern,F,JR,1,1,2,1990-91
 11/17/1990,Denver,David Sacco,F,SO,0,1,1,1990-91
-11/17/1990,Denver,Petteri Koskimäki,F,SO,0,1,1,1990-91
+11/17/1990,Denver,Petteri Koskimäki,F,SO,0,2,2,1990-91
 11/17/1990,Denver,Tom Dion,D,JR,0,2,2,1990-91
 11/17/1990,Denver,Scott Lachance,D,FR,0,2,2,1990-91
 11/17/1990,Denver,Chris McCann,F,SR,0,2,2,1990-91
@@ -10501,7 +10515,7 @@
 02/04/1991,Harvard,David Sacco,F,SO,2,0,2,1990-91
 02/04/1991,Harvard,Darin MacDonald,F,SR,0,1,1,1990-91
 02/08/1991,Merrimack,Tony Amonte,F,SO,1,2,3,1990-91
-02/08/1991,Merrimack,Tom Dion,D,JR,0,1,1,1990-91
+02/08/1991,Merrimack,Tom Dion,D,JR,0,2,2,1990-91
 02/08/1991,Merrimack,Shawn McEachern,F,JR,2,1,3,1990-91
 02/08/1991,Merrimack,Peter Ahola,D,SO,1,1,2,1990-91
 02/08/1991,Merrimack,Phil Von Stefenelli,D,SR,0,1,1,1990-91
@@ -10631,6 +10645,7 @@
 03/30/1991,Northern Michigan,Peter Ahola,D,SO,0,1,1,1990-91
 03/30/1991,Northern Michigan,Mike Bavis,F,SO,0,1,1,1990-91
 03/30/1991,Northern Michigan,Keith Tkachuk,F,FR,0,1,1,1990-91
+03/30/1991,Northern Michigan,Scott Lachance,D,FR,0,2,2,1990-91
 10/26/1991,Rensselaer,Dave Dahlberg,F,JR,1,0,1,1991-92
 10/26/1991,Rensselaer,Petteri Koskimäki,F,JR,0,2,2,1991-92
 10/26/1991,Rensselaer,Nick Vachon,F,SO,0,1,1,1991-92
@@ -11765,7 +11780,7 @@
 12/31/1994,Minnesota,Jay Pandolfo,F,JR,1,0,1,1994-95
 12/31/1994,Minnesota,Rich Brennan,D,SR,0,1,1,1994-95
 12/31/1994,Minnesota,Matt Wright,F,SO,0,1,1,1994-95
-12/31/1994,Minnesota,Chris Drury,F,FR,0,1,1,1994-95
+12/31/1994,Minnesota,Chris Drury,F,FR,0,2,2,1994-95
 12/31/1994,Minnesota,Mike Prendergast,F,SR,0,1,1,1994-95
 01/06/1995,New Hampshire,Shawn Bates,F,SO,1,0,1,1994-95
 01/06/1995,New Hampshire,Steve Thornton,F,SR,1,0,1,1994-95
@@ -13181,7 +13196,7 @@
 10/10/1999,Alaska Anchorage,Mike Bussoli,D,FR,1,0,1,1999-00
 10/10/1999,Alaska Anchorage,Chris Dyment,D,SO,1,0,1,1999-00
 10/10/1999,Alaska Anchorage,John Cronin,D,FR,1,0,1,1999-00
-10/10/1999,Alaska Anchorage,Chris Heron,F,SR,0,1,1,1999-00
+10/10/1999,Alaska Anchorage,Chris Heron,F,SR,0,2,2,1999-00
 10/10/1999,Alaska Anchorage,Dan Cavanaugh,F,SO,0,2,2,1999-00
 10/10/1999,Alaska Anchorage,Tommi Degerman,F,SR,0,1,1,1999-00
 10/10/1999,Alaska Anchorage,Nick Gillis,F,JR,0,1,1,1999-00

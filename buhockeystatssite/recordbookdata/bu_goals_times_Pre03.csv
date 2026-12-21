@@ -1,22 +1,22 @@
 Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
-02/06/1918,Boston College,Unknown,,,0,0,0,1917-18
-01/16/1920,Massachusetts,Unknown,,,0,0,0,1919-20
-01/16/1920,Massachusetts,Unknown,,,0,0,0,1919-20
-12/08/1922,MIT,Unknown,,,0,0,0,1922-23
-12/08/22,MIT,Unknown,,,0,0,0,1922-23
-12/08/22,MIT,Unknown,,,0,0,0,1922-23
-12/08/22,MIT,Unknown,,,0,0,0,1922-23
-01/11/23,Massachusetts,Unknown,,,0,0,0,1922-23
-01/11/23,Massachusetts,Unknown,,,0,0,0,1922-23
-01/11/23,Massachusetts,Unknown,,,0,0,0,1922-23
-01/11/23,Massachusetts,Unknown,,,0,0,0,1922-23
-01/11/23,Massachusetts,Unknown,,,0,0,0,1922-23
-01/11/23,Massachusetts,Unknown,,,0,0,0,1922-23
-01/17/23,MIT,Unknown,,,0,0,0,1922-23
-01/26/1923,Boston College,Unknown,,,0,0,0,1922-23
-01/26/1923,Boston College,Unknown,,,0,0,0,1922-23
-02/07/1923,Boston College,Unknown,,,0,0,0,1922-23
-02/07/1923,Boston College,Unknown,,,0,0,0,1922-23
+02/06/1918,Boston College,N/A,,,0,0,0,1917-18
+01/16/1920,Massachusetts,N/A,,,0,0,0,1919-20
+01/16/1920,Massachusetts,N/A,,,0,0,0,1919-20
+12/08/1922,MIT,N/A,,,0,0,0,1922-23
+12/08/22,MIT,N/A,,,0,0,0,1922-23
+12/08/22,MIT,N/A,,,0,0,0,1922-23
+12/08/22,MIT,N/A,,,0,0,0,1922-23
+01/11/23,Massachusetts,N/A,,,0,0,0,1922-23
+01/11/23,Massachusetts,N/A,,,0,0,0,1922-23
+01/11/23,Massachusetts,N/A,,,0,0,0,1922-23
+01/11/23,Massachusetts,N/A,,,0,0,0,1922-23
+01/11/23,Massachusetts,N/A,,,0,0,0,1922-23
+01/11/23,Massachusetts,N/A,,,0,0,0,1922-23
+01/17/23,MIT,N/A,,,0,0,0,1922-23
+01/26/1923,Boston College,N/A,,,0,0,0,1922-23
+01/26/1923,Boston College,N/A,,,0,0,0,1922-23
+02/07/1923,Boston College,N/A,,,0,0,0,1922-23
+02/07/1923,Boston College,N/A,,,0,0,0,1922-23
 02/08/1923,New Haven Club,Unknown,,,0,0,0,1922-23
 02/24/1923,Bates,Unknown,,,0,0,0,1922-23
 02/24/1923,Bates,Unknown,,,0,0,0,1922-23
@@ -615,12 +615,12 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 02/22/1938,MIT,Unknown,,,0,0,0,1937-38
 02/25/1938,Boston College,Unknown,,,0,0,0,1937-38
 02/25/1938,Boston College,Unknown,,,0,0,0,1937-38
-03/04/1938,Brown,Unknown,,,0,0,0,1937-38
-03/04/1938,Brown,Unknown,,,0,0,0,1937-38
-03/04/1938,Brown,Unknown,,,0,0,0,1937-38
-03/04/1938,Brown,Unknown,,,0,0,0,1937-38
-03/04/1938,Brown,Unknown,,,0,0,0,1937-38
-03/04/1938,Brown,Unknown,,,0,0,0,1937-38
+03/04/1938,Brown,Gerry Desrosiers,Albert Woodward,,1,12,44,1937-38
+03/04/1938,Brown,Carlton Chandler,Gerry Desrosiers,,2,0,46,1937-38
+03/04/1938,Brown,Ed Richardson,,,2,9,43,1937-38
+03/04/1938,Brown,Gerry Desrosiers,Joseph O'Sullivan,,2,12,47,1937-38
+03/04/1938,Brown,Ed Richardson,Joseph O'Sullivan,,3,6,17,1937-38
+03/04/1938,Brown,Ed Richardson,Joe Conaty,,3,13,5,1937-38
 12/02/1938,MIT,Al Carvelli,Paul Brown,,1,8,30,1938-39
 12/02/1938,MIT,Ed Richardson,Al Carvelli,John Elliot,1,19,22,1938-39
 12/02/1938,MIT,Paul Brown,Al Carvelli,,2,1,38,1938-39
@@ -918,31 +918,31 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 03/07/1946,Harvard,Don Cleary,,,2,6,50,1945-46
 03/07/1946,Harvard,Dick McGinley,,,2,12,9,1945-46
 03/07/1946,Harvard,Dick McGinley,Don Cleary,,3,5,7,1945-46
-12/10/1946,Boston College,Daniel Crowley,William Jurgelevich,,1,15,4,1946-47
+12/10/1946,Boston College,Dan Crowley,William Jurgelevich,,1,15,4,1946-47
 12/10/1946,Boston College,Bill Kirrane,Benjamin Forbes,,1,15,48,1946-47
 12/10/1946,Boston College,Bill Kirrane,Benjamin Forbes,,2,4,23,1946-47
 12/10/1946,Boston College,Don Cleary,Benjamin Forbes,,2,10,36,1946-47
-12/10/1946,Boston College,Dana Hixon,Daniel Crowley,,2,18,32,1946-47
+12/10/1946,Boston College,Dana Hixon,Dan Crowley,,2,18,32,1946-47
 12/10/1946,Boston College,Benjamin Forbes,Bill Kirrane,,3,4,36,1946-47
 12/10/1946,Boston College,Jack Clopeck,,,3,8,58,1946-47
 12/10/1946,Boston College,Walt Stone,Robert Maker,,3,13,12,1946-47
-12/10/1946,Boston College,Daniel Crowley,,,3,15,18,1946-47
+12/10/1946,Boston College,Dan Crowley,,,3,15,18,1946-47
 12/11/1946,Northeastern,Robert Maker,Walt Stone,Dana Hixon,2,7,36,1946-47
-12/11/1946,Northeastern,Dana Hixon,Daniel Crowley,,2,8,56,1946-47
+12/11/1946,Northeastern,Dana Hixon,Dan Crowley,,2,8,56,1946-47
 12/11/1946,Northeastern,Dana Hixon,Jack Clopeck,,2,16,50,1946-47
 12/11/1946,Northeastern,Benjamin Forbes,Ed Figueria,,2,18,34,1946-47
 12/11/1946,Northeastern,James Reynolds,Benjamin Forbes,,2,18,40,1946-47
 12/11/1946,Northeastern,Bill Kirrane,Robert Maker,,2,19,51,1946-47
 12/11/1946,Northeastern,Robert Maker,,,2,19,59,1946-47
 12/11/1946,Northeastern,James Reynolds,,,3,7,37,1946-47
-12/11/1946,Northeastern,Daniel Crowley,,,3,11,0,1946-47
-12/16/1946,Jr. Olympics,Robert Maker,Daniel Crowley,,1,6,42,1946-47
+12/11/1946,Northeastern,Dan Crowley,,,3,11,0,1946-47
+12/16/1946,Jr. Olympics,Robert Maker,Dan Crowley,,1,6,42,1946-47
 12/16/1946,Jr. Olympics,Benjamin Forbes,Francis Anderson,,1,11,37,1946-47
 12/16/1946,Jr. Olympics,Bill Kirrane,Benjamin Forbes,,1,18,45,1946-47
-12/16/1946,Jr. Olympics,Daniel Crowley,,,2,17,20,1946-47
+12/16/1946,Jr. Olympics,Dan Crowley,,,2,17,20,1946-47
 12/16/1946,Jr. Olympics,Robert Maker,Francis Anderson,,2,19,55,1946-47
 12/16/1946,Jr. Olympics,Benjamin Forbes,Bill Kirrane,,3,18,24,1946-47
-12/18/1946,Harvard,Jack Clopeck,Daniel Crowley,,1,10,3,1946-47
+12/18/1946,Harvard,Jack Clopeck,Dan Crowley,,1,10,3,1946-47
 12/18/1946,Harvard,Bill Kirrane,Benjamin Forbes,James Reynolds,1,11,9,1946-47
 12/18/1946,Harvard,Jack Clopeck,Ed Figueria,,2,10,9,1946-47
 12/18/1946,Harvard,Jack Clopeck,,,3,1,3,1946-47
@@ -952,16 +952,16 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 12/23/1946,MIT,Bill Kirrane,Irving Haynes,,3,7,23,1946-47
 12/23/1946,MIT,Robert Maker,,,3,10,34,1946-47
 12/23/1946,MIT,Irving Haynes,Benjamin Forbes,Robert Maker,3,14,31,1946-47
-12/23/1946,MIT,Dana Hixon,Daniel Crowley,,3,17,31,1946-47
+12/23/1946,MIT,Dana Hixon,Dan Crowley,,3,17,31,1946-47
 01/21/1947,Holy Cross,Dana Hixon,Francis Anderson,,1,3,12,1946-47
 01/21/1947,Holy Cross,James Reynolds,,,1,4,38,1946-47
-01/21/1947,Holy Cross,Daniel Crowley,Bill Kirrane,Benjamin Forbes,1,4,55,1946-47
-01/21/1947,Holy Cross,Benjamin Forbes,Bill Kirrane,Daniel Crowley,1,5,48,1946-47
+01/21/1947,Holy Cross,Dan Crowley,Bill Kirrane,Benjamin Forbes,1,4,55,1946-47
+01/21/1947,Holy Cross,Benjamin Forbes,Bill Kirrane,Dan Crowley,1,5,48,1946-47
 01/21/1947,Holy Cross,James Reynolds,Irving Haynes,,2,12,55,1946-47
-01/21/1947,Holy Cross,Daniel Crowley,,,3,7,53,1946-47
+01/21/1947,Holy Cross,Dan Crowley,,,3,7,53,1946-47
 01/22/1947,Tufts,Don Cleary,Irving Haynes,,1,6,9,1946-47
 01/22/1947,Tufts,Benjamin Forbes,Bill Kirrane,,1,9,59,1946-47
-01/22/1947,Tufts,Benjamin Forbes,Daniel Crowley,Bill Kirrane,1,15,39,1946-47
+01/22/1947,Tufts,Benjamin Forbes,Dan Crowley,Bill Kirrane,1,15,39,1946-47
 01/22/1947,Tufts,Dana Hixon,William Jurgelevich,,2,2,57,1946-47
 01/22/1947,Tufts,Dana Hixon,Robert Maker,,2,4,16,1946-47
 01/22/1947,Tufts,Bill Kirrane,Benjamin Forbes,,2,7,27,1946-47
@@ -969,12 +969,12 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 01/22/1947,Tufts,Benjamin Forbes,Bill Kirrane,Robert Maker,2,12,47,1946-47
 01/22/1947,Tufts,James Reynolds,Irving Haynes,,2,18,30,1946-47
 01/22/1947,Tufts,Robert Maker,Bill Kirrane,,3,8,43,1946-47
-01/24/1947,Bowdoin,Benjamin Forbes,Daniel Crowley,,1,1,40,1946-47
+01/24/1947,Bowdoin,Benjamin Forbes,Dan Crowley,,1,1,40,1946-47
 01/24/1947,Bowdoin,Francis Anderson,Dana Hixon,,1,2,47,1946-47
 01/24/1947,Bowdoin,Francis Anderson,Dana Hixon,Jack Clopeck,1,3,7,1946-47
 01/24/1947,Bowdoin,Don Cleary,James Reynolds,,1,11,24,1946-47
 01/24/1947,Bowdoin,Francis Anderson,Dana Hixon,,1,15,43,1946-47
-01/24/1947,Bowdoin,Bill Kirrane,Daniel Crowley,,2,0,12,1946-47
+01/24/1947,Bowdoin,Bill Kirrane,Dan Crowley,,2,0,12,1946-47
 01/24/1947,Bowdoin,Jack Clopeck,,,2,3,45,1946-47
 01/24/1947,Bowdoin,Robert Maker,,,2,13,37,1946-47
 01/24/1947,Bowdoin,Ed Figueria,,,2,17,47,1946-47
@@ -988,14 +988,14 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 01/28/1947,Northeastern,Robert Maker,,,1,9,29,1946-47
 01/28/1947,Northeastern,Irving Haynes,Robert Maker,,1,10,47,1946-47
 01/28/1947,Northeastern,James Reynolds,Ed Figueria,Irving Haynes,1,11,20,1946-47
-01/28/1947,Northeastern,Benjamin Forbes,Ed Figueria,Daniel Crowley,2,0,33,1946-47
-01/28/1947,Northeastern,Daniel Crowley,Benjamin Forbes,,2,9,29,1946-47
-01/28/1947,Northeastern,Daniel Crowley,Benjamin Forbes,,2,10,53,1946-47
+01/28/1947,Northeastern,Benjamin Forbes,Ed Figueria,Dan Crowley,2,0,33,1946-47
+01/28/1947,Northeastern,Dan Crowley,Benjamin Forbes,,2,9,29,1946-47
+01/28/1947,Northeastern,Dan Crowley,Benjamin Forbes,,2,10,53,1946-47
 01/28/1947,Northeastern,Dana Hixon,Jack Clopeck,,3,2,16,1946-47
 01/28/1947,Northeastern,Francis Anderson,Dana Hixon,,3,5,3,1946-47
-01/28/1947,Northeastern,Daniel Crowley,Benjamin Forbes,,3,10,0,1946-47
+01/28/1947,Northeastern,Dan Crowley,Benjamin Forbes,,3,10,0,1946-47
 01/28/1947,Northeastern,Jack Clopeck,Francis Anderson,Dana Hixon,3,13,16,1946-47
-01/28/1947,Northeastern,Bill Kirrane,Benjamin Forbes,Daniel Crowley,3,18,5,1946-47
+01/28/1947,Northeastern,Bill Kirrane,Benjamin Forbes,Dan Crowley,3,18,5,1946-47
 01/28/1947,Northeastern,Benjamin Forbes,Ed Figueria,,3,18,47,1946-47
 01/29/1947,Dartmouth,Jack Clopeck,Francis Anderson,,3,12,2,1946-47
 02/04/1947,Mass. Devens,Dana Hixon,Francis Anderson,,1,3,34,1946-47
@@ -1011,45 +1011,45 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 02/04/1947,Mass. Devens,Francis Anderson,Dana Hixon,,3,5,11,1946-47
 02/04/1947,Mass. Devens,Irving Haynes,Robert Maker,,3,8,31,1946-47
 02/04/1947,Mass. Devens,James Reynolds,Don Cleary,,3,14,15,1946-47
-02/04/1947,Mass. Devens,Daniel Crowley,Benjamin Forbes,,3,16,53,1946-47
-02/04/1947,Mass. Devens,Ed Figueria,Daniel Crowley,,3,17,34,1946-47
+02/04/1947,Mass. Devens,Dan Crowley,Benjamin Forbes,,3,16,53,1946-47
+02/04/1947,Mass. Devens,Ed Figueria,Dan Crowley,,3,17,34,1946-47
 02/04/1947,Mass. Devens,Irving Haynes,James Reynolds,,3,19,1,1946-47
 02/04/1947,Mass. Devens,James Reynolds,Don Cleary,,3,19,17,1946-47
 02/05/1947,Boston College,Robert Maker,,,1,13,57,1946-47
 02/05/1947,Boston College,Irving Haynes,Don Cleary,,2,10,12,1946-47
 02/05/1947,Boston College,Bill Kirrane,Benjamin Forbes,,3,0,55,1946-47
-02/05/1947,Boston College,Robert Maker,Daniel Crowley,,3,8,1,1946-47
-02/05/1947,Boston College,Daniel Crowley,Bill Kirrane,Robert Maker,OT,7,53,1946-47
+02/05/1947,Boston College,Robert Maker,Dan Crowley,,3,8,1,1946-47
+02/05/1947,Boston College,Dan Crowley,Bill Kirrane,Robert Maker,OT,7,53,1946-47
 02/08/1947,Yale,Don Cleary,Irving Haynes,William Jurgelevich,1,9,40,1946-47
 02/08/1947,Yale,Robert Maker,Jack Clopeck,,1,12,40,1946-47
 02/08/1947,Yale,Irving Haynes,Don Cleary,,1,13,33,1946-47
-02/08/1947,Yale,Daniel Crowley,Robert Maker,,2,7,13,1946-47
+02/08/1947,Yale,Dan Crowley,Robert Maker,,2,7,13,1946-47
 02/08/1947,Yale,Jack Clopeck,Dana Hixon,,3,10,23,1946-47
 02/11/1947,Bowdoin,Robert Maker,,,1,1,12,1946-47
-02/11/1947,Bowdoin,Benjamin Forbes,Daniel Crowley,Robert Maker,1,2,10,1946-47
+02/11/1947,Bowdoin,Benjamin Forbes,Dan Crowley,Robert Maker,1,2,10,1946-47
 02/11/1947,Bowdoin,Don Cleary,,,1,2,26,1946-47
-02/11/1947,Bowdoin,Robert Maker,Daniel Crowley,,1,19,48,1946-47
+02/11/1947,Bowdoin,Robert Maker,Dan Crowley,,1,19,48,1946-47
 02/11/1947,Bowdoin,Don Cleary,James Reynolds,,2,1,37,1946-47
 02/11/1947,Bowdoin,William Jurgelevich,Robert Maker,Dana Hixon,2,5,20,1946-47
-02/11/1947,Bowdoin,Bill Kirrane,Daniel Crowley,Benjamin Forbes,2,17,24,1946-47
+02/11/1947,Bowdoin,Bill Kirrane,Dan Crowley,Benjamin Forbes,2,17,24,1946-47
 02/11/1947,Bowdoin,Robert Maker,Dana Hixon,,2,17,50,1946-47
 02/11/1947,Bowdoin,Robert Maker,,,3,0,17,1946-47
-02/11/1947,Bowdoin,Daniel Crowley,Jerome Gleason,,3,4,59,1946-47
+02/11/1947,Bowdoin,Dan Crowley,Jerome Gleason,,3,4,59,1946-47
 02/11/1947,Bowdoin,Don Cleary,Irving Haynes,,3,7,45,1946-47
 02/11/1947,Bowdoin,Dana Hixon,William Jurgelevich,,3,8,35,1946-47
 02/11/1947,Bowdoin,Robert Maker,Bill Kirrane,,3,12,41,1946-47
 02/11/1947,Bowdoin,Francis Anderson,Dana Hixon,,3,16,48,1946-47
 02/12/1947,Colby,Dana Hixon,William Jurgelevich,Francis Anderson,1,12,38,1946-47
-02/12/1947,Colby,Robert Maker,Daniel Crowley,Benjamin Forbes,1,14,52,1946-47
+02/12/1947,Colby,Robert Maker,Dan Crowley,Benjamin Forbes,1,14,52,1946-47
 02/12/1947,Colby,Francis Anderson,Robert Maker,,1,19,48,1946-47
 02/12/1947,Colby,Irving Haynes,Don Cleary,Robert Maker,2,17,4,1946-47
 02/12/1947,Colby,Irving Haynes,Don Cleary,Robert Maker,2,18,9,1946-47
 02/12/1947,Colby,Benjamin Forbes,Bill Kirrane,,3,2,10,1946-47
-02/12/1947,Colby,Bill Kirrane,Daniel Crowley,,3,3,12,1946-47
+02/12/1947,Colby,Bill Kirrane,Dan Crowley,,3,3,12,1946-47
 02/12/1947,Colby,William Jurgelevich,Francis Anderson,Dana Hixon,3,5,4,1946-47
-02/12/1947,Colby,Benjamin Forbes,Daniel Crowley,,3,9,10,1946-47
+02/12/1947,Colby,Benjamin Forbes,Dan Crowley,,3,9,10,1946-47
 02/12/1947,Colby,James Reynolds,Robert Maker,,3,14,39,1946-47
-02/12/1947,Colby,Benjamin Forbes,Daniel Crowley,,3,16,42,1946-47
+02/12/1947,Colby,Benjamin Forbes,Dan Crowley,,3,16,42,1946-47
 02/18/1947,Dartmouth,Bill Kirrane,Robert Maker,,2,0,24,1946-47
 02/18/1947,Dartmouth,James Reynolds,,,2,18,29,1946-47
 02/19/1947,Norwich,Dana Hixon,Robert Maker,Francis Anderson,1,3,44,1946-47
@@ -1057,28 +1057,28 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 02/19/1947,Norwich,William Jurgelevich,Francis Anderson,,1,17,50,1946-47
 02/19/1947,Norwich,Robert Maker,,,2,5,35,1946-47
 02/19/1947,Norwich,James Reynolds,Irving Haynes,,2,11,45,1946-47
-02/19/1947,Norwich,Daniel Crowley,Robert Maker,,2,13,10,1946-47
+02/19/1947,Norwich,Dan Crowley,Robert Maker,,2,13,10,1946-47
 02/19/1947,Norwich,Bill Kirrane,Robert Maker,,2,19,20,1946-47
 02/19/1947,Norwich,Irving Haynes,Don Cleary,,3,5,25,1946-47
 02/19/1947,Norwich,Don Cleary,Irving Haynes,,3,18,26,1946-47
-02/22/1947,MIT,Bill Kirrane,Daniel Crowley,,1,1,26,1946-47
-02/22/1947,MIT,Daniel Crowley,Bill Kirrane,Ed Figueria,1,3,58,1946-47
+02/22/1947,MIT,Bill Kirrane,Dan Crowley,,1,1,26,1946-47
+02/22/1947,MIT,Dan Crowley,Bill Kirrane,Ed Figueria,1,3,58,1946-47
 02/22/1947,MIT,Don Cleary,Irving Haynes,,1,9,28,1946-47
-02/22/1947,MIT,Benjamin Forbes,Daniel Crowley,Bill Kirrane,1,12,30,1946-47
+02/22/1947,MIT,Benjamin Forbes,Dan Crowley,Bill Kirrane,1,12,30,1946-47
 02/22/1947,MIT,Dana Hixon,Robert Maker,,1,16,32,1946-47
 02/22/1947,MIT,Dana Hixon,Ed Figueria,,2,16,30,1946-47
-02/22/1947,MIT,Bill Kirrane,Daniel Crowley,,3,1,9,1946-47
+02/22/1947,MIT,Bill Kirrane,Dan Crowley,,3,1,9,1946-47
 02/22/1947,MIT,William Jurgelevich,Dana Hixon,,3,14,20,1946-47
 02/24/1947,Needham HC,Benjamin Forbes,Bill Kirrane,,1,0,28,1946-47
 02/24/1947,Needham HC,Benjamin Forbes,Bill Kirrane,,1,3,46,1946-47
-02/24/1947,Needham HC,Daniel Crowley,Don Cleary,,1,9,48,1946-47
+02/24/1947,Needham HC,Dan Crowley,Don Cleary,,1,9,48,1946-47
 02/24/1947,Needham HC,Don Cleary,,,2,8,56,1946-47
-02/24/1947,Needham HC,Benjamin Forbes,Daniel Crowley,,3,19,30,1946-47
+02/24/1947,Needham HC,Benjamin Forbes,Dan Crowley,,3,19,30,1946-47
 03/01/1947,Army,Bill Kirrane,Benjamin Forbes,,1,1,35,1946-47
 03/01/1947,Army,Francis Anderson,William Jurgelevich,,1,3,45,1946-47
 03/01/1947,Army,Dana Hixon,Francis Anderson,,1,10,20,1946-47
 03/01/1947,Army,Dana Hixon,Francis Anderson,,1,19,35,1946-47
-03/01/1947,Army,Daniel Crowley,Benjamin Forbes,,2,5,15,1946-47
+03/01/1947,Army,Dan Crowley,Benjamin Forbes,,2,5,15,1946-47
 03/01/1947,Army,William Jurgelevich,,,3,14,10,1946-47
 03/04/1947,Tufts,Dana Hixon,William Jurgelevich,,1,1,10,1946-47
 03/04/1947,Tufts,Robert Maker,Irving Haynes,Don Cleary,1,6,37,1946-47
@@ -1089,32 +1089,32 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 03/04/1947,Tufts,Francis Anderson,Jerome Gleason,,3,16,4,1946-47
 03/04/1947,Tufts,Francis Anderson,Jerome Gleason,,3,16,56,1946-47
 12/06/1947,MIT,William Jurgelevich,Irving Haynes,Jerome Gleason,1,13,47,1947-48
-12/06/1947,MIT,William Gibson,Benjamin Forbes,,2,3,35,1947-48
+12/06/1947,MIT,Bill Gibson,Benjamin Forbes,,2,3,35,1947-48
 12/06/1947,MIT,Jack Clopeck,Dana Hixon,,2,5,35,1947-48
 12/06/1947,MIT,Dana Hixon,Jack Clopeck,,2,5,58,1947-48
 12/06/1947,MIT,Lloyd Robinson,Bob Bell,,2,10,10,1947-48
 12/06/1947,MIT,Dana Hixon,Francis Anderson,,2,16,46,1947-48
 12/06/1947,MIT,Irving Haynes,Dana Hixon,,3,6,35,1947-48
-12/06/1947,MIT,William Gibson,Benjamin Forbes,,3,15,55,1947-48
+12/06/1947,MIT,Bill Gibson,Benjamin Forbes,,3,15,55,1947-48
 12/06/1947,MIT,Bill Kirrane,Benjamin Forbes,,3,16,27,1947-48
 12/06/1947,MIT,Donald Dockrell,,,3,18,25,1947-48
 12/08/1947,Mass. Devens,Jack Clopeck,Irving Haynes,,1,18,36,1947-48
 12/08/1947,Mass. Devens,Irving Haynes,Dana Hixon,,1,18,57,1947-48
 12/08/1947,Mass. Devens,William Jurgelevich,,,2,10,35,1947-48
-12/08/1947,Mass. Devens,William Gibson,Dana Hixon,,2,13,47,1947-48
-12/08/1947,Mass. Devens,Jerome Gleason,William Gibson,,3,0,55,1947-48
+12/08/1947,Mass. Devens,Bill Gibson,Dana Hixon,,2,13,47,1947-48
+12/08/1947,Mass. Devens,Jerome Gleason,Bill Gibson,,3,0,55,1947-48
 12/08/1947,Mass. Devens,Irving Haynes,Dana Hixon,Jack Clopeck,3,5,5,1947-48
 12/08/1947,Mass. Devens,Lloyd Robinson,,,3,6,17,1947-48
 12/08/1947,Mass. Devens,Larry Dutton,Lloyd Robinson,Bob Bell,3,6,50,1947-48
 12/08/1947,Mass. Devens,Larry Dutton,Lloyd Robinson,Bob Bell,3,7,0,1947-48
 12/08/1947,Mass. Devens,Dana Hixon,,,3,19,4,1947-48
-12/10/1947,Harvard,William Gibson,,,1,9,14,1947-48
+12/10/1947,Harvard,Bill Gibson,,,1,9,14,1947-48
 12/10/1947,Harvard,Walt Anderson,Jack Clopeck,,2,5,17,1947-48
 12/10/1947,Harvard,Lloyd Robinson,,,2,6,48,1947-48
 12/10/1947,Harvard,Jack Clopeck,Irving Haynes,,2,12,1,1947-48
 12/10/1947,Harvard,Dana Hixon,Irving Haynes,,2,13,46,1947-48
 12/10/1947,Harvard,Larry Dutton,Lloyd Robinson,,2,16,4,1947-48
-12/10/1947,Harvard,Benjamin Forbes,Bill Kirrane,William Gibson,3,9,16,1947-48
+12/10/1947,Harvard,Benjamin Forbes,Bill Kirrane,Bill Gibson,3,9,16,1947-48
 12/10/1947,Harvard,Dana Hixon,Jack Clopeck,,3,11,46,1947-48
 12/16/1947,MIT,William Jurgelevich,Don Cleary,Benjamin Forbes,1,1,28,1947-48
 12/16/1947,MIT,Don Cleary,Walt Anderson,,1,12,35,1947-48
@@ -1132,7 +1132,7 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 12/22/1947,Northeastern,Walt Anderson,Bob Bell,,1,10,12,1947-48
 12/22/1947,Northeastern,Benjamin Forbes,,,2,0,40,1947-48
 12/22/1947,Northeastern,Dana Hixon,Jack Clopeck,,2,9,5,1947-48
-12/22/1947,Northeastern,William Gibson,Bob Bell,,2,19,40,1947-48
+12/22/1947,Northeastern,Bill Gibson,Bob Bell,,2,19,40,1947-48
 12/22/1947,Northeastern,Walt Anderson,,,3,9,7,1947-48
 12/22/1947,Northeastern,Walt Anderson,,,3,16,50,1947-48
 01/05/1948,Holy Cross,Dana Hixon,,,1,3,46,1947-48
@@ -1147,7 +1147,7 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 01/05/1948,Holy Cross,Don Cleary,Benjamin Forbes,Bill Kirrane,3,1,10,1947-48
 01/05/1948,Holy Cross,Benjamin Forbes,Bill Kirrane,William Jurgelevich,3,2,55,1947-48
 01/05/1948,Holy Cross,Dana Hixon,Jack Clopeck,Irving Haynes,3,16,15,1947-48
-01/05/1948,Holy Cross,Bob Bell,William Gibson,,3,18,16,1947-48
+01/05/1948,Holy Cross,Bob Bell,Bill Gibson,,3,18,16,1947-48
 01/07/1948,Colby,Jack Clopeck,,,1,3,56,1947-48
 01/07/1948,Colby,Bob Bell,William Jurgelevich,,2,13,45,1947-48
 01/07/1948,Colby,Dana Hixon,Irving Haynes,Jack Clopeck,2,14,49,1947-48
@@ -1165,10 +1165,10 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 01/08/1948,Brown,Don Cleary,,,3,12,44,1947-48
 01/08/1948,Brown,Dana Hixon,Irving Haynes,,3,14,9,1947-48
 01/08/1948,Brown,William Jurgelevich,Lloyd Robinson,,3,17,0,1947-48
-01/08/1948,Brown,Benjamin Forbes,William Gibson,Jerome Gleason,3,17,0,1947-48
+01/08/1948,Brown,Benjamin Forbes,Bill Gibson,Jerome Gleason,3,17,0,1947-48
 01/17/1948,Yale,Benjamin Forbes,,,1,10,46,1947-48
-01/17/1948,Yale,William Gibson,Bob Bell,,2,10,47,1947-48
-01/17/1948,Yale,William Gibson,Bob Bell,William Jurgelevich,3,7,21,1947-48
+01/17/1948,Yale,Bill Gibson,Bob Bell,,2,10,47,1947-48
+01/17/1948,Yale,Bill Gibson,Bob Bell,William Jurgelevich,3,7,21,1947-48
 01/17/1948,Yale,Bob Bell,Lloyd Robinson,,3,7,50,1947-48
 01/20/1948,Mass. Devens,Don Cleary,Benjamin Forbes,,1,2,15,1947-48
 01/20/1948,Mass. Devens,Irving Haynes,Dana Hixon,Jack Clopeck,1,5,6,1947-48
@@ -1190,11 +1190,11 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 01/27/1948,New Hampshire,Dana Hixon,Jack Clopeck,,1,19,56,1947-48
 01/27/1948,New Hampshire,Benjamin Forbes,Don Cleary,,2,4,27,1947-48
 01/27/1948,New Hampshire,Bob Bell,,,2,9,6,1947-48
-01/27/1948,New Hampshire,Bob Bell,William Gibson,,3,10,0,1947-48
+01/27/1948,New Hampshire,Bob Bell,Bill Gibson,,3,10,0,1947-48
 01/30/1948,Army,Jerome Gleason,Irving Haynes,,1,0,50,1947-48
 01/30/1948,Army,Irving Haynes,Dana Hixon,,1,1,50,1947-48
 01/30/1948,Army,Bill Kirrane,Don Cleary,William Jurgelevich,1,19,0,1947-48
-01/30/1948,Army,Lloyd Robinson,William Gibson,,3,14,15,1947-48
+01/30/1948,Army,Lloyd Robinson,Bill Gibson,,3,14,15,1947-48
 01/31/1948,Princeton,Bill Kirrane,William Jurgelevich,,1,0,55,1947-48
 01/31/1948,Princeton,Don Cleary,Benjamin Forbes,William Jurgelevich,2,0,40,1947-48
 01/31/1948,Princeton,Jack Clopeck,Dana Hixon,,2,4,50,1947-48
@@ -1203,7 +1203,7 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 01/31/1948,Princeton,Walt Anderson,Bob Bell,Lloyd Robinson,3,16,35,1947-48
 01/31/1948,Princeton,Walt Anderson,Irving Haynes,Dana Hixon,3,18,13,1947-48
 01/31/1948,Princeton,Dana Hixon,Walt Anderson,,3,19,55,1947-48
-02/02/1948,Northeastern,Lloyd Robinson,William Gibson,,1,7,10,1947-48
+02/02/1948,Northeastern,Lloyd Robinson,Bill Gibson,,1,7,10,1947-48
 02/02/1948,Northeastern,Don Cleary,Bill Kirrane,Benjamin Forbes,1,8,16,1947-48
 02/02/1948,Northeastern,Walt Anderson,,,1,11,57,1947-48
 02/02/1948,Northeastern,Benjamin Forbes,Don Cleary,,1,16,42,1947-48
@@ -1211,44 +1211,44 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 02/02/1948,Northeastern,William Jurgelevich,,,1,17,57,1947-48
 02/02/1948,Northeastern,Jack Clopeck,Irving Haynes,,1,18,21,1947-48
 02/02/1948,Northeastern,Lloyd Robinson,William Jurgelevich,,2,9,57,1947-48
-02/02/1948,Northeastern,Bob Bell,William Gibson,,2,10,45,1947-48
+02/02/1948,Northeastern,Bob Bell,Bill Gibson,,2,10,45,1947-48
 02/02/1948,Northeastern,Lloyd Robinson,William Jurgelevich,,3,0,14,1947-48
 02/02/1948,Northeastern,Benjamin Forbes,Don Cleary,,3,5,16,1947-48
 02/02/1948,Northeastern,Don Cleary,Bill Kirrane,,3,5,45,1947-48
-02/03/1948,Boston College,William Gibson,Bob Bell,,1,17,0,1947-48
+02/03/1948,Boston College,Bill Gibson,Bob Bell,,1,17,0,1947-48
 02/03/1948,Boston College,Jerome Gleason,Walt Anderson,,2,14,20,1947-48
 02/03/1948,Boston College,Don Cleary,Benjamin Forbes,,3,1,39,1947-48
 02/03/1948,Boston College,Benjamin Forbes,Don Cleary,,3,10,0,1947-48
 02/03/1948,Boston College,Bob Bell,Lloyd Robinson,,3,13,50,1947-48
 02/10/1948,Norwich,Bill Kirrane,William Jurgelevich,,1,2,32,1947-48
-02/10/1948,Norwich,William Gibson,Bob Bell,Lloyd Robinson,1,11,12,1947-48
+02/10/1948,Norwich,Bill Gibson,Bob Bell,Lloyd Robinson,1,11,12,1947-48
 02/10/1948,Norwich,Benjamin Forbes,Bill Kirrane,,2,4,40,1947-48
 02/10/1948,Norwich,Don Cleary,Jerome Gleason,,3,2,2,1947-48
 02/10/1948,Norwich,Irving Haynes,Walt Anderson,Jack Clopeck,3,5,21,1947-48
 02/10/1948,Norwich,Irving Haynes,Jack Clopeck,,3,6,31,1947-48
-02/10/1948,Norwich,William Gibson,,,3,17,5,1947-48
+02/10/1948,Norwich,Bill Gibson,,,3,17,5,1947-48
 02/11/1948,Harvard,Bill Kirrane,Don Cleary,Benjamin Forbes,1,0,24,1947-48
 02/11/1948,Harvard,Walt Anderson,,,1,3,22,1947-48
 02/11/1948,Harvard,Bob Bell,Walt Anderson,,1,5,22,1947-48
 02/11/1948,Harvard,Bill Kirrane,Don Cleary,,1,7,21,1947-48
 02/11/1948,Harvard,Benjamin Forbes,William Jurgelevich,,1,8,33,1947-48
-02/11/1948,Harvard,William Gibson,Bob Bell,,1,12,15,1947-48
+02/11/1948,Harvard,Bill Gibson,Bob Bell,,1,12,15,1947-48
 02/11/1948,Harvard,Lloyd Robinson,William Jurgelevich,,1,19,26,1947-48
-02/11/1948,Harvard,Bob Bell,Lloyd Robinson,William Gibson,2,10,16,1947-48
+02/11/1948,Harvard,Bob Bell,Lloyd Robinson,Bill Gibson,2,10,16,1947-48
 02/11/1948,Harvard,Dana Hixon,Jack Clopeck,,2,17,47,1947-48
-02/11/1948,Harvard,Bob Bell,William Gibson,Lloyd Robinson,3,9,33,1947-48
+02/11/1948,Harvard,Bob Bell,Bill Gibson,Lloyd Robinson,3,9,33,1947-48
 03/02/1948,Middlebury,Lloyd Robinson,Jerome Gleason,,2,4,16,1947-48
 03/02/1948,Middlebury,Jerome Gleason,Irving Haynes,,2,14,36,1947-48
-03/02/1948,Middlebury,Walt Anderson,William Gibson,,3,3,46,1947-48
+03/02/1948,Middlebury,Walt Anderson,Bill Gibson,,3,3,46,1947-48
 03/02/1948,Middlebury,Walt Anderson,Jerome Gleason,,3,19,49,1947-48
 03/02/1948,Middlebury,William Jurgelevich,Bill Kirrane,,OT,7,27,1947-48
-03/03/1948,Boston College,Bob Bell,William Gibson,,1,4,9,1947-48
+03/03/1948,Boston College,Bob Bell,Bill Gibson,,1,4,9,1947-48
 03/03/1948,Boston College,John Pynchon,Jerome Gleason,,2,18,37,1947-48
 03/08/1948,Northeastern,William Jurgelevich,Jerome Gleason,,1,11,10,1947-48
 03/08/1948,Northeastern,Dana Hixon,Irving Haynes,,2,17,0,1947-48
 03/08/1948,Northeastern,Lloyd Robinson,William Jurgelevich,,2,18,36,1947-48
 03/08/1948,Northeastern,Don Cleary,William Jurgelevich,,3,9,19,1947-48
-03/08/1948,Northeastern,William Gibson,William Jurgelevich,,3,14,45,1947-48
+03/08/1948,Northeastern,Bill Gibson,William Jurgelevich,,3,14,45,1947-48
 03/09/1948,Bowdoin,Lloyd Robinson,Bob Bell,Jerome Gleason,1,1,50,1947-48
 03/09/1948,Bowdoin,Walt Anderson,Don Cleary,Benjamin Forbes,1,3,9,1947-48
 03/09/1948,Bowdoin,Dick Grant,Don Cleary,,1,4,45,1947-48
@@ -1259,14 +1259,14 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 03/09/1948,Bowdoin,Dick Grant,Irving Haynes,Dana Hixon,1,18,7,1947-48
 03/09/1948,Bowdoin,Dana Hixon,William Jurgelevich,,2,7,17,1947-48
 03/09/1948,Bowdoin,Jack Clopeck,Jerome Gleason,Dana Hixon,2,8,34,1947-48
-03/09/1948,Bowdoin,Irving Haynes,William Gibson,,2,11,58,1947-48
+03/09/1948,Bowdoin,Irving Haynes,Bill Gibson,,2,11,58,1947-48
 03/09/1948,Bowdoin,Bill Kirrane,Don Cleary,,2,12,21,1947-48
 03/09/1948,Bowdoin,Dana Hixon,Jack Clopeck,,2,17,48,1947-48
-03/09/1948,Bowdoin,William Gibson,Bob Bell,Lloyd Robinson,3,7,33,1947-48
+03/09/1948,Bowdoin,Bill Gibson,Bob Bell,Lloyd Robinson,3,7,33,1947-48
 03/09/1948,Bowdoin,Donald Dockrell,Don Cleary,,3,10,32,1947-48
 03/09/1948,Bowdoin,Bill Kirrane,Don Cleary,,3,18,12,1947-48
 03/09/1948,Bowdoin,Dana Hixon,,,3,15,44,1947-48
-03/09/1948,Bowdoin,Lloyd Robinson,William Gibson,,3,18,12,1947-48
+03/09/1948,Bowdoin,Lloyd Robinson,Bill Gibson,,3,18,12,1947-48
 12/01/1948,Harvard,Don Cleary,Jack Clopeck,,1,5,32,1948-49
 12/01/1948,Harvard,Jack Clopeck,Irving Haynes,,2,5,24,1948-49
 12/01/1948,Harvard,Lloyd Robinson,Bob Bell,Carl Wennberg,2,15,2,1948-49
@@ -2946,7 +2946,7 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 02/06/1963,Yale,Unknown,,,0,0,0,1962-63
 02/06/1963,Yale,Unknown,,,0,0,0,1962-63
 02/06/1963,Yale,Unknown,,,0,0,0,1962-63
-02/11/1963,Northeastern,Mike Denihan,Bob Smith,Richard Green,1,5,18,1962-63
+02/11/1963,Northeastern,Mike Denihan,Bob Smith,Richie Green,1,5,18,1962-63
 02/11/1963,Northeastern,Bob Martell,Bob McCabe,Bob Sylvia,3,18,5,1962-63
 02/16/1963,Colby,Unknown,,,0,0,0,1962-63
 02/16/1963,Colby,Unknown,,,0,0,0,1962-63
@@ -2969,28 +2969,28 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 11/15/1963,New Brunswick ,Lyman Carter,Jim Todaro,,1,9,24,1963-64
 11/15/1963,New Brunswick ,Vic Conte,Bruce Fennie,Allen Comeau,2,2,17,1963-64
 11/15/1963,New Brunswick ,Vic Conte,Bruce Fennie,Bill Jackson,2,16,9,1963-64
-11/15/1963,New Brunswick ,Bob Martell,,Ken Ross,3,3,37,1963-64
+11/15/1963,New Brunswick ,Bob Martell,,Tom Ross,3,3,37,1963-64
 11/15/1963,New Brunswick ,Vic Conte,Alden Sampson,,3,4,48,1963-64
-11/16/1963,New Brunswick ,Lyman Carter,Richard Green,Jim Todaro,1,4,2,1963-64
-11/16/1963,New Brunswick ,Richard Green,,,1,16,45,1963-64
+11/16/1963,New Brunswick ,Lyman Carter,Richie Green,Jim Todaro,1,4,2,1963-64
+11/16/1963,New Brunswick ,Richie Green,,,1,16,45,1963-64
 11/30/1963,Princeton,Jim Todaro,,,1,3,48,1963-64
 11/30/1963,Princeton,Bill Jackson,Bruce Fennie,Vic Conte,1,10,6,1963-64
 11/30/1963,Princeton,Dennis O'Connell,Jim Todaro,,1,16,54,1963-64
-11/30/1963,Princeton,Dennis O'Connell,Jim Todaro,Ken Ross,1,19,37,1963-64
-11/30/1963,Princeton,Bob Martell,Ken Ross,,2,15,19,1963-64
-12/02/1963,Yale,Richard Green,Allen Comeau,Bill Jackson,1,6,54,1963-64
+11/30/1963,Princeton,Dennis O'Connell,Jim Todaro,Tom Ross,1,19,37,1963-64
+11/30/1963,Princeton,Bob Martell,Tom Ross,,2,15,19,1963-64
+12/02/1963,Yale,Richie Green,Allen Comeau,Bill Jackson,1,6,54,1963-64
 12/02/1963,Yale,Lyman Carter,Jim Todaro,,1,9,16,1963-64
 12/02/1963,Yale,Bruce Fennie,,,1,11,15,1963-64
 12/02/1963,Yale,Bruce Fennie,Vic Conte,Bill Jackson,1,12,6,1963-64
-12/02/1963,Yale,Bob Sylvia,Bob Martell,Ken Ross,3,5,24,1963-64
-12/02/1963,Yale,Bob Martell,Ken Ross,Richard Green,3,10,15,1963-64
+12/02/1963,Yale,Bob Sylvia,Bob Martell,Tom Ross,3,5,24,1963-64
+12/02/1963,Yale,Bob Martell,Tom Ross,Richie Green,3,10,15,1963-64
 12/07/1963,Dartmouth,Unknown,,,0,0,0,1963-64
 12/07/1963,Dartmouth,Unknown,,,0,0,0,1963-64
 12/07/1963,Dartmouth,Unknown,,,0,0,0,1963-64
 12/07/1963,Dartmouth,Unknown,,,0,0,0,1963-64
-12/10/1963,Brown,Bruce Fennie,Richard Green,,1,10,1,1963-64
-12/10/1963,Brown,Ken Ross,Bill Jackson,Bruce Fennie,1,16,17,1963-64
-12/10/1963,Brown,Bob Martell,Bob McCabe,Ken Ross,1,19,38,1963-64
+12/10/1963,Brown,Bruce Fennie,Richie Green,,1,10,1,1963-64
+12/10/1963,Brown,Tom Ross,Bill Jackson,Bruce Fennie,1,16,17,1963-64
+12/10/1963,Brown,Bob Martell,Bob McCabe,Tom Ross,1,19,38,1963-64
 12/13/1963,St. Lawrence,Bruce Fennie,Bill Jackson,,1,6,57,1963-64
 12/13/1963,St. Lawrence,Bob Sylvia,Bob McCabe,,1,10,30,1963-64
 12/13/1963,St. Lawrence,Bob Sylvia,,,3,10,51,1963-64
@@ -2999,15 +2999,15 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 12/30/1963,Northeastern,Bob Sylvia,Bob Martell,Bob McCabe,1,19,22,1963-64
 12/30/1963,Northeastern,Bob Sylvia,Bob Martell,Bob McCabe,2,12,6,1963-64
 01/03/1964,Harvard,Bob Sylvia,Bob Martell,,1,13,20,1963-64
-01/03/1964,Harvard,Dennis O'Connell,Richard Green,,1,18,12,1963-64
-01/03/1964,Harvard,Alden Sampson,Richard Green,,2,3,41,1963-64
+01/03/1964,Harvard,Dennis O'Connell,Richie Green,,1,18,12,1963-64
+01/03/1964,Harvard,Alden Sampson,Richie Green,,2,3,41,1963-64
 01/08/1964,Northeastern,Bob McCabe,Dennis O'Connell,,1,17,20,1963-64
 01/08/1964,Northeastern,Bob Martell,Alden Sampson,,2,11,26,1963-64
 01/11/1964,Boston College,Bruce Fennie,Allen Comeau,,1,6,10,1963-64
 01/11/1964,Boston College,Lyman Carter,Vic Conte,,2,2,3,1963-64
 01/11/1964,Boston College,Bob McCabe,Bob Sylvia,,2,12,42,1963-64
 01/11/1964,Boston College,Vic Conte,Lyman Carter,,2,15,12,1963-64
-01/11/1964,Boston College,Bob Sylvia,Richard Green,,3,12,48,1963-64
+01/11/1964,Boston College,Bob Sylvia,Richie Green,,3,12,48,1963-64
 01/11/1964,Boston College,Dennis O'Connell,Lyman Carter,,OT,2,43,1963-64
 01/29/1964,Colby,Bill Jackson,,,1,3,36,1963-64
 01/29/1964,Colby,Bob McCabe,Bob Sylvia,Bob Martell,1,11,24,1963-64
@@ -3018,13 +3018,13 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 01/29/1964,Colby,Bob Martell,Bruce Fennie,Bill Jackson,3,12,5,1963-64
 01/31/1964,Clarkson,Vic Conte,Jim Todaro,,2,3,18,1963-64
 01/31/1964,Clarkson,Lyman Carter,Mike O'Connell,Alden Sampson,2,4,45,1963-64
-01/31/1964,Clarkson,Dennis O'Connell,Jim Todaro,Ken Ross,2,15,18,1963-64
-01/31/1964,Clarkson,Vic Conte,Richard Green,Lyman Carter,2,16,10,1963-64
-02/03/1964,Harvard,Bruce Fennie,Allen Comeau,Richard Green,1,8,52,1963-64
-02/03/1964,Harvard,Bob McCabe,Bob Martell,Richard Green,1,19,53,1963-64
+01/31/1964,Clarkson,Dennis O'Connell,Jim Todaro,Tom Ross,2,15,18,1963-64
+01/31/1964,Clarkson,Vic Conte,Richie Green,Lyman Carter,2,16,10,1963-64
+02/03/1964,Harvard,Bruce Fennie,Allen Comeau,Richie Green,1,8,52,1963-64
+02/03/1964,Harvard,Bob McCabe,Bob Martell,Richie Green,1,19,53,1963-64
 02/03/1964,Harvard,Lyman Carter,Vic Conte,Bruce Fennie,OT,4,34,1963-64
 02/10/1964,Boston College,Bob McCabe,Bob Martell,Bob Sylvia,1,4,21,1963-64
-02/10/1964,Boston College,Bob Sylvia,Bob McCabe,Richard Green,1,4,58,1963-64
+02/10/1964,Boston College,Bob Sylvia,Bob McCabe,Richie Green,1,4,58,1963-64
 02/10/1964,Boston College,Bob Sylvia,Bob Martell,Bob McCabe,2,14,38,1963-64
 02/10/1964,Boston College,Bruce Fennie,,,2,16,13,1963-64
 02/10/1964,Boston College,Bob Martell,,,3,18,37,1963-64
@@ -3039,11 +3039,11 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 02/28/1964,Colby,Bob Martell,,,1,0,45,1963-64
 02/28/1964,Colby,Jim Todaro,Dennis O'Connell,,1,3,3,1963-64
 02/28/1964,Colby,Bruce Fennie,Jim Todaro,Dennis O'Connell,1,14,45,1963-64
-02/28/1964,Colby,Jack McGarry,Ken Ross,,2,9,5,1963-64
-02/28/1964,Colby,Bruce Fennie,Dennis O'Connell,Ken Ross,2,18,12,1963-64
+02/28/1964,Colby,Jack McGarry,Tom Ross,,2,9,5,1963-64
+02/28/1964,Colby,Bruce Fennie,Dennis O'Connell,Tom Ross,2,18,12,1963-64
 03/04/1964,Providence,Unknown,,,0,0,0,1963-64
 03/07/1964,Rensselaer,Bob Sylvia,,,2,17,33,1963-64
-03/07/1964,Rensselaer,Bob Sylvia,Ken Ross,Bob Martell,3,0,38,1963-64
+03/07/1964,Rensselaer,Bob Sylvia,Tom Ross,Bob Martell,3,0,38,1963-64
 11/27/1964,New Brunswick,Unknown,,,0,0,0,1964-65
 11/27/1964,New Brunswick,Unknown,,,0,0,0,1964-65
 11/27/1964,New Brunswick,Unknown,,,0,0,0,1964-65
@@ -3215,7 +3215,7 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 11/27/1965,New Brunswick,John Cooke,Jim Todaro,Jim Wood,1,7,19,1965-66
 11/27/1965,New Brunswick,Brian Gilmour,Fred Bassi,Pete McLachlan,1,19,13,1965-66
 11/27/1965,New Brunswick,Jim Todaro,Tom Ross,Jim Wood,3,0,0,1965-66
-11/27/1965,New Brunswick,Bill Riley,Shaun Quinlan,Brian Gilmour,3,6,50,1965-66
+11/27/1965,New Brunswick,Bill Riley Jr.,Shaun Quinlan,Brian Gilmour,3,6,50,1965-66
 11/27/1965,New Brunswick,Fred Bassi,Jim Quinn,,3,7,22,1965-66
 11/27/1965,New Brunswick,Fred Bassi,Jim Quinn,Dennis O'Connell,3,11,46,1965-66
 11/30/1965,Yale,Dennis O'Connell,Fred Bassi,Pete McLachlan,1,1,9,1965-66
@@ -3230,7 +3230,7 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 12/04/1965,Princeton,Dennis O'Connell,,,1,19,48,1965-66
 12/04/1965,Princeton,Jack Parker,,,0,0,0,1965-66
 12/04/1965,Princeton,Mike Sobeski,,,0,0,0,1965-66
-12/04/1965,Princeton,Unknown,,,0,0,0,1965-66
+12/04/1965,Princeton,Jack Parker,,,0,0,0,1965-66
 12/04/1965,Princeton,Unknown,,,0,0,0,1965-66
 12/09/1965,New Hampshire,Unknown,,,0,0,0,1965-66
 12/09/1965,New Hampshire,Unknown,,,0,0,0,1965-66
@@ -3251,7 +3251,7 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 12/14/1965,Rensselaer,Bruce Fennie,Fred Bassi,Dennis O'Connell,3,0,51,1965-66
 12/14/1965,Rensselaer,Fred Bassi,Jim Todaro,,3,11,6,1965-66
 12/14/1965,Rensselaer,Fred Bassi,,,3,12,40,1965-66
-12/14/1965,Rensselaer,Bill Riley,Jack Parker,,3,13,6,1965-66
+12/14/1965,Rensselaer,Bill Riley Jr.,Jack Parker,,3,13,6,1965-66
 12/14/1965,Rensselaer,Bruce Fennie,Dennis O'Connell,Brian Gilmour,3,16,31,1965-66
 12/14/1965,Rensselaer,Jim Todaro,Dennis O'Connell,Brian Gilmour,3,19,25,1965-66
 12/18/1965,Dartmouth,Mike Sobeski,Jim Quinn,,1,6,38,1965-66
@@ -3259,7 +3259,7 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 12/18/1965,Dartmouth,Bruce Fennie,Dennis O'Connell,,1,9,19,1965-66
 12/18/1965,Dartmouth,Jim Wood,Mike Sobeski,Jim Quinn,2,4,7,1965-66
 12/18/1965,Dartmouth,Brian Gilmour,,,2,14,19,1965-66
-12/18/1965,Dartmouth,Pete McLachlan,BIll Riley,,2,18,35,1965-66
+12/18/1965,Dartmouth,Pete McLachlan,Bill Riley Jr.,,2,18,35,1965-66
 12/18/1965,Dartmouth,Fred Bassi,Brian Gilmour,Dennis O'Connell,3,2,6,1965-66
 12/18/1965,Dartmouth,Mike Sobeski,,,3,17,5,1965-66
 12/21/1965,Michigan Tech,Fred Bassi,Dennis O'Connell,Bruce Fennie,1,17,25,1965-66
@@ -3271,19 +3271,19 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 12/22/1965,Colorado College,Vic Conte,Mike Sobeski,,2,19,44,1965-66
 12/22/1965,Colorado College,Bruce Fennie,Dennis O'Connell,Fred Bassi,3,0,35,1965-66
 12/22/1965,Colorado College,Jim Quinn,Pete McLachlan,Mike Sobeski,3,1,43,1965-66
-12/22/1965,Colorado College,Bill Riley,John Cooke,Brian Gilmour,3,8,12,1965-66
-12/22/1965,Colorado College,Bill Riley,Jack Parker,Donald Lumley,3,13,53,1965-66
+12/22/1965,Colorado College,Bill Riley Jr.,John Cooke,Brian Gilmour,3,8,12,1965-66
+12/22/1965,Colorado College,Bill Riley Jr.,Jack Parker,Donald Lumley,3,13,53,1965-66
 12/22/1965,Colorado College,Jim Todaro,,,3,15,12,1965-66
 12/27/1965,Michigan,Jim Quinn,,,1,7,58,1965-66
 12/27/1965,Michigan,Brian Gilmour,Vic Conte,,1,9,36,1965-66
 12/27/1965,Michigan,Jim Wood,,,1,12,55,1965-66
 12/27/1965,Michigan,Pete McLachlan,Brian Gilmour,,2,18,33,1965-66
-12/27/1965,Michigan,Jack Parker,BIll Riley,,3,5,25,1965-66
+12/27/1965,Michigan,Jack Parker,Bill Riley Jr.,,3,5,25,1965-66
 12/27/1965,Michigan,Jim Quinn,Jim Wood,Mike Sobeski,3,11,15,1965-66
 12/27/1965,Michigan,Fred Bassi,Dennis O'Connell,,3,15,45,1965-66
 12/28/1965,Northeastern,Fred Bassi,Pete McLachlan,Dennis O'Connell,1,16,35,1965-66
-12/28/1965,Northeastern,John Cooke,Jack Parker,Bill Riley,2,2,36,1965-66
-12/28/1965,Northeastern,Jack Parker,John Cooke,Bill Riley,2,14,55,1965-66
+12/28/1965,Northeastern,John Cooke,Jack Parker,Bill Riley Jr.,2,2,36,1965-66
+12/28/1965,Northeastern,Jack Parker,John Cooke,Bill Riley Jr.,2,14,55,1965-66
 12/28/1965,Northeastern,Fred Bassi,Brian Gilmour,,3,11,21,1965-66
 12/29/1965,Michigan Tech,Brian Gilmour,Jim Quinn,,1,2,36,1965-66
 12/29/1965,Michigan Tech,Fred Bassi,Bruce Fennie,,1,11,1,1965-66
@@ -3317,9 +3317,9 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 01/29/1966,Colgate,Bruce Fennie,Fred Bassi,,1,13,48,1965-66
 01/29/1966,Colgate,Dennis O'Connell,Bruce Fennie,,2,4,17,1965-66
 01/29/1966,Colgate,Jim Quinn,Jim Wood,,3,13,45,1965-66
-02/02/1966,Brown,Brian Gilmour,Jack Parker,Bill Riley,2,3,10,1965-66
+02/02/1966,Brown,Brian Gilmour,Jack Parker,Bill Riley Jr.,2,3,10,1965-66
 02/02/1966,Brown,Jim Wood,Brian Gilmour,Jim Quinn,2,6,27,1965-66
-02/02/1966,Brown,Bill Riley,Jack Parker,,2,9,0,1965-66
+02/02/1966,Brown,Bill Riley Jr.,Jack Parker,,2,9,0,1965-66
 02/02/1966,Brown,Fred Bassi,Dennis O'Connell,Pete McLachlan,3,17,12,1965-66
 02/02/1966,Brown,Dennis O'Connell,Bruce Fennie,,3,18,30,1965-66
 02/04/1966,Providence,Unknown,,,0,0,0,1965-66
@@ -3338,7 +3338,7 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 02/12/1966,Army,Jim Wood,,,3,5,0,1965-66
 02/14/1966,Harvard,Mike Sobeski,Jim Wood,,1,8,40,1965-66
 02/14/1966,Harvard,Jim Wood,Jim Quinn,Vic Conte,2,2,0,1965-66
-02/14/1966,Harvard,John Cooke,Jack Parker,Bill Riley,2,5,11,1965-66
+02/14/1966,Harvard,John Cooke,Jack Parker,Bill Riley Jr.,2,5,11,1965-66
 02/14/1966,Harvard,Dennis O'Connell,Fred Bassi,Bruce Fennie,2,7,13,1965-66
 02/14/1966,Harvard,Pete McLachlan,Jack Parker,,2,11,59,1965-66
 02/14/1966,Harvard,Pete McLachlan,,,2,16,25,1965-66
@@ -3358,14 +3358,14 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 02/23/1966,Merrimack,Jim Quinn,,,1,9,45,1965-66
 02/23/1966,Merrimack,Mike Sobeski,Jim Wood,Brian Gilmour,1,10,20,1965-66
 02/23/1966,Merrimack,Bruce Fennie,,,1,12,18,1965-66
-02/23/1966,Merrimack,Bill Riley,Pete McLachlan,,1,15,22,1965-66
+02/23/1966,Merrimack,Bill Riley Jr.,Pete McLachlan,,1,15,22,1965-66
 02/23/1966,Merrimack,Fred Bassi,Bruce Fennie,,2,0,30,1965-66
 02/23/1966,Merrimack,Bruce Fennie,,,2,2,18,1965-66
 02/23/1966,Merrimack,Jim Quinn,Donald Lumley,Tom Ross,2,18,29,1965-66
 02/23/1966,Merrimack,Jim Quinn,Vic Conte,,3,1,43,1965-66
 02/23/1966,Merrimack,Bruce Fennie,Fred Bassi,Pete McLachlan,3,12,30,1965-66
-02/26/1966,Boston College,Brian Gilmour,Jack Parker,Bill Riley,1,6,43,1965-66
-02/26/1966,Boston College,Jack Parker,John Cooke,Bill Riley,2,7,21,1965-66
+02/26/1966,Boston College,Brian Gilmour,Jack Parker,Bill Riley Jr.,1,6,43,1965-66
+02/26/1966,Boston College,Jack Parker,John Cooke,Bill Riley Jr.,2,7,21,1965-66
 02/26/1966,Boston College,Fred Bassi,,,3,0,35,1965-66
 02/26/1966,Boston College,Pete McLachlan,Bruce Fennie,,3,1,2,1965-66
 02/26/1966,Boston College,Jim Quinn,Mike Sobeski,,OT,2,51,1965-66
@@ -3420,7 +3420,7 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 11/30/1966,Rensselaer,Jim Wood,Pete McLachlan,Brian Gilmour,2,16,54,1966-67
 12/03/1966,Boston College,Serge Boily,Mickey Gray,Herb Wakabayashi,2,8,13,1966-67
 12/03/1966,Boston College,Mickey Gray,Herb Wakabayashi,,2,8,39,1966-67
-12/03/1966,Boston College,Bill Riley,Brian Gilmour,,2,8,39,1966-67
+12/03/1966,Boston College,Bill Riley Jr.,Brian Gilmour,,2,8,39,1966-67
 12/03/1966,Boston College,Charlie Morgan,Brian Gilmour,,3,11,25,1966-67
 12/06/1966,Providence,Unknown,,,0,0,0,1966-67
 12/06/1966,Providence,Unknown,,,0,0,0,1966-67
@@ -3434,11 +3434,11 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 12/10/1966,Eastern Nationals,Unknown,,,0,0,0,1966-67
 12/10/1966,Eastern Nationals,Unknown,,,0,0,0,1966-67
 12/10/1966,Eastern Nationals,Unknown,,,0,0,0,1966-67
-12/13/1966,Boston College,Fred Bassi,BIll Riley,Jim Quinn,1,4,45,1966-67
+12/13/1966,Boston College,Fred Bassi,Bill Riley Jr.,Jim Quinn,1,4,45,1966-67
 12/13/1966,Boston College,Jim Quinn,Fred Bassi,Mike Sobeski,1,11,5,1966-67
 12/13/1966,Boston College,Darrell Abbott,Charlie Morgan,Brian Gilmour,1,14,50,1966-67
 12/13/1966,Boston College,Herb Wakabayashi,Mickey Gray,Serge Boily,2,2,24,1966-67
-12/13/1966,Boston College,Jack Parker,Pete McLachlan,Bill Riley,2,16,24,1966-67
+12/13/1966,Boston College,Jack Parker,Pete McLachlan,Bill Riley Jr.,2,16,24,1966-67
 12/13/1966,Boston College,Mike Sobeski,Fred Bassi,Jim Quinn,3,1,0,1966-67
 12/13/1966,Boston College,Mickey Gray,Serge Boily,Herb Wakabayashi,3,12,12,1966-67
 12/13/1966,Boston College,Mickey Gray,Herb Wakabayashi,Brian Gilmour,3,18,28,1966-67
@@ -3486,11 +3486,11 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 01/07/1967,Clarkson,Fred Bassi,Mike Sobeski,Jim Quinn,1,1,20,1966-67
 01/07/1967,Clarkson,Jim Quinn,Mike Sobeski,Bill Hinch,1,8,45,1966-67
 01/07/1967,Clarkson,Bill Hinch,Pete McLachlan,,1,11,21,1966-67
-01/07/1967,Clarkson,Jack Parker,BIll Riley,,2,7,34,1966-67
+01/07/1967,Clarkson,Jack Parker,Bill Riley Jr.,,2,7,34,1966-67
 01/07/1967,Clarkson,Darrell Abbott,Mickey Gray,,2,15,35,1966-67
-01/07/1967,Clarkson,John Cooke,BIll Riley,,2,17,1,1966-67
+01/07/1967,Clarkson,John Cooke,Bill Riley Jr.,,2,17,1,1966-67
 01/07/1967,Clarkson,Fred Bassi,Mike Sobeski,Jim Quinn,3,0,48,1966-67
-01/07/1967,Clarkson,Herb Wakabayashi,BIll Riley,,3,14,48,1966-67
+01/07/1967,Clarkson,Herb Wakabayashi,Bill Riley Jr.,,3,14,48,1966-67
 01/07/1967,Clarkson,Jack Parker,John Cooke,,3,15,48,1966-67
 01/07/1967,Clarkson,Herb Wakabayashi,Eddie Wright,Mickey Gray,3,17,40,1966-67
 01/27/1967,Denver,John Cooke,,,2,0,0,1966-67
@@ -3519,16 +3519,16 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 02/09/1967,Harvard,Pete McLachlan,Brian Gilmour,Herb Wakabayashi,3,9,33,1966-67
 02/09/1967,Harvard,Mickey Gray,Herb Wakabayashi,,3,15,29,1966-67
 02/11/1967,St. Lawrence,Mike Sobeski,Fred Bassi,,1,0,44,1966-67
-02/11/1967,St. Lawrence,Pete McLachlan,Brian Gilmour,Bill Riley,1,4,10,1966-67
+02/11/1967,St. Lawrence,Pete McLachlan,Brian Gilmour,Bill Riley Jr.,1,4,10,1966-67
 02/11/1967,St. Lawrence,Herb Wakabayashi,Serge Boily,Brian Gilmour,1,13,15,1966-67
 02/11/1967,St. Lawrence,Mike Sobeski,Pete McLachlan,Fred Bassi,2,7,2,1966-67
-02/11/1967,St. Lawrence,Bill Riley,John Cooke,Brian Gilmour,3,8,52,1966-67
+02/11/1967,St. Lawrence,Bill Riley Jr.,John Cooke,Brian Gilmour,3,8,52,1966-67
 02/11/1967,St. Lawrence,Fred Bassi,Mike Sobeski,Darrell Abbott,3,11,3,1966-67
-02/11/1967,St. Lawrence,Brian Gilmour,Jim Wood,James Dakin,3,19,59,1966-67
+02/11/1967,St. Lawrence,Brian Gilmour,Jim Wood,Jim Dakin,3,19,59,1966-67
 02/13/1967,Northeastern,Pete McLachlan,,,2,6,42,1966-67
 02/13/1967,Northeastern,Serge Boily,Herb Wakabayashi,Brian Gilmour,2,14,30,1966-67
 02/13/1967,Northeastern,Brian Gilmour,Jim Quinn,,3,13,21,1966-67
-02/13/1967,Northeastern,Bill Hinch,BIll Riley,John Cooke,3,15,4,1966-67
+02/13/1967,Northeastern,Bill Hinch,Bill Riley Jr.,John Cooke,3,15,4,1966-67
 02/18/1967,Army,Unknown,,,0,0,0,1966-67
 02/18/1967,Army,Unknown,,,0,0,0,1966-67
 02/18/1967,Army,Unknown,,,0,0,0,1966-67
@@ -3574,12 +3574,12 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 03/07/1967,Harvard,Fred Bassi,Mike Sobeski,Brian Gilmour,1,2,0,1966-67
 03/07/1967,Harvard,Mike Sobeski,Fred Bassi,Bill Hinch,1,18,39,1966-67
 03/07/1967,Harvard,Jim Quinn,,,2,6,34,1966-67
-03/07/1967,Harvard,Jack Parker,BIll Riley,John Cooke,2,9,40,1966-67
+03/07/1967,Harvard,Jack Parker,Bill Riley Jr.,John Cooke,2,9,40,1966-67
 03/07/1967,Harvard,Serge Boily,Herb Wakabayashi,Mickey Gray,2,9,42,1966-67
 03/07/1967,Harvard,Herb Wakabayashi,Serge Boily,,2,17,35,1966-67
-03/09/1967,St. Lawrence,Bill Riley,John Cooke,Jack Parker,1,5,34,1966-67
+03/09/1967,St. Lawrence,Bill Riley Jr.,John Cooke,Jack Parker,1,5,34,1966-67
 03/09/1967,St. Lawrence,Brian Gilmour,Herb Wakabayashi,,1,17,31,1966-67
-03/09/1967,St. Lawrence,Jack Parker,BIll Riley,,2,3,54,1966-67
+03/09/1967,St. Lawrence,Jack Parker,Bill Riley Jr.,,2,3,54,1966-67
 03/09/1967,St. Lawrence,Mike Sobeski,Jim Quinn,Brian Gilmour,2,11,57,1966-67
 03/09/1967,St. Lawrence,Herb Wakabayashi,Mickey Gray,,3,9,28,1966-67
 03/09/1967,St. Lawrence,Brian Gilmour,Pete McLachlan,Herb Wakabayashi,3,17,32,1966-67
@@ -3596,11 +3596,11 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 11/24/1967,Memorial Univ.,Serge Boily,,,2,1,24,1967-68
 11/24/1967,Memorial Univ.,Serge Boily,Eddie Wright,,2,4,26,1967-68
 11/24/1967,Memorial Univ.,Mickey Gray,Larry Davenport,Dick Toomey,2,10,7,1967-68
-11/24/1967,Memorial Univ.,Jack Parker,BIll Riley,,3,2,31,1967-68
+11/24/1967,Memorial Univ.,Jack Parker,Bill Riley Jr.,,3,2,31,1967-68
 11/24/1967,Memorial Univ.,Herb Wakabayashi,Eddie Wright,,3,10,4,1967-68
 11/24/1967,Memorial Univ.,Serge Boily,Darrell Abbott,,3,17,26,1967-68
-11/25/1967,New Brunswick,Bill Riley,John Cooke,,1,14,5,1967-68
-11/25/1967,New Brunswick,John Cooke,BIll Riley,,1,19,14,1967-68
+11/25/1967,New Brunswick,Bill Riley Jr.,John Cooke,,1,14,5,1967-68
+11/25/1967,New Brunswick,John Cooke,Bill Riley Jr.,,1,19,14,1967-68
 11/25/1967,New Brunswick,Mickey Gray,Dick Toomey,Larry Davenport,2,4,4,1967-68
 11/25/1967,New Brunswick,Mike Hyndman,Darrell Abbott,Larry Davenport,2,13,42,1967-68
 11/25/1967,New Brunswick,Eddie Wright,Herb Wakabayashi,Serge Boily,2,14,22,1967-68
@@ -3610,8 +3610,8 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 11/25/1967,New Brunswick,Mickey Gray,Herb Wakabayashi,Mike Hyndman,3,1,56,1967-68
 11/25/1967,New Brunswick,Mickey Gray,Larry Davenport,,3,4,47,1967-68
 11/25/1967,New Brunswick,Paul Fontas,Dick Toomey,Larry Davenport,3,10,2,1967-68
-11/25/1967,New Brunswick,Bill Riley,Jack Parker,,3,10,59,1967-68
-11/25/1967,New Brunswick,Mike Hyndman,BIll Riley,,3,11,26,1967-68
+11/25/1967,New Brunswick,Bill Riley Jr.,Jack Parker,,3,10,59,1967-68
+11/25/1967,New Brunswick,Mike Hyndman,Bill Riley Jr.,,3,11,26,1967-68
 11/29/1967,Yale,Mike Hyndman,Mickey Gray,,2,2,17,1967-68
 11/29/1967,Yale,Herb Wakabayashi,Serge Boily,Mike Hyndman,2,6,15,1967-68
 11/29/1967,Yale,Herb Wakabayashi,Eddie Wright,Serge Boily,2,7,18,1967-68
@@ -3755,13 +3755,13 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 03/02/1968,Providence,Larry Davenport,Dick Toomey,,2,10,59,1967-68
 03/02/1968,Providence,Dick Toomey,Mike Hyndman,,2,16,48,1967-68
 03/02/1968,Providence,Eddie Wright,Bill Hinch,Jim Dakin,3,2,12,1967-68
-03/02/1968,Providence,Jack Parker,BIll Riley,Eddie Wright,3,2,52,1967-68
+03/02/1968,Providence,Jack Parker,Bill Riley Jr.,Eddie Wright,3,2,52,1967-68
 03/02/1968,Providence,Herb Wakabayashi,Mickey Gray,Jim Dakin,3,11,0,1967-68
 03/02/1968,Providence,Serge Boily,Mickey Gray,Jim Dakin,3,11,44,1967-68
 03/02/1968,Providence,Mike Hyndman,Dick Toomey,Larry Davenport,3,13,40,1967-68
-03/02/1968,Providence,Jack Parker,BIll Riley,Mike Hyndman,3,14,55,1967-68
+03/02/1968,Providence,Jack Parker,Bill Riley Jr.,Mike Hyndman,3,14,55,1967-68
 03/02/1968,Providence,Larry Davenport,Mike Hyndman,Dick Toomey,3,18,42,1967-68
-03/02/1968,Providence,John Cooke,BIll Riley,Mike Hyndman,3,19,43,1967-68
+03/02/1968,Providence,John Cooke,Bill Riley Jr.,Mike Hyndman,3,19,43,1967-68
 03/05/1968,Harvard,Herb Wakabayashi,Mickey Gray,Serge Boily,1,4,52,1967-68
 03/05/1968,Harvard,Larry Davenport,Bill Hinch,Mike Hyndman,1,17,42,1967-68
 03/05/1968,Harvard,Bill Hinch,Larry Davenport,,1,18,57,1967-68
@@ -3999,7 +3999,7 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 01/31/1970,Dartmouth,Mike Hyndman,Larry Davenport,John Danby,1,12,28,1969-70
 01/31/1970,Dartmouth,Guy Burrowes,Mike Hyndman,,1,15,50,1969-70
 01/31/1970,Dartmouth,Don Cahoon,Bob Gryp,Mike Hyndman,2,16,22,1969-70
-01/31/1970,Dartmouth,Steve Stirling,Dick Toomey,Steve Thornton,3,12,52,1969-70
+01/31/1970,Dartmouth,Steve Stirling,Dick Toomey,Peter Thornton,3,12,52,1969-70
 02/02/1970,Harvard,Unknown,,,0,0,0,1969-70
 02/02/1970,Harvard,Unknown,,,0,0,0,1969-70
 02/02/1970,Harvard,Unknown,,,0,0,0,1969-70
@@ -4178,21 +4178,21 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 01/20/1971,Dartmouth,Bob Gryp,Bob Murray,,2,9,59,1970-71
 01/20/1971,Dartmouth,Don Cahoon,Steve Stirling,Bob Murray,3,1,17,1970-71
 01/20/1971,Dartmouth,Bob Gryp,Bob Murray,,3,2,9,1970-71
-01/20/1971,Dartmouth,Steve Doloff,Bob Brown,Guy Burrowes,3,11,32,1970-71
+01/20/1971,Dartmouth,Steve Dolloff,Bob Brown,Guy Burrowes,3,11,32,1970-71
 01/20/1971,Dartmouth,Ron Anderson,Guy Burrowes,Bob Brown,3,12,22,1970-71
 01/20/1971,Dartmouth,Wayne Gowing,John Danby,Mike LaGarde,3,18,25,1970-71
 01/23/1971,Cornell,Don Cahoon,Paul Giandomenico,Steve Stirling,1,10,31,1970-71
-01/27/1971,Providence,Steve Doloff,Guy Burrowes,Bob Brown,1,19,54,1970-71
+01/27/1971,Providence,Steve Dolloff,Guy Burrowes,Bob Brown,1,19,54,1970-71
 01/27/1971,Providence,Bob Brown,Ron Anderson,,2,9,4,1970-71
 01/27/1971,Providence,Steve Stirling,Don Cahoon,Bob Brown,2,10,38,1970-71
 01/27/1971,Providence,Steve Stirling,Bob Brown,Ric Jordan,2,19,58,1970-71
 01/27/1971,Providence,Don Cahoon,Paul Giandomenico,Steve Stirling,3,2,34,1970-71
 01/27/1971,Providence,Bob Gryp,Bob Brown,Peter Yetten,3,15,24,1970-71
-01/27/1971,Providence,Guy Burrowes,Steve Doloff,,3,16,45,1970-71
+01/27/1971,Providence,Guy Burrowes,Steve Dolloff,,3,16,45,1970-71
 01/30/1971,St. Lawrence,Wayne Gowing,Bob Gryp,John Danby,1,7,42,1970-71
 01/30/1971,St. Lawrence,Bob Gryp,Steve Stirling,Bob Brown,1,12,35,1970-71
 01/30/1971,St. Lawrence,Wayne Gowing,Bob Brown,Steve Stirling,2,12,18,1970-71
-01/30/1971,St. Lawrence,Mike LaGarde,Steve Doloff,Ron Anderson,2,13,48,1970-71
+01/30/1971,St. Lawrence,Mike LaGarde,Steve Dolloff,Ron Anderson,2,13,48,1970-71
 01/30/1971,St. Lawrence,Bob Gryp,,,3,6,18,1970-71
 01/30/1971,St. Lawrence,Bob Brown,Bob Gryp,John Danby,3,18,22,1970-71
 02/03/1971,Yale,Steve Stirling,,,2,8,3,1970-71
@@ -4201,23 +4201,23 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 02/03/1971,Yale,Don Cahoon,Steve Stirling,Mike LaGarde,2,17,52,1970-71
 02/03/1971,Yale,Steve Stirling,Don Cahoon,Paul Giandomenico,3,19,38,1970-71
 02/05/1971,Clarkson,John Danby,Wayne Gowing,Bob Gryp,1,12,37,1970-71
-02/05/1971,Clarkson,Bob Brown,Steve Doloff,,2,17,46,1970-71
+02/05/1971,Clarkson,Bob Brown,Steve Dolloff,,2,17,46,1970-71
 02/05/1971,Clarkson,Steve Stirling,,,3,7,59,1970-71
 02/05/1971,Clarkson,Bob Gryp,John Danby,Bob Brown,3,19,3,1970-71
-02/08/1971,Northeastern,Ron Anderson,Steve Doloff,Guy Burrowes,1,2,42,1970-71
+02/08/1971,Northeastern,Ron Anderson,Steve Dolloff,Guy Burrowes,1,2,42,1970-71
 02/08/1971,Northeastern,Wayne Gowing,Bob Gryp,John Danby,1,17,27,1970-71
 02/08/1971,Northeastern,Don Cahoon,Steve Stirling,Paul Giandomenico,1,18,56,1970-71
 02/08/1971,Northeastern,Wayne Gowing,Bob Gryp,John Danby,2,1,35,1970-71
 02/08/1971,Northeastern,Ric Jordan,Steve Stirling,Wayne Gowing,2,10,55,1970-71
-02/08/1971,Northeastern,Steve Doloff,Guy Burrowes,Ron Anderson,2,12,21,1970-71
+02/08/1971,Northeastern,Steve Dolloff,Guy Burrowes,Ron Anderson,2,12,21,1970-71
 02/08/1971,Northeastern,Steve Stirling,Don Cahoon,Paul Giandomenico,2,14,21,1970-71
 02/08/1971,Northeastern,Larry Abbott,Bob Brown,Bill Flynn,2,14,57,1970-71
-02/08/1971,Northeastern,Steve Doloff,Ron Anderson,Peter Yetten,3,6,11,1970-71
+02/08/1971,Northeastern,Steve Dolloff,Ron Anderson,Peter Yetten,3,6,11,1970-71
 02/08/1971,Northeastern,Paul Giandomenico,Don Cahoon,Steve Stirling,3,12,34,1970-71
 02/08/1971,Northeastern,John Danby,Larry Abbott,Peter Yetten,3,16,1,1970-71
-02/08/1971,Northeastern,Steve Doloff,Ron Anderson,Ric Jordan,3,15,38,1970-71
+02/08/1971,Northeastern,Steve Dolloff,Ron Anderson,Ric Jordan,3,15,38,1970-71
 02/13/1971,New Hampshire,John Danby,Bob Gryp,Bob Murray,1,15,28,1970-71
-02/13/1971,New Hampshire,Guy Burrowes,Steve Doloff,,1,18,57,1970-71
+02/13/1971,New Hampshire,Guy Burrowes,Steve Dolloff,,1,18,57,1970-71
 02/13/1971,New Hampshire,Steve Stirling,Don Cahoon,Ric Jordan,1,19,43,1970-71
 02/13/1971,New Hampshire,Ric Jordan,Bob Brown,Steve Stirling,2,6,2,1970-71
 02/13/1971,New Hampshire,Bob Gryp,Bob Brown,Wayne Gowing,2,7,28,1970-71
@@ -4225,35 +4225,35 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 02/13/1971,New Hampshire,Ric Jordan,Bob Brown,Wayne Gowing,3,13,6,1970-71
 02/13/1971,New Hampshire,Don Cahoon,Steve Stirling,,3,18,27,1970-71
 02/16/1971,Boston College,Bob Brown,John Danby,Bob Gryp,1,9,17,1970-71
-02/16/1971,Boston College,Ron Anderson,Steve Doloff,Mike LaGarde,2,6,58,1970-71
+02/16/1971,Boston College,Ron Anderson,Steve Dolloff,Mike LaGarde,2,6,58,1970-71
 02/16/1971,Boston College,John Danby,Ric Jordan,Bob Brown,2,7,34,1970-71
-02/16/1971,Boston College,Ron Anderson,Guy Burrowes,Steve Doloff,2,12,33,1970-71
+02/16/1971,Boston College,Ron Anderson,Guy Burrowes,Steve Dolloff,2,12,33,1970-71
 02/16/1971,Boston College,Wayne Gowing,John Danby,Steve Stirling,2,18,23,1970-71
 02/16/1971,Boston College,John Danby,Wayne Gowing,Bob Brown,3,0,54,1970-71
 02/16/1971,Boston College,Don Cahoon,Steve Stirling,Paul Giandomenico,3,6,54,1970-71
 02/16/1971,Boston College,Ric Jordan,Steve Stirling,,3,11,3,1970-71
-02/16/1971,Boston College,Ron Anderson,Steve Doloff,Guy Burrowes,3,13,1,1970-71
+02/16/1971,Boston College,Ron Anderson,Steve Dolloff,Guy Burrowes,3,13,1,1970-71
 02/19/1971,Rensselaer,Steve Stirling,Bob Brown,Ric Jordan,1,18,17,1970-71
 02/19/1971,Rensselaer,Paul Giandomenico,Steve Stirling,,2,0,46,1970-71
 02/19/1971,Rensselaer,Bob Brown,John Danby,Bob Gryp,2,10,11,1970-71
 02/19/1971,Rensselaer,Don Cahoon,Steve Stirling,Paul Giandomenico,2,12,19,1970-71
 02/19/1971,Rensselaer,Paul Giandomenico,Don Cahoon,Steve Stirling,3,0,45,1970-71
 02/19/1971,Rensselaer,Steve Stirling,Bob Brown,John Danby,3,7,27,1970-71
-02/19/1971,Rensselaer,Guy Burrowes,Steve Doloff,Ron Anderson,3,13,55,1970-71
+02/19/1971,Rensselaer,Guy Burrowes,Steve Dolloff,Ron Anderson,3,13,55,1970-71
 02/22/1971,Harvard,Paul Giandomenico,Don Cahoon,Steve Stirling,1,6,31,1970-71
 02/22/1971,Harvard,Steve Stirling,John Danby,Bob Brown,2,19,45,1970-71
-02/22/1971,Harvard,Steve Doloff,Bob Murray,Mike LaGarde,3,6,42,1970-71
+02/22/1971,Harvard,Steve Dolloff,Bob Murray,Mike LaGarde,3,6,42,1970-71
 02/22/1971,Harvard,Don Cahoon,Steve Stirling,Paul Giandomenico,3,12,46,1970-71
 02/27/1971,Providence,John Danby,Wayne Gowing,Bob Murray,2,1,34,1970-71
 02/27/1971,Providence,Bob Gryp,John Danby,,2,2,6,1970-71
 02/27/1971,Providence,Bob Brown,Ric Jordan,,2,9,43,1970-71
 02/27/1971,Providence,Ric Jordan,Wayne Gowing,John Danby,2,16,23,1970-71
 02/27/1971,Providence,John Danby,Bob Gryp,Peter Yetten,2,17,23,1970-71
-02/27/1971,Providence,Steve Doloff,Guy Burrowes,Mike LaGarde,3,4,27,1970-71
+02/27/1971,Providence,Steve Dolloff,Guy Burrowes,Mike LaGarde,3,4,27,1970-71
 03/05/1971,Colgate,Bob Brown,Steve Stirling,Wayne Gowing,1,7,46,1970-71
 03/05/1971,Colgate,Steve Stirling,Don Cahoon,,1,18,49,1970-71
 03/05/1971,Colgate,Mike LaGarde,Don Cahoon,,2,4,56,1970-71
-03/05/1971,Colgate,Ric Jordan,Bob Brown,Steve Doloff,2,14,26,1970-71
+03/05/1971,Colgate,Ric Jordan,Bob Brown,Steve Dolloff,2,14,26,1970-71
 03/05/1971,Colgate,Bob Gryp,John Danby,Ric Jordan,2,18,15,1970-71
 03/05/1971,Colgate,Unknown,,,2,0,0,1970-71
 03/05/1971,Colgate,John Danby,Bob Brown,,3,9,43,1970-71
@@ -4262,13 +4262,13 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 03/09/1971,Rensselaer,Paul Giandomenico,Don Cahoon,Steve Stirling,1,15,51,1970-71
 03/09/1971,Rensselaer,Don Cahoon,Steve Stirling,Paul Giandomenico,1,16,59,1970-71
 03/09/1971,Rensselaer,Don Cahoon,Paul Giandomenico,Bob Brown,2,0,35,1970-71
-03/09/1971,Rensselaer,Steve Doloff,Ron Anderson,,2,8,54,1970-71
+03/09/1971,Rensselaer,Steve Dolloff,Ron Anderson,,2,8,54,1970-71
 03/09/1971,Rensselaer,Steve Stirling,Ric Jordan,John Danby,2,14,55,1970-71
 03/09/1971,Rensselaer,Don Cahoon,,,3,0,7,1970-71
 03/09/1971,Rensselaer,Bob Murray,Don Cahoon,Steve Stirling,3,7,15,1970-71
 03/09/1971,Rensselaer,Ray Cournoyea,,,3,11,27,1970-71
 03/09/1971,Rensselaer,Ray Cournoyea,Bill Flynn,Peter Yetten,3,12,0,1970-71
-03/12/1971,Harvard,Guy Burrowes,Ron Anderson,Steve Doloff,2,14,31,1970-71
+03/12/1971,Harvard,Guy Burrowes,Ron Anderson,Steve Dolloff,2,14,31,1970-71
 03/12/1971,Harvard,Ron Anderson,Mike LaGarde,Bob Murray,3,12,24,1970-71
 03/13/1971,Cornell,John Danby,Bob Gryp,,1,5,42,1970-71
 03/13/1971,Cornell,Bob Brown,Ric Jordan,Wayne Gowing,1,13,40,1970-71
@@ -4283,12 +4283,12 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 03/20/1971,Minnesota,Steve Stirling,Bob Brown,John Danby,1,5,32,1970-71
 03/20/1971,Minnesota,Bob Gryp,Wayne Gowing,,1,10,10,1970-71
 03/20/1971,Minnesota,Steve Stirling,,,2,9,13,1970-71
-03/20/1971,Minnesota,Ron Anderson,Steve Doloff,Bob Brown,3,17,45,1970-71
+03/20/1971,Minnesota,Ron Anderson,Steve Dolloff,Bob Brown,3,17,45,1970-71
 11/27/1971,Yale,Ron Anderson,Bob Brown,Ric Jordan,1,7,51,1971-72
 11/27/1971,Yale,John Danby,Bob Brown,,1,10,14,1971-72
 11/27/1971,Yale,Ric Jordan,David Wisener,,1,11,56,1971-72
-11/27/1971,Yale,Don Cahoon,Steve Doloff,,2,1,15,1971-72
-11/27/1971,Yale,Steve Doloff,Bob Murray,,2,13,16,1971-72
+11/27/1971,Yale,Don Cahoon,Steve Dolloff,,2,1,15,1971-72
+11/27/1971,Yale,Steve Dolloff,Bob Murray,,2,13,16,1971-72
 11/27/1971,Yale,Peter Thornton,John Danby,David Wisener,2,15,44,1971-72
 12/01/1971,Brown,Bob Brown,Ric Jordan,Bob Gryp,1,6,31,1971-72
 12/01/1971,Brown,Bob Gryp,Bob Brown,Bob Murray,2,13,49,1971-72
@@ -4317,7 +4317,7 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 12/21/1971,Northeastern,Guy Burrowes,John Danby,Bob Gryp,2,1,34,1971-72
 12/21/1971,Northeastern,Ric Jordan,John Danby,Bob Brown,2,7,8,1971-72
 12/21/1971,Northeastern,John Danby,Bob Brown,Guy Burrowes,2,15,58,1971-72
-12/21/1971,Northeastern,Paul Giandomenico,Peter Thornton,Steve Doloff,2,16,49,1971-72
+12/21/1971,Northeastern,Paul Giandomenico,Peter Thornton,Steve Dolloff,2,16,49,1971-72
 12/22/1971,Rensselaer,David Wisener,Don Cahoon,Ron Anderson,2,10,23,1971-72
 12/22/1971,Rensselaer,Guy Burrowes,Bob Brown,John Danby,3,9,8,1971-72
 12/22/1971,Rensselaer,Bob Brown,John Danby,,3,18,46,1971-72
@@ -4385,7 +4385,7 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 02/07/1972,Boston College,Mike LaGarde,Peter Thornton,,2,12,44,1971-72
 02/07/1972,Boston College,John Danby,Bob Brown,Ric Jordan,2,15,30,1971-72
 02/07/1972,Boston College,John Danby,Paul Giandomenico,Peter Thornton,3,3,39,1971-72
-02/07/1972,Boston College,Paul Giandomenico,Steve Doloff,,3,14,16,1971-72
+02/07/1972,Boston College,Paul Giandomenico,Steve Dolloff,,3,14,16,1971-72
 02/11/1972,New Hampshire,Unknown,,,0,0,0,1971-72
 02/11/1972,New Hampshire,Unknown,,,0,0,0,1971-72
 02/11/1972,New Hampshire,Unknown,,,0,0,0,1971-72
@@ -4420,7 +4420,7 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 03/07/1972,Rensselaer,Ron Anderson,Don Cahoon,John Danby,1,18,25,1971-72
 03/07/1972,Rensselaer,Bob Brown,Ron Anderson,,2,0,49,1971-72
 03/07/1972,Rensselaer,Bob Gryp,Bob Brown,Ric Jordan,2,11,7,1971-72
-03/07/1972,Rensselaer,Steve Doloff,Bill Flynn,Bob Brown,3,5,40,1971-72
+03/07/1972,Rensselaer,Steve Dolloff,Bill Flynn,Bob Brown,3,5,40,1971-72
 03/07/1972,Rensselaer,John Danby,Bob Murray,Don Cahoon,3,5,51,1971-72
 03/07/1972,Rensselaer,Ron Anderson,Bob Brown,John Danby,3,12,23,1971-72
 03/07/1972,Rensselaer,Guy Burrowes,Bob Gryp,David Wisener,3,17,18,1971-72
@@ -4430,8 +4430,8 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 03/11/1972,Cornell,David Wisener,Bob Gryp,Bob Brown,1,1,26,1971-72
 03/11/1972,Cornell,Bob Brown,,,1,17,37,1971-72
 03/11/1972,Cornell,John Danby,Ron Anderson,Ric Jordan,2,16,11,1971-72
-03/11/1972,Cornell,Peter Thornton,Steve Doloff,Paul Giandomenico,3,2,58,1971-72
-03/16/1972,Wisconsin,Paul Giandomenico,Steve Doloff,,2,10,56,1971-72
+03/11/1972,Cornell,Peter Thornton,Steve Dolloff,Paul Giandomenico,3,2,58,1971-72
+03/16/1972,Wisconsin,Paul Giandomenico,Steve Dolloff,,2,10,56,1971-72
 03/16/1972,Wisconsin,John Danby,Ron Anderson,Bob Gryp,2,17,14,1971-72
 03/16/1972,Wisconsin,John Danby,Don Cahoon,Ric Jordan,3,7,12,1971-72
 03/16/1972,Wisconsin,John Danby,,,3,18,48,1971-72
@@ -4455,9 +4455,9 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 11/24/1972,Lake Superior State,Paul O'Neil,Vic Stanfield,,2,9,31,1972-73
 11/24/1972,Lake Superior State,Paul O'Neil,Dick Decloe,,3,11,6,1972-73
 11/24/1972,Lake Superior State,Buddy Powers,,,3,8,27,1972-73
-11/25/1972,Minnesota Duluth,David Wisener,Dave Warner,Steve Doloff,1,2,27,1972-73
-11/25/1972,Minnesota Duluth,Bill Burlington,Dave Warner,,1,3,45,1972-73
-11/25/1972,Minnesota Duluth,Paul O'Neil,Buddy Powers,Gerry Gryp,2,10,18,1972-73
+11/25/1972,Minnesota Duluth,David Wisener,David Warner,Steve Dolloff,1,2,27,1972-73
+11/25/1972,Minnesota Duluth,Bill Burlington,David Warner,,1,3,45,1972-73
+11/25/1972,Minnesota Duluth,Paul O'Neil,Buddy Powers,Jerry Gryp,2,10,18,1972-73
 11/25/1972,Minnesota Duluth,Paul O'Neil,Peter McCann,Larry Abbott,2,14,22,1972-73
 11/25/1972,Minnesota Duluth,Paul O'Neil,Ray Cournoyea,David Wisener,3,1,59,1972-73
 11/25/1972,Minnesota Duluth,David Wisener,,,3,14,16,1972-73
@@ -4469,10 +4469,10 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 11/29/1972,Dartmouth,Unknown,,,0,0,0,1972-73
 11/29/1972,Dartmouth,Unknown,,,0,0,0,1972-73
 12/02/1972,Brown,Paul O'Neil,Larry Abbott,Dick Decloe,1,4,34,1972-73
-12/02/1972,Brown,Ray Cournoyea,David Wisener,Steve Doloff,1,13,31,1972-73
+12/02/1972,Brown,Ray Cournoyea,David Wisener,Steve Dolloff,1,13,31,1972-73
 12/02/1972,Brown,Dick Decloe,Ken Kuzyk,,1,17,50,1972-73
-12/02/1972,Brown,David Wisener,Ray Cournoyea,Steve Doloff,3,18,4,1972-73
-12/02/1972,Brown,David Wisener,Ray Cournoyea,Steve Doloff,OT,3,21,1972-73
+12/02/1972,Brown,David Wisener,Ray Cournoyea,Steve Dolloff,3,18,4,1972-73
+12/02/1972,Brown,David Wisener,Ray Cournoyea,Steve Dolloff,OT,3,21,1972-73
 12/06/1972,Harvard,Unknown,,,0,0,0,1972-73
 12/06/1972,Harvard,Unknown,,,0,0,0,1972-73
 12/06/1972,Harvard,Unknown,,,0,0,0,1972-73
@@ -4507,12 +4507,12 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 12/27/1972,Michigan Tech,Unknown,,,0,0,0,1972-73
 12/27/1972,Michigan Tech,Unknown,,,0,0,0,1972-73
 12/28/1972,Michigan,Paul O'Neil,Vic Stanfield,Dick Decloe,1,2,54,1972-73
-12/28/1972,Michigan,Steve Doloff,Gerry Gryp,,1,4,35,1972-73
-12/28/1972,Michigan,Bill Robbins,Bill O'Neill,Vic Stanfield,1,6,49,1972-73
-12/28/1972,Michigan,Bill Robbins,Ray Cournoyea,Pete McCann,2,6,6,1972-73
+12/28/1972,Michigan,Steve Dolloff,Jerry Gryp,,1,4,35,1972-73
+12/28/1972,Michigan,Bill Robbins,Paul O'Neil,Vic Stanfield,1,6,49,1972-73
+12/28/1972,Michigan,Bill Robbins,Ray Cournoyea,Peter McCann,2,6,6,1972-73
 12/28/1972,Michigan,Ken Kuzyk,,,2,6,47,1972-73
-12/28/1972,Michigan,Ray Cournoyea,David Wisener,Steve Doloff,2,18,49,1972-73
-12/28/1972,Michigan,Paul O'Neil,Pete McCann,,3,6,37,1972-73
+12/28/1972,Michigan,Ray Cournoyea,David Wisener,Steve Dolloff,2,18,49,1972-73
+12/28/1972,Michigan,Paul O'Neil,Peter McCann,,3,6,37,1972-73
 01/03/1973,Rensselaer,Unknown,,,0,0,0,1972-73
 01/03/1973,Rensselaer,Unknown,,,0,0,0,1972-73
 01/03/1973,Rensselaer,Unknown,,,0,0,0,1972-73
@@ -4604,15 +4604,15 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 02/17/1973,Rensselaer,Unknown,,,0,0,0,1972-73
 02/21/1973,Boston College,Unknown,,,0,0,0,1972-73
 02/21/1973,Boston College,Unknown,,,0,0,0,1972-73
-02/24/1973,Colgate,Ray Cournoyea,Steve Doloff,David Wisener,1,0,17,1972-73
+02/24/1973,Colgate,Ray Cournoyea,Steve Dolloff,David Wisener,1,0,17,1972-73
 02/24/1973,Colgate,Bill Robbins,Paul O'Neil,Vic Stanfield,1,11,54,1972-73
-02/24/1973,Colgate,Bill Burlington,Jim Glover,Dave Warner,2,4,49,1972-73
+02/24/1973,Colgate,Bill Burlington,Jim Glover,David Warner,2,4,49,1972-73
 02/24/1973,Colgate,Bill Robbins,Paul O'Neil,Ken Kuzyk,2,8,10,1972-73
 02/24/1973,Colgate,Ken Kuzyk,Paul O'Neil,Bill Robbins,2,8,45,1972-73
-02/24/1973,Colgate,Ray Cournoyea,David Wisener,Steve Doloff,2,17,6,1972-73
+02/24/1973,Colgate,Ray Cournoyea,David Wisener,Steve Dolloff,2,17,6,1972-73
 03/06/1973,Pennsylvania,Paul O'Neil,Peter Brown,Vic Stanfield,1,3,30,1972-73
 03/06/1973,Pennsylvania,Paul O'Neil,Peter Brown,Bill Robbins,1,7,40,1972-73
-03/06/1973,Pennsylvania,David Wisener,Dave Warner,Steve Doloff,3,5,54,1972-73
+03/06/1973,Pennsylvania,David Wisener,David Warner,Steve Dolloff,3,5,54,1972-73
 11/25/1973,Bowling Green,Unknown,,,0,0,0,1973-74
 11/25/1973,Bowling Green,Unknown,,,0,0,0,1973-74
 11/25/1973,Bowling Green,Unknown,,,0,0,0,1973-74
@@ -4655,8 +4655,8 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 12/28/1973,Ohio State,Unknown,,,0,0,0,1973-74
 12/28/1973,Ohio State,Unknown,,,0,0,0,1973-74
 12/28/1973,Ohio State,Unknown,,,0,0,0,1973-74
-12/29/1973,Rensselaer,Rick Meagher,Bill Robbins,Chris Bannerman,1,14,38,1972-73
-12/29/1973,Rensselaer,Bill Robbins,Chris Bannerman,Peter Marzo,3,4,11,1972-73
+12/29/1973,Rensselaer,Rick Meagher,Bill Robbins,Chris Bannerman,1,14,38,1973-74
+12/29/1973,Rensselaer,Bill Robbins,Chris Bannerman,Peter Marzo,3,4,11,1973-74
 01/04/1974,Clarkson,Unknown,,,0,0,0,1973-74
 01/04/1974,Clarkson,Unknown,,,0,0,0,1973-74
 01/04/1974,Clarkson,Unknown,,,0,0,0,1973-74
@@ -4666,7 +4666,7 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 01/04/1974,Clarkson,Unknown,,,0,0,0,1973-74
 01/04/1974,Clarkson,Unknown,,,0,0,0,1973-74
 01/04/1974,Clarkson,Unknown,,,0,0,0,1973-74
-01/05/1974,St. Lawrence,Peter Marzo,Bill Robbins,Tony Meagher,2,0,23,1973-74
+01/05/1974,St. Lawrence,Peter Marzo,Bill Robbins,Rick Meagher,2,0,23,1973-74
 01/05/1974,St. Lawrence,John McClellan,Terry Meagher,Bill Robbins,2,0,42,1973-74
 01/05/1974,St. Lawrence,Buddy Powers,Peter Brown,Bill Bishop,2,4,26,1973-74
 01/05/1974,St. Lawrence,Mike Eruzione,Peter Brown,,2,17,31,1973-74
@@ -5160,43 +5160,43 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 02/28/1976,Northeastern,Unknown,,,0,0,0,1975-76
 02/28/1976,Northeastern,Unknown,,,0,0,0,1975-76
 02/28/1976,Northeastern,Unknown,,,0,0,0,1975-76
-03/02/1976,Cornell,Unknown,,,0,0,0,1975-76
-03/02/1976,Cornell,Unknown,,,0,0,0,1975-76
-03/02/1976,Cornell,Unknown,,,0,0,0,1975-76
-03/02/1976,Cornell,Unknown,,,0,0,0,1975-76
-03/02/1976,Cornell,Unknown,,,0,0,0,1975-76
-03/02/1976,Cornell,Unknown,,,0,0,0,1975-76
-03/02/1976,Cornell,Unknown,,,0,0,0,1975-76
-03/02/1976,Cornell,Unknown,,,0,0,0,1975-76
-03/02/1976,Cornell,Unknown,,,0,0,0,1975-76
-03/05/1976,Providence,Unknown,,,0,0,0,1975-76
-03/05/1976,Providence,Unknown,,,0,0,0,1975-76
-03/05/1976,Providence,Unknown,,,0,0,0,1975-76
-03/05/1976,Providence,Unknown,,,0,0,0,1975-76
-03/05/1976,Providence,Unknown,,,0,0,0,1975-76
-03/09/1976,Boston College,Unknown,,,0,0,0,1975-76
-03/09/1976,Boston College,Unknown,,,0,0,0,1975-76
-03/09/1976,Boston College,Unknown,,,0,0,0,1975-76
-03/09/1976,Boston College,Unknown,,,0,0,0,1975-76
-03/09/1976,Boston College,Unknown,,,0,0,0,1975-76
-03/09/1976,Boston College,Unknown,,,0,0,0,1975-76
-03/12/1976,Harvard,Unknown,,,0,0,0,1975-76
-03/12/1976,Harvard,Unknown,,,0,0,0,1975-76
-03/12/1976,Harvard,Unknown,,,0,0,0,1975-76
-03/12/1976,Harvard,Unknown,,,0,0,0,1975-76
-03/12/1976,Harvard,Unknown,,,0,0,0,1975-76
-03/12/1976,Harvard,Unknown,,,0,0,0,1975-76
-03/12/1976,Harvard,Unknown,,,0,0,0,1975-76
-03/12/1976,Harvard,Unknown,,,0,0,0,1975-76
-03/13/1976,Brown,Unknown,,,0,0,0,1975-76
-03/13/1976,Brown,Unknown,,,0,0,0,1975-76
-03/13/1976,Brown,Unknown,,,0,0,0,1975-76
-03/13/1976,Brown,Unknown,,,0,0,0,1975-76
-03/13/1976,Brown,Unknown,,,0,0,0,1975-76
-03/13/1976,Brown,Unknown,,,0,0,0,1975-76
-03/13/1976,Brown,Unknown,,,0,0,0,1975-76
-03/13/1976,Brown,Unknown,,,0,0,0,1975-76
-03/13/1976,Brown,Unknown,,,0,0,0,1975-76
+03/02/1976,Cornell,Peter Brown,Mike Eruzione,Tony Meagher,1,11,7,1975-76
+03/02/1976,Cornell,Mike Fidler,Bill Buckton,Jack O'Callahan,1,15,12,1975-76
+03/02/1976,Cornell,Peter Marzo,,,1,19,1,1975-76
+03/02/1976,Cornell,Mike Fidler,Bill Buckton,Peter Marzo,1,19,19,1975-76
+03/02/1976,Cornell,Mike Fidler,Peter Marzo,Bill Buckton,2,15,33,1975-76
+03/02/1976,Cornell,Mike Eruzione,Bob Dudley,Jerry Gryp,3,3,27,1975-76
+03/02/1976,Cornell,Peter Brown,Gary Fay,Peter Marzo,3,5,10,1975-76
+03/02/1976,Cornell,Terry Meagher,Mike Fidler,Peter Brown,3,7,47,1975-76
+03/02/1976,Cornell,Bill Buckton,Rick Meagher,Bob Sunderland,3,12,43,1975-76
+03/05/1976,Providence,Peter Marzo,Mike Fidler,Bob Sunderland,1,7,1,1975-76
+03/05/1976,Providence,Terry Meagher,Bob Dudley,Bob Sunderland,1,15,54,1975-76
+03/05/1976,Providence,Terry Meagher,Jack O'Callahan,,1,19,7,1975-76
+03/05/1976,Providence,Mike Fidler,Gary Fay,Peter Brown,2,11,15,1975-76
+03/05/1976,Providence,Terry Meagher,Jerry Gryp,Jack O'Callahan,3,5,35,1975-76
+03/09/1976,Boston College,Mike Fidler,Terry Meagher,Peter Marzo,1,16,18,1975-76
+03/09/1976,Boston College,Terry Meagher,Jerry Gryp,Mike Fidler,2,2,7,1975-76
+03/09/1976,Boston College,Mike Eruzione,Terry Meagher,Bob Dudley,3,7,7,1975-76
+03/09/1976,Boston College,Mike Eruzione,Mike Fidler,Peter Brown,3,9,34,1975-76
+03/09/1976,Boston College,Mike Fidler,Peter Brown,Gary Fay,3,13,18,1975-76
+03/09/1976,Boston College,Terry Meagher,Mike Eruzione,Bob Dudley,3,19,7,1975-76
+03/12/1976,Harvard,Terry Meagher,Peter Brown,Bill Robbins,1,6,31,1975-76
+03/12/1976,Harvard,Mike Fidler,Peter Brown,Gary Fay,1,7,57,1975-76
+03/12/1976,Harvard,Terry Meagher,Peter Brown,Bob Dudley,1,9,26,1975-76
+03/12/1976,Harvard,Bill Buckton,Peter Marzo,Mike Fidler,1,16,53,1975-76
+03/12/1976,Harvard,Bill Robbins,Mike Fidler,Terry Meagher,2,10,7,1975-76
+03/12/1976,Harvard,Rick Meagher,Jack O'Callahan,Ken Kuzyk,2,10,22,1975-76
+03/12/1976,Harvard,Peter Marzo,Bob Sunderland,,2,18,59,1975-76
+03/12/1976,Harvard,Mike Fidler,Gary Fay,Jerry Gryp,3,14,11,1975-76
+03/13/1976,Brown,Bob Dudley,Mike Eruzione,Terry Meagher,1,4,12,1975-76
+03/13/1976,Brown,Peter Brown,Mike Eruzione,Gary Fay,1,7,6,1975-76
+03/13/1976,Brown,Terry Meagher,Gary Fay,Peter Brown,1,11,28,1975-76
+03/13/1976,Brown,Ken Kuzyk,Jack O'Callahan,Jerry Gryp,2,2,5,1975-76
+03/13/1976,Brown,Rick Meagher,Mike Fidler,,2,6,8,1975-76
+03/13/1976,Brown,Mike Eruzione,Gary Fay,Mike Fidler,2,12,16,1975-76
+03/13/1976,Brown,Terry Meagher,Mike Eruzione,Bob Sunderland,2,0,0,1975-76
+03/13/1976,Brown,Mike Eruzione,Peter Marzo,Bill Robbins,2,19,25,1975-76
+03/13/1976,Brown,Bill Buckton,Mike Fidler,Gary Fay,3,19,1,1975-76
 03/26/1976,Minnesota,Ken Kuzyk,Peter Brown,Peter Marzo,2,8,7,1975-76
 03/26/1976,Minnesota,Mike Fidler,Peter Brown,Gary Fay,2,17,17,1975-76
 03/27/1976,Brown,Ken Kuzyk,Bob Sunderland,Bill Robbins,1,6,19,1975-76
@@ -5222,11 +5222,11 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 12/04/1976,New Hampshire,Steve Gibson,Mike Eruzione,Bill O'Neill,2,11,29,1976-77
 12/04/1976,New Hampshire,Mike Eruzione,John McClellan,Steve Gibson,3,10,9,1976-77
 12/08/1976,Harvard,Dave Silk,Bill O'Neill,Rick Meagher,2,11,12,1976-77
-12/08/1976,Harvard,Robert Boileau,Mike Eruzione,Marc Hetnik,2,12,19,1976-77
+12/08/1976,Harvard,Bob Boileau,Mike Eruzione,Marc Hetnik,2,12,19,1976-77
 12/08/1976,Harvard,Tony Meagher,Bill O'Neill,John Fox,OT,3,12,1976-77
 12/10/1976,Princeton,Rick Meagher,Dave Silk,,1,8,12,1976-77
 12/10/1976,Princeton,Marc Hetnik,Mike Eruzione,Dave Silk,1,19,37,1976-77
-12/10/1976,Princeton,Mike Eruzione,Robert Boileau,Marc Hetnik,2,1,46,1976-77
+12/10/1976,Princeton,Mike Eruzione,Bob Boileau,Marc Hetnik,2,1,46,1976-77
 12/10/1976,Princeton,Marc Hetnik,,,2,11,21,1976-77
 12/10/1976,Princeton,Tony Meagher,John Fox,,2,13,39,1976-77
 12/10/1976,Princeton,Dave Silk,Mike Eruzione,Bill O'Neill,2,16,30,1976-77
@@ -5238,17 +5238,17 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 12/27/1976,Minnesota Duluth,Mike Eruzione,Mickey Mullen,Bob Dudley,3,5,27,1976-77
 12/27/1976,Minnesota Duluth,Dave Silk,Bob Dudley,,3,13,4,1976-77
 12/27/1976,Minnesota Duluth,Dave Silk,Rick Meagher,Bill O'Neill,3,18,21,1976-77
-12/28/1976,Minnesota Duluth,Marc Hetnik,Robert Boileau,,1,9,58,1976-77
+12/28/1976,Minnesota Duluth,Marc Hetnik,Bob Boileau,,1,9,58,1976-77
 12/28/1976,Minnesota Duluth,Matt Marden,Dick Lamby,,2,3,19,1976-77
 12/28/1976,Minnesota Duluth,Dick Lamby,Rick Meagher,,2,15,44,1976-77
 12/28/1976,Minnesota Duluth,Dick Lamby,Gary Fay,,3,14,14,1976-77
 01/02/1977,Colgate,Mike Eruzione,Dave Silk,Jack O'Callahan,1,8,52,1976-77
 01/02/1977,Colgate,Mickey Mullen,Rick Meagher,,2,1,16,1976-77
 01/02/1977,Colgate,Rick Meagher,Mike Eruzione,Dick Lamby,2,5,31,1976-77
-01/02/1977,Colgate,Matt Marden,Robert Boileau,John McClellan,2,6,22,1976-77
+01/02/1977,Colgate,Matt Marden,Bob Boileau,John McClellan,2,6,22,1976-77
 01/02/1977,Colgate,Dick Lamby,Gary Fay,Dave Silk,2,9,47,1976-77
 01/02/1977,Colgate,Bill LeBlond,Bill O'Neill,,2,10,52,1976-77
-01/02/1977,Colgate,Robert Boileau,Matt Marden,John McClellan,2,11,7,1976-77
+01/02/1977,Colgate,Bob Boileau,Matt Marden,John McClellan,2,11,7,1976-77
 01/02/1977,Colgate,Dick Lamby,John Fox,Mike Pidgeon,2,12,48,1976-77
 01/02/1977,Colgate,Dave Silk,Rick Meagher,Dick Lamby,3,12,12,1976-77
 01/02/1977,Colgate,Bill LeBlond,John Fox,,3,13,0,1976-77
@@ -5257,7 +5257,7 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 01/03/1977,St. Lawrence,Dick Lamby,Gary Fay,Jack O'Callahan,1,10,52,1976-77
 01/03/1977,St. Lawrence,Mike Eruzione,Dave Silk,Dick Lamby,2,2,25,1976-77
 01/03/1977,St. Lawrence,Rick Meagher,Mike Eruzione,Dave Silk,2,2,39,1976-77
-01/03/1977,St. Lawrence,Marc Hetnik,Robert Boileau,Matt Marden,2,3,1,1976-77
+01/03/1977,St. Lawrence,Marc Hetnik,Bob Boileau,Matt Marden,2,3,1,1976-77
 01/03/1977,St. Lawrence,Gary Fay,Mike Eruzione,Dave Silk,2,17,5,1976-77
 01/03/1977,St. Lawrence,Tony Meagher,Mike Pidgeon,Matt Marden,3,3,53,1976-77
 01/08/1977,Cornell,Dave Silk,John McClellan,Rick Meagher,1,4,27,1976-77
@@ -5267,7 +5267,7 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 01/08/1977,Cornell,Dave Silk,Gary Fay,Mike Eruzione,3,2,2,1976-77
 01/08/1977,Cornell,Mike Eruzione,Bob Dudley,,3,9,50,1976-77
 01/08/1977,Cornell,Rick Meagher,Dave Silk,,OT,0,50,1976-77
-01/12/1977,New Hampshire,Matt Marden,Marc Hetnik,Robert Boileau,1,16,5,1976-77
+01/12/1977,New Hampshire,Matt Marden,Marc Hetnik,Bob Boileau,1,16,5,1976-77
 01/12/1977,New Hampshire,Rick Meagher,Dick Lamby,Gary Fay,2,3,46,1976-77
 01/12/1977,New Hampshire,Mike Pidgeon,Tony Meagher,,2,3,58,1976-77
 01/12/1977,New Hampshire,Dave Silk,Gary Fay,Bill O'Neill,2,10,25,1976-77
@@ -5280,22 +5280,22 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 01/14/1977,Colgate,Dick Lamby,Gary Fay,,3,14,57,1976-77
 01/18/1977,Vermont,Dave Silk,Rick Meagher,Mike Eruzione,2,14,23,1976-77
 01/18/1977,Vermont,John Fox,Dick Lamby,,3,1,44,1976-77
-01/18/1977,Vermont,Marc Hetnik,Robert Boileau,,3,16,17,1976-77
+01/18/1977,Vermont,Marc Hetnik,Bob Boileau,,3,16,17,1976-77
 01/18/1977,Vermont,John Fox,Dick Lamby,,OT,18,20,1976-77
 01/22/1977,Boston College,John Fox,Rick Meagher,Dave Silk,1,1,48,1976-77
 01/22/1977,Boston College,Tony Meagher,Bill O'Neill,Mike Pidgeon,1,9,9,1976-77
 01/22/1977,Boston College,Bill LeBlond,Rick Meagher,,2,9,58,1976-77
 01/22/1977,Boston College,Rick Meagher,John Fox,Jack O'Callahan,2,17,17,1976-77
-01/22/1977,Boston College,Robert Boileau,Marc Hetnik,,3,2,51,1976-77
+01/22/1977,Boston College,Bob Boileau,Marc Hetnik,,3,2,51,1976-77
 01/22/1977,Boston College,Rick Meagher,John Fox,Bill LeBlond,3,6,21,1976-77
-01/25/1977,Rensselaer,Marc Hetnik,Matt Marden,Robert Boileau,2,3,55,1976-77
+01/25/1977,Rensselaer,Marc Hetnik,Matt Marden,Bob Boileau,2,3,55,1976-77
 01/25/1977,Rensselaer,John Fox,Rick Meagher,Dave Silk,2,4,41,1976-77
 01/25/1977,Rensselaer,Bill LeBlond,Mickey Mullen,Mike Eruzione,3,8,3,1976-77
-01/25/1977,Rensselaer,Robert Boileau,Marc Hetnik,Bill O'Neill,3,16,30,1976-77
+01/25/1977,Rensselaer,Bob Boileau,Marc Hetnik,Bill O'Neill,3,16,30,1976-77
 01/25/1977,Rensselaer,Mike Eruzione,Rick Meagher,Dick Lamby,3,19,57,1976-77
-01/25/1977,Rensselaer,Robert Boileau,Dick Lamby,Marc Hetnik,OT,3,12,1976-77
+01/25/1977,Rensselaer,Bob Boileau,Dick Lamby,Marc Hetnik,OT,3,12,1976-77
 01/29/1977,St. Lawrence,Mike Eruzione,Gary Fay,Dick Lamby,1,2,4,1976-77
-01/29/1977,St. Lawrence,Robert Boileau,Marc Hetnik,Matt Marden,1,7,31,1976-77
+01/29/1977,St. Lawrence,Bob Boileau,Marc Hetnik,Matt Marden,1,7,31,1976-77
 01/29/1977,St. Lawrence,Rick Meagher,Dave Silk,,1,8,34,1976-77
 01/29/1977,St. Lawrence,Matt Marden,Marc Hetnik,Jack O'Callahan,2,13,41,1976-77
 01/29/1977,St. Lawrence,Gary Fay,Dick Lamby,,2,19,23,1976-77
@@ -5314,7 +5314,7 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 02/07/1977,Northeastern,Dick Lamby,Gary Fay,Matt Marden,1,13,23,1976-77
 02/07/1977,Northeastern,Rick Meagher,Dave Silk,,1,15,24,1976-77
 02/07/1977,Northeastern,Rick Meagher,Jack O'Callahan,,3,0,34,1976-77
-02/07/1977,Northeastern,Robert Boileau,Mike Pidgeon,,3,2,26,1976-77
+02/07/1977,Northeastern,Bob Boileau,Mike Pidgeon,,3,2,26,1976-77
 02/07/1977,Northeastern,Matt Marden,Dave Silk,,3,5,34,1976-77
 02/07/1977,Northeastern,Dick Lamby,Gary Fay,Mike Eruzione,3,10,46,1976-77
 02/07/1977,Northeastern,Mike Pidgeon,Jack O'Callahan,,3,13,11,1976-77
@@ -5336,10 +5336,10 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 02/14/1977,Harvard,Dave Silk,John McClellan,,2,1,3,1976-77
 02/14/1977,Harvard,Mike Eruzione,Dave Silk,Dick Lamby,2,11,8,1976-77
 02/14/1977,Harvard,John Bethel,Bob Dudley,Tony Meagher,3,5,34,1976-77
-02/19/1977,Yale,Robert Boileau,Dick Lamby,Bill O'Neill,1,1,48,1976-77
+02/19/1977,Yale,Bob Boileau,Dick Lamby,Bill O'Neill,1,1,48,1976-77
 02/19/1977,Yale,Vince Mullins,Dick Lamby,Tony Meagher,1,15,12,1976-77
-02/19/1977,Yale,Mike Eruzione,Mike Pidgeon,Robert Boileau,2,2,20,1976-77
-02/19/1977,Yale,Mike Pidgeon,Robert Boileau,Mike Eruzione,2,5,52,1976-77
+02/19/1977,Yale,Mike Eruzione,Mike Pidgeon,Bob Boileau,2,2,20,1976-77
+02/19/1977,Yale,Mike Pidgeon,Bob Boileau,Mike Eruzione,2,5,52,1976-77
 02/19/1977,Yale,Dave Silk,Mike Eruzione,Gary Fay,2,15,35,1976-77
 02/19/1977,Yale,Bill O'Neill,Mickey Mullen,John Melanson,2,18,17,1976-77
 02/19/1977,Yale,Dave Silk,Matt Marden,Rick Meagher,3,11,56,1976-77
@@ -5349,14 +5349,14 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 02/20/1977,Clarkson,Bob Dudley,Dick Lamby,,2,9,31,1976-77
 02/20/1977,Clarkson,Rick Meagher,Gary Fay,Dick Lamby,3,0,54,1976-77
 02/20/1977,Clarkson,Dave Silk,Rick Meagher,Matt Marden,3,4,6,1976-77
-02/24/1977,Northeastern,Mike Pidgeon,Robert Boileau,Jack O'Callahan,1,3,29,1976-77
+02/24/1977,Northeastern,Mike Pidgeon,Bob Boileau,Jack O'Callahan,1,3,29,1976-77
 02/24/1977,Northeastern,Mike Pidgeon,,,1,4,1,1976-77
 02/24/1977,Northeastern,Matt Marden,Rick Meagher,Dave Silk,1,6,28,1976-77
 02/24/1977,Northeastern,John Bethel,Mike Eruzione,Rick Meagher,1,8,8,1976-77
-02/24/1977,Northeastern,Mike Pidgeon,Robert Boileau,Mike Eruzione,2,1,20,1976-77
+02/24/1977,Northeastern,Mike Pidgeon,Bob Boileau,Mike Eruzione,2,1,20,1976-77
 02/24/1977,Northeastern,John Melanson,Dick Lamby,Gary Fay,3,4,14,1976-77
 02/24/1977,Northeastern,Dave Silk,Gary Fay,Dick Lamby,3,8,59,1976-77
-02/26/1977,Boston College,Robert Boileau,,,1,4,5,1976-77
+02/26/1977,Boston College,Bob Boileau,,,1,4,5,1976-77
 02/26/1977,Boston College,Mike Eruzione,Mike Pidgeon,,1,8,47,1976-77
 02/26/1977,Boston College,Rick Meagher,Matt Marden,,1,18,58,1976-77
 02/26/1977,Boston College,Mike Eruzione,Dick Lamby,Mike Pidgeon,2,1,43,1976-77
@@ -5380,7 +5380,7 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 03/08/1977,Boston College,Rick Meagher,Dick Lamby,,3,16,0,1976-77
 03/08/1977,Boston College,Rick Meagher,Matt Marden,,3,17,27,1976-77
 03/11/1977,Clarkson,Rick Meagher,Dick Lamby,Gary Fay,2,5,9,1976-77
-03/11/1977,Clarkson,Marc Hetnik,Robert Boileau,John McClellan,2,6,8,1976-77
+03/11/1977,Clarkson,Marc Hetnik,Bob Boileau,John McClellan,2,6,8,1976-77
 03/11/1977,Clarkson,Mickey Mullen,John Melanson,Dick Lamby,2,14,0,1976-77
 03/11/1977,Clarkson,Bob Dudley,Tony Meagher,,3,7,46,1976-77
 03/11/1977,Clarkson,Mike Eruzione,,,3,16,22,1976-77
@@ -5410,15 +5410,15 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 11/22/1977,Merrimack,Dave Silk,Mark Fidler,Dick Lamby,2,0,28,1977-78
 11/22/1977,Merrimack,Mickey Mullen,Jack O'Callahan,Paul Miller,2,6,5,1977-78
 11/22/1977,Merrimack,Dave Silk,Bill O'Neill,Bill LeBlond,2,7,38,1977-78
-11/22/1977,Merrimack,Matt Marden,Dave Silk,Robert Boileau,2,10,56,1977-78
+11/22/1977,Merrimack,Matt Marden,Dave Silk,Bob Boileau,2,10,56,1977-78
 11/22/1977,Merrimack,Dave Silk,Mark Fidler,Dick Lamby,2,18,35,1977-78
 11/22/1977,Merrimack,Bill LeBlond,Paul Miller,Mickey Mullen,3,3,7,1977-78
-11/22/1977,Merrimack,Dick Lamby,Bill Cotter,Robert Boileau,3,3,50,1977-78
+11/22/1977,Merrimack,Dick Lamby,Bill Cotter,Bob Boileau,3,3,50,1977-78
 11/22/1977,Merrimack,John Bethel,Bill Cotter,Mark Fidler,3,5,36,1977-78
-11/22/1977,Merrimack,Matt Marden,Robert Boileau,Bill O'Neill,3,6,59,1977-78
-11/22/1977,Merrimack,Dave Silk,Tim Kimball,Robert Boileau,3,17,58,1977-78
+11/22/1977,Merrimack,Matt Marden,Bob Boileau,Bill O'Neill,3,6,59,1977-78
+11/22/1977,Merrimack,Dave Silk,Tim Kimball,Bob Boileau,3,17,58,1977-78
 11/27/1977,Providence,Tony Meagher,Marc Hetnik,,2,9,33,1977-78
-11/27/1977,Providence,Dave Silk,Robert Boileau,Matt Marden,2,14,48,1977-78
+11/27/1977,Providence,Matt Marden,Bob Boileau,Dave Silk,2,14,48,1977-78
 11/27/1977,Providence,Paul Miller,Mickey Mullen,Daryl MacLeod,3,5,20,1977-78
 11/27/1977,Providence,John Bethel,Jack O'Callahan,Mark Fidler,3,6,56,1977-78
 11/27/1977,Providence,Dick Lamby,,,3,19,18,1977-78
@@ -5426,40 +5426,40 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 11/30/1977,Dartmouth,Daryl MacLeod,Bill LeBlond,Bill Cotter,3,0,0,1977-78
 11/30/1977,Dartmouth,Bill Cotter,Paul Miller,Daryl MacLeod,3,0,0,1977-78
 12/03/1977,New Hampshire,Dave Silk,Dick Lamby,Mark Fidler,1,2,29,1977-78
-12/03/1977,New Hampshire,John Bethel,Tony Meagher,Robert Boileau,1,6,45,1977-78
+12/03/1977,New Hampshire,John Bethel,Tony Meagher,Bob Boileau,1,6,45,1977-78
 12/03/1977,New Hampshire,Mark Fidler,Jack O'Callahan,Dick Lamby,2,4,39,1977-78
 12/03/1977,New Hampshire,Dave Silk,,,3,14,3,1977-78
 12/03/1977,New Hampshire,Daryl MacLeod,,,3,15,32,1977-78
-12/03/1977,New Hampshire,Robert Boileau,Dick Lamby,,3,16,17,1977-78
-12/07/1977,Harvard,John Bethel,Robert Boileau,Marc Hetnik,1,1,14,1977-78
+12/03/1977,New Hampshire,Bob Boileau,Dick Lamby,,3,16,17,1977-78
+12/07/1977,Harvard,John Bethel,Bob Boileau,Marc Hetnik,1,1,14,1977-78
 12/07/1977,Harvard,Jack O'Callahan,Mark Fidler,,2,2,22,1977-78
 12/07/1977,Harvard,Dick Lamby,Mark Fidler,Dave Silk,2,3,35,1977-78
 12/07/1977,Harvard,John Bethel,Dave Silk,Jack O'Callahan,3,16,23,1977-78
 12/27/1977,Air Force,Paul Miller,Dave Silk,Dick Lamby,1,12,22,1977-78
-12/27/1977,Air Force,Marc Hetnik,Robert Boileau,John Bethel,2,11,27,1977-78
+12/27/1977,Air Force,Marc Hetnik,Bob Boileau,John Bethel,2,11,27,1977-78
 12/27/1977,Air Force,Mark Fidler,Dave Silk,,2,12,7,1977-78
-12/27/1977,Air Force,Jack O'Callahan,Dave Silk,Robert Boileau,2,14,38,1977-78
+12/27/1977,Air Force,Jack O'Callahan,Dave Silk,Bob Boileau,2,14,38,1977-78
 12/27/1977,Air Force,John Bethel,Mark Fidler,Jack O'Callahan,3,3,56,1977-78
 12/27/1977,Air Force,John Fox,Jack O'Callahan,Tony Meagher,3,14,31,1977-78
 12/27/1977,Air Force,Jack O'Callahan,Dick Lamby,Tony Meagher,3,14,48,1977-78
-12/27/1977,Air Force,Robert Boileau,,,3,19,33,1977-78
-12/29/1977,Michigan State,Matt Marden,Robert Boileau,Dave Silk,1,0,23,1977-78
-12/29/1977,Michigan State,Robert Boileau,Matt Marden,Bill O'Neill,1,4,53,1977-78
+12/27/1977,Air Force,Bob Boileau,,,3,19,33,1977-78
+12/29/1977,Michigan State,Matt Marden,Bob Boileau,Dave Silk,1,0,23,1977-78
+12/29/1977,Michigan State,Bob Boileau,Matt Marden,Bill O'Neill,1,4,53,1977-78
 12/29/1977,Michigan State,Dave Silk,Dick Lamby,John Bethel,1,6,18,1977-78
 12/29/1977,Michigan State,John Melanson,Dick Lamby,Marc Hetnik,2,16,3,1977-78
 12/29/1977,Michigan State,Bill LeBlond,Bill Cotter,,3,4,11,1977-78
 12/29/1977,Michigan State,Matt Marden,Dick Lamby,Dave Silk,3,17,8,1977-78
 12/29/1977,Michigan State,Dave Silk,Marc Hetnik,Matt Marden,3,19,53,1977-78
-12/30/1977,Michigan State,John Melanson,Robert Boileau,Marc Hetnik,1,15,4,1977-78
+12/30/1977,Michigan State,John Melanson,Bob Boileau,Marc Hetnik,1,15,4,1977-78
 12/30/1977,Michigan State,Paul Miller,Dave Silk,,2,13,42,1977-78
 12/30/1977,Michigan State,Dave Silk,Dick Lamby,Jack O'Callahan,2,18,10,1977-78
 12/30/1977,Michigan State,Mark Fidler,Bill LeBlond,Bill O'Neill,3,8,33,1977-78
 12/30/1977,Michigan State,Matt Marden,Dave Silk,Paul Miller,3,11,12,1977-78
 12/30/1977,Michigan State,Dave Silk,Paul Miller,,3,11,54,1977-78
-01/04/1978,Cornell,Robert Boileau,John Bethel,,1,1,39,1977-78
+01/04/1978,Cornell,Bob Boileau,John Bethel,,1,1,39,1977-78
 01/04/1978,Cornell,Dave Silk,John Bethel,Mark Fidler,2,2,8,1977-78
 01/04/1978,Cornell,Marc Hetnik,John Bethel,,2,7,9,1977-78
-01/04/1978,Cornell,Bill LeBlond,Robert Boileau,,2,9,34,1977-78
+01/04/1978,Cornell,Bill LeBlond,Bob Boileau,,2,9,34,1977-78
 01/04/1978,Cornell,John Bethel,Mark Fidler,Jack O'Callahan,2,18,53,1977-78
 01/04/1978,Cornell,Paul Miller,,,3,14,52,1977-78
 01/07/1978,Princeton,Mark Fidler,John Bethel,Tim Kimball,1,6,35,1977-78
@@ -5526,10 +5526,10 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 02/06/1978,Boston College,Todd Johnson,Dick Lamby,,1,14,41,1977-78
 02/06/1978,Boston College,Tony Meagher,Dick Lamby,Jack O'Callahan,1,17,30,1977-78
 02/06/1978,Boston College,John Bethel,Mark Fidler,Jack O'Callahan,2,1,27,1977-78
-02/06/1978,Boston College,Tony Meagher,Robert Boileau,,2,2,0,1977-78
-02/06/1978,Boston College,Robert Boileau,Scott Nieland,Jack O'Callahan,2,14,37,1977-78
+02/06/1978,Boston College,Tony Meagher,Bob Boileau,,2,2,0,1977-78
+02/06/1978,Boston College,Bob Boileau,Scott Nieland,Jack O'Callahan,2,14,37,1977-78
 02/06/1978,Boston College,Dick Lamby,Mickey Mullen,Daryl MacLeod,2,17,2,1977-78
-02/06/1978,Boston College,Robert Boileau,Todd Johnson,,3,2,18,1977-78
+02/06/1978,Boston College,Bob Boileau,Todd Johnson,,3,2,18,1977-78
 02/06/1978,Boston College,Mark Fidler,Tony Meagher,John Bethel,3,3,25,1977-78
 02/06/1978,Boston College,John Melanson,Bill Cotter,Dick Lamby,3,6,43,1977-78
 02/06/1978,Boston College,Paul Miller,Tim Kimball,Bill Cotter,3,16,57,1977-78
@@ -5538,8 +5538,8 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 02/16/1978,Boston College,John Melanson,Marc Hetnik,,2,0,43,1977-78
 02/16/1978,Boston College,Mark Fidler,,,2,7,8,1977-78
 02/16/1978,Boston College,Dave Silk,Jack O'Callahan,Dick Lamby,2,13,0,1977-78
-02/16/1978,Boston College,Paul Miller,Dick Lamby,Robert Boileau,2,18,19,1977-78
-02/16/1978,Boston College,Robert Boileau,Paul Miller,Daryl MacLeod,3,2,11,1977-78
+02/16/1978,Boston College,Paul Miller,Dick Lamby,Bob Boileau,2,18,19,1977-78
+02/16/1978,Boston College,Bob Boileau,Paul Miller,Daryl MacLeod,3,2,11,1977-78
 02/16/1978,Boston College,Dave Silk,Jack O'Callahan,Dick Lamby,3,6,46,1977-78
 02/16/1978,Boston College,Paul Miller,Daryl MacLeod,Bill O'Neill,3,14,0,1977-78
 02/16/1978,Boston College,John Bethel,Mark Fidler,,3,18,45,1977-78
@@ -5553,13 +5553,13 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 02/22/1978,Northeastern,Dave Silk,Jack O'Callahan,Dick Lamby,2,11,27,1977-78
 02/22/1978,Northeastern,Marc Hetnik,Bill LeBlond,Jack O'Callahan,3,2,1,1977-78
 02/22/1978,Northeastern,Dave Silk,Jack O'Callahan,Mark Fidler,3,15,21,1977-78
-02/22/1978,Northeastern,Marc Hetnik,Robert Boileau,Bill LeBlond,3,19,46,1977-78
+02/22/1978,Northeastern,Marc Hetnik,Bob Boileau,Bill LeBlond,3,19,46,1977-78
 02/25/1978,Colgate,Mickey Mullen,Marc Hetnik,Paul Miller,1,15,31,1977-78
 02/25/1978,Colgate,Daryl MacLeod,Paul Miller,Mickey Mullen,2,3,53,1977-78
 02/25/1978,Colgate,Matt Marden,Dave Silk,Marc Hetnik,2,17,56,1977-78
-02/25/1978,Colgate,Tony Meagher,Mark Fidler,Robert Boileau,3,2,18,1977-78
+02/25/1978,Colgate,Tony Meagher,Mark Fidler,Bob Boileau,3,2,18,1977-78
 02/25/1978,Colgate,Paul Miller,Mark Fidler,Jack O'Callahan,3,19,49,1977-78
-02/25/1978,Colgate,Robert Boileau,Mark Fidler,Tony Meagher,OT,4,2,1977-78
+02/25/1978,Colgate,Bob Boileau,Mark Fidler,Tony Meagher,OT,4,2,1977-78
 03/01/1978,Harvard,Jack O'Callahan,Dave Silk,Dick Lamby,1,4,17,1977-78
 03/01/1978,Harvard,Mickey Mullen,Paul Miller,Daryl MacLeod,1,7,12,1977-78
 03/01/1978,Harvard,Mickey Mullen,Bill LeBlond,,2,3,18,1977-78
@@ -5575,10 +5575,10 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 03/04/1978,Vermont,Mark Fidler,John Bethel,Tony Meagher,3,16,8,1977-78
 03/07/1978,New Hampshire,Mark Fidler,Tony Meagher,,1,1,58,1977-78
 03/07/1978,New Hampshire,Tony Meagher,Dick Lamby,Jim Craig,2,8,3,1977-78
-03/07/1978,New Hampshire,Bill O'Neill,Robert Boileau,Marc Hetnik,3,5,1,1977-78
+03/07/1978,New Hampshire,Bill O'Neill,Bob Boileau,Marc Hetnik,3,5,1,1977-78
 03/07/1978,New Hampshire,Bill O'Neill,Bill LeBlond,Paul Miller,3,6,58,1977-78
 03/07/1978,New Hampshire,Tony Meagher,John Bethel,,3,10,2,1977-78
-03/07/1978,New Hampshire,Robert Boileau,Bill LeBlond,Dave Silk,OT,7,21,1977-78
+03/07/1978,New Hampshire,Bob Boileau,Bill LeBlond,Dave Silk,OT,7,21,1977-78
 03/10/1978,Providence,Paul Miller,Dick Lamby,Jack O'Callahan,2,14,33,1977-78
 03/11/1978,Brown,Jack O'Callahan,Paul Miller,Mickey Mullen,1,15,1,1977-78
 03/11/1978,Brown,Mark Fidler,Tony Meagher,John Bethel,1,16,43,1977-78
@@ -5601,7 +5601,7 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 03/25/1978,Boston College,Mark Fidler,Dick Lamby,Jack O'Callahan,1,0,38,1977-78
 03/25/1978,Boston College,Dave Silk,Jack O'Callahan,,1,14,44,1977-78
 03/25/1978,Boston College,Tony Meagher,Dick Lamby,,1,17,24,1977-78
-03/25/1978,Boston College,Tony Meagher,Robert Boileau,Marc Hetnik,2,7,5,1977-78
+03/25/1978,Boston College,Tony Meagher,Bob Boileau,Marc Hetnik,2,7,5,1977-78
 03/25/1978,Boston College,Mark Fidler,Dave Silk,Dick Lamby,3,1,1,1977-78
 11/18/1978,Toronto,John Fox,Bill Cotter,Bill Whelton,1,3,44,1978-79
 11/18/1978,Toronto,Bill LeBlond,Paul Miller,Bill O'Neill,1,11,1,1978-79
@@ -5672,9 +5672,9 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 01/16/1979,New Hampshire,Tony Meagher,Marc Hetnik,Bill LeBlond,3,2,0,1978-79
 01/16/1979,New Hampshire,Mark Fidler,John Bethel,Bill LeBlond,3,5,35,1978-79
 01/20/1979,Boston College,Paul Miller,Grant Goegan,Mickey Mullen,1,10,40,1978-79
-01/20/1979,Boston College,Marc Hetnik,Bill LeBlond,Robert Boileau,1,17,56,1978-79
+01/20/1979,Boston College,Marc Hetnik,Bill LeBlond,Bob Boileau,1,17,56,1978-79
 01/20/1979,Boston College,Tony Meagher,John Bethel,Mark Fidler,1,19,25,1978-79
-01/20/1979,Boston College,Tony Meagher,Robert Boileau,Marc Hetnik,2,17,52,1978-79
+01/20/1979,Boston College,Tony Meagher,Bob Boileau,Marc Hetnik,2,17,52,1978-79
 01/24/1979,Rensselaer,Daryl MacLeod,Todd Johnson,Bill Cotter,1,9,12,1978-79
 01/24/1979,Rensselaer,Paul Miller,Grant Goegan,Mickey Mullen,1,14,52,1978-79
 01/24/1979,Rensselaer,Daryl MacLeod,Todd Johnson,Bill Cotter,2,10,55,1978-79
@@ -5717,14 +5717,14 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 02/18/1979,Clarkson,Marc Hetnik,Bill LeBlond,Tony Meagher,3,9,18,1978-79
 02/21/1979,Northeastern,Mark Fidler,Dave Silk,Jack O'Callahan,1,11,21,1978-79
 02/21/1979,Northeastern,Todd Johnson,Bill Cotter,,1,13,9,1978-79
-02/21/1979,Northeastern,Tim Kimball,Rob Davies,Robert Boileau,2,9,41,1978-79
+02/21/1979,Northeastern,Tim Kimball,Rob Davies,Bob Boileau,2,9,41,1978-79
 02/21/1979,Northeastern,Grant Goegan,Jack O'Callahan,Rob Davies,2,16,16,1978-79
 02/21/1979,Northeastern,Paul Miller,Marc Hetnik,Mickey Mullen,3,8,48,1978-79
 02/21/1979,Northeastern,Jack O'Callahan,Mark Fidler,Dave Silk,3,8,48,1978-79
 02/24/1979,New Hampshire,Todd Johnson,Daryl MacLeod,Bill Cotter,1,6,7,1978-79
 02/24/1979,New Hampshire,Mickey Mullen,Marc Hetnik,Paul Miller,1,16,56,1978-79
 02/24/1979,New Hampshire,Dave Silk,Paul Miller,Mark Fidler,3,19,0,1978-79
-02/27/1979,Boston College,Robert Boileau,Rob Davies,Mickey Mullen,2,3,52,1978-79
+02/27/1979,Boston College,Bob Boileau,Rob Davies,Mickey Mullen,2,3,52,1978-79
 02/27/1979,Boston College,Jack O'Callahan,Dave Silk,Marc Hetnik,2,15,7,1978-79
 02/27/1979,Boston College,Tony Meagher,Grant Goegan,Marc Hetnik,3,10,32,1978-79
 03/03/1979,Vermont,Tony Meagher,,,1,8,51,1978-79
@@ -5732,12 +5732,12 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 03/03/1979,Vermont,Mark Fidler,Dave Silk,Paul Miller,3,12,15,1978-79
 03/06/1979,Vermont,John Bethel,Tony Meagher,Dave Silk,2,14,54,1978-79
 03/06/1979,Vermont,John Bethel,Mark Fidler,,2,19,52,1978-79
-03/06/1979,Vermont,Rob Davies,Robert Boileau,Mickey Mullen,3,6,58,1978-79
+03/06/1979,Vermont,Rob Davies,Bob Boileau,Mickey Mullen,3,6,58,1978-79
 03/06/1979,Vermont,John Bethel,Dave Silk,,3,19,45,1978-79
 03/09/1979,Dartmouth,Mark Fidler,Bill Whelton,Jack O'Callahan,2,1,31,1978-79
 03/09/1979,Dartmouth,Mickey Mullen,Bill O'Neill,Rob Davies,2,9,54,1978-79
 03/09/1979,Dartmouth,Mickey Mullen,Paul Miller,Bill LeBlond,2,15,48,1978-79
-03/10/1979,Cornell,Robert Boileau,Rob Davies,,1,16,1,1978-79
+03/10/1979,Cornell,Bob Boileau,Rob Davies,,1,16,1,1978-79
 03/10/1979,Cornell,Mark Fidler,Tony Meagher,,2,1,51,1978-79
 03/10/1979,Cornell,Tony Meagher,Mark Fidler,Paul Miller,2,12,26,1978-79
 03/10/1979,Cornell,Bill Cotter,Scott Nieland,,3,3,29,1978-79
@@ -6022,16 +6022,16 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 12/29/1981,Denver,Mark Pierog,Marc Sinclair,George Klapes,3,18,50,1981-82
 12/30/1981,Denver,Rob Davies,Bruce Milton,,1,15,35,1981-82
 12/30/1981,Denver,T.J. Connolly,Denis LaGarde,Jerry August,2,13,40,1981-82
-12/30/1981,Denver,Fred Baker,Dan Carnevale,Bob Darling,3,4,45,1981-82
+12/30/1981,Denver,Fred Barker,Dan Carnevale,Bob Darling,3,4,45,1981-82
 12/30/1981,Denver,Paul Fenton,Tom O'Regan,Bob Darling,3,15,1,1981-82
 12/30/1981,Denver,Chris Mays,Cesare Carlacci,Tim Little,3,15,25,1981-82
 01/02/1982,North Dakota,Bob Darling,Rob Davies,Bruce Milton,2,10,41,1981-82
 01/02/1982,North Dakota,George Klapes,Marc Sinclair,,3,15,9,1981-82
-01/06/1982,Dartmouth,Fred Baker,Dan Carnevale,Bob Darling,1,16,44,1981-82
+01/06/1982,Dartmouth,Fred Barker,Dan Carnevale,Bob Darling,1,16,44,1981-82
 01/06/1982,Dartmouth,Dan Carnevale,Rob Davies,Paul Fenton,2,19,22,1981-82
 01/06/1982,Dartmouth,Rob Davies,Jerry August,Chris Mays,2,19,37,1981-82
 01/09/1982,Boston College,George Klapes,Rob Davies,,1,8,33,1981-82
-01/09/1982,Boston College,Dan Carnevale,Fred Baker,T.J. Connolly,1,16,29,1981-82
+01/09/1982,Boston College,Dan Carnevale,Fred Barker,T.J. Connolly,1,16,29,1981-82
 01/09/1982,Boston College,Marc Sinclair,,,3,2,58,1981-82
 01/13/1982,New Hampshire,Rob Davies,T.J. Connolly,,1,11,4,1981-82
 01/13/1982,New Hampshire,Bob Darling,Tom O'Regan,Bruce Milton,2,4,35,1981-82
@@ -6065,7 +6065,7 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 01/27/1982,Northeastern,Marc Sinclair,Tom O'Regan,Jerry August,3,0,39,1981-82
 01/27/1982,Northeastern,Paul Fenton,Mark Pierog,Bob Darling,3,2,38,1981-82
 01/29/1982,Vermont,Paul Fenton,Bruce Milton,Rob Davies,1,19,36,1981-82
-01/29/1982,Vermont,Tom O'Regan,Bob Barrett,Bruce Milton,2,6,15,1981-82
+01/29/1982,Vermont,Tom O'Regan,Bob Darling,Bruce Milton,2,6,15,1981-82
 01/29/1982,Vermont,Paul Fenton,Rob Davies,Bob Darling,2,16,18,1981-82
 01/29/1982,Vermont,Mark Pierog,Marc Sinclair,,3,3,46,1981-82
 01/29/1982,Vermont,Bob Darling,Bruce Milton,Marc Sinclair,3,12,42,1981-82
@@ -6077,7 +6077,7 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 02/01/1982,Harvard,Bob Darling,Paul Fenton,Rob Davies,3,6,38,1981-82
 02/01/1982,Harvard,Bob Darling,Bruce Milton,Kevin Mutch,3,14,58,1981-82
 02/05/1982,Colgate,Bob Darling,Tom O'Regan,Marc Sinclair,1,7,8,1981-82
-02/05/1982,Colgate,Fred Baker,Tim Little,Joe Delorey,3,2,48,1981-82
+02/05/1982,Colgate,Fred Barker,Tim Little,Joe Delorey,3,2,48,1981-82
 02/05/1982,Colgate,Paul Fenton,Bruce Milton,Kevin Mutch,3,12,38,1981-82
 02/08/1982,Boston College,Tom O'Regan,Mark Pierog,,1,13,6,1981-82
 02/08/1982,Boston College,Mark Pierog,Tom O'Regan,,1,18,22,1981-82
@@ -6085,7 +6085,7 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 02/13/1982,New Hampshire,Dan Carnevale,Tim Little,T.J. Connolly,3,8,33,1981-82
 02/17/1982,Princeton,Paul Fenton,Dan Carnevale,Tim Little,1,2,45,1981-82
 02/17/1982,Princeton,Jerry August,Tom O'Regan,Joe Delorey,1,16,25,1981-82
-02/17/1982,Princeton,Fred Baker,Dan Carnevale,Kevin Mutch,2,9,37,1981-82
+02/17/1982,Princeton,Fred Barker,Dan Carnevale,Kevin Mutch,2,9,37,1981-82
 02/17/1982,Princeton,Mark Pierog,Tom O'Regan,Jerry August,2,11,3,1981-82
 02/17/1982,Princeton,Tom O'Regan,Jerry August,Rob Davies,2,14,47,1981-82
 02/17/1982,Princeton,Bob Darling,Tom O'Regan,Jerry August,3,7,44,1981-82
@@ -6105,7 +6105,7 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 02/27/1982,Brown,Tom O'Regan,Joe Delorey,Rob Davies,2,9,59,1981-82
 02/27/1982,Brown,George Klapes,Bruce Milton,,2,14,30,1981-82
 02/27/1982,Brown,Rob Davies,Kevin Mutch,T.J. Connolly,2,15,31,1981-82
-02/27/1982,Brown,Tim Little,Kevin Mutch,Fred Baker,3,19,56,1981-82
+02/27/1982,Brown,Tim Little,Kevin Mutch,Fred Barker,3,19,56,1981-82
 03/03/1982,Boston College,Chris Mays,Kevin Mutch,Cesare Carlacci,1,9,13,1981-82
 03/03/1982,Boston College,Bob Darling,Tom O'Regan,Kevin Mutch,1,12,42,1981-82
 03/03/1982,Boston College,Rob Davies,Jerry August,Bruce Milton,1,15,51,1981-82
@@ -7414,7 +7414,7 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 10/27/1990,Rensselaer,Ed Ronan,David Tomlinson,,1,13,53,1990-91
 10/27/1990,Rensselaer,David Sacco,,,2,13,7,1990-91
 10/27/1990,Rensselaer,Keith Tkachuk,Ed Ronan,Alexandre Legault,2,14,24,1990-91
-10/27/1990,Rensselaer,Keith Tkachuk,Joe Sacco,Scott Lachance,3,3,10,1990-91
+10/27/1990,Rensselaer,Keith Tkachuk,David Sacco,Scott Lachance,3,3,10,1990-91
 10/27/1990,Rensselaer,Kevin O'Sullivan,Mark Bavis,,3,5,7,1990-91
 10/27/1990,Rensselaer,Petteri Koskimäki,Shawn McEachern,,3,19,59,1990-91
 11/03/1990,Colgate,David Tomlinson,Ed Ronan,Peter Ahola,1,5,47,1990-91
@@ -7666,7 +7666,7 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 11/15/1991,Maine,Tom Dion,Mike Bavis,Mike Pomichter,2,17,21,1991-92
 11/15/1991,Maine,Jon Pratt,Doug Friedman,,2,18,59,1991-92
 11/15/1991,Maine,Mike Prendergast,Mark Bavis,,3,19,39,1991-92
-11/16/1991,Maine,John Jacques,David Sacco,Adrian Aucoin,1,6,29,1991-92
+11/16/1991,Maine,Jon Jacques,David Sacco,Adrian Aucoin,1,6,29,1991-92
 11/22/1991,Providence,Nick Vachon,Mike Pomichter,,1,9,15,1991-92
 11/22/1991,Providence,Kaj Linna,Tom Dion,David Sacco,1,12,57,1991-92
 11/22/1991,Providence,Mark Brownschidle,John Lilley,,1,15,22,1991-92
@@ -7806,7 +7806,7 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 10/31/1992,Colgate,Doug Friedman,Kaj Linna,Rich Brennan,2,3,56,1992-93
 10/31/1992,Colgate,Mike Prendergast,David Sacco,,2,14,52,1992-93
 10/31/1992,Colgate,Mark Bavis,Doug Friedman,Jon Pratt,2,18,31,1992-93
-11/06/1992,Rensselaer,Jacques Joubert,David Sacco ,John Lilley ,1,12,24,1992-93
+11/06/1992,Rensselaer,Jacques Joubert,David Sacco,John Lilley ,1,12,24,1992-93
 11/06/1992,Rensselaer,Mike Prendergast,David Sacco,,1,18,2,1992-93
 11/13/1992,Northeastern,Doug Friedman,Jon Pratt,,1,2,31,1992-93
 11/13/1992,Northeastern,Jacques Joubert,Dan Donato,,1,4,33,1992-93
@@ -8239,11 +8239,11 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 11/22/1994,Harvard,Mike Grier,Chris O'Sullivan,Steve Thornton,2,13,14,1994-95
 11/22/1994,Harvard,Kenny Rausch,Mike Prendergast,Jacques Joubert,2,15,58,1994-95
 11/25/1994,Princeton,Chris Kelleher,Steve Thornton,,1,1,42,1994-95
-11/25/1994,Princeton,Jacques Joubert,Rich Brennen,Chris Kelleher,1,0,0,1994-95
+11/25/1994,Princeton,Jacques Joubert,Rich Brennan,Chris Kelleher,1,0,0,1994-95
 11/25/1994,Princeton,Mike Prendergast,Jacques Joubert,Jon Coleman,1,0,0,1994-95
 11/25/1994,Princeton,Jacques Joubert,Kaj Linna,Jon Coleman,2,5,37,1994-95
 11/25/1994,Princeton,Bill Pierce,,,3,7,55,1994-95
-11/25/1994,Princeton,Chris O’Sullivan,Jon Coleman,Kaj Linna,3,9,31,1994-95
+11/25/1994,Princeton,Chris O'Sullivan,Jon Coleman,Kaj Linna,3,9,31,1994-95
 11/27/1994,Maine,Shawn Bates,Bob Lachance,Bill Pierce,2,5,34,1994-95
 11/27/1994,Maine,Chris O'Sullivan,Kaj Linna,Mike Grier,2,9,35,1994-95
 11/27/1994,Maine,Mike Grier,Chris O'Sullivan,Steve Thornton,2,13,53,1994-95
@@ -8285,10 +8285,10 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 12/30/1994,Western Michigan,Jacques Joubert,Jay Pandolfo,Bob Lachance,3,5,16,1994-95
 12/30/1994,Western Michigan,Kenny Rausch,Rich Brennan,Jay Pandolfo,3,14,2,1994-95
 12/30/1994,Western Michigan,Jon Coleman,Steve Thornton,,3,19,45,1994-95
-12/31/1994,Minnesota,Jay Pandolfo,Rich Brennan,Chris O’Sullivan,1,16,56,1994-95
-12/31/1994,Minnesota,Kenny Rauch,Matt Wright,Chris Drury,3,7,40,1994-95
-12/31/1994,Minnesota,Chris O’Sullivan,Mike Prendergast,,3,9,3,1994-95
-12/31/1994,Minnesota,Kenny Rauch,Chris Drury,,OT,7,2,1994-95
+12/31/1994,Minnesota,Jay Pandolfo,Rich Brennan,Chris O'Sullivan,1,16,56,1994-95
+12/31/1994,Minnesota,Kenny Rausch,Matt Wright,Chris Drury,3,7,40,1994-95
+12/31/1994,Minnesota,Chris O'Sullivan,Mike Prendergast,,3,9,3,1994-95
+12/31/1994,Minnesota,Kenny Rausch,Chris Drury,,OT,7,2,1994-95
 01/06/1995,New Hampshire,Mike Prendergast,Jay Pandolfo,Chris Kelleher,1,5,31,1994-95
 01/06/1995,New Hampshire,Chris Drury,Jay Pandolfo,Doug Wood,1,11,44,1994-95
 01/06/1995,New Hampshire,Shawn Bates,Doug Wood,,1,12,40,1994-95
@@ -8519,7 +8519,7 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 12/28/1995,Princeton,Bob Lachance,Doug Wood,Matt Wright,2,6,36,1995-96
 12/28/1995,Princeton,Matt Wright,Jon Coleman,Dan Ronan,3,1,10,1995-96
 12/28/1995,Princeton,Jay Pandolfo,Matt Wright,Bob Lachance,3,8,5,1995-96
-12/28/1995,Princeton,Rich Algier,Chris O'Sullivan,Shawn Bates,3,13,7,1995-96
+12/28/1995,Princeton,Rich Alger,Chris O'Sullivan,Shawn Bates,3,13,7,1995-96
 12/29/1995,Notre Dame,Matt Wright,Jay Pandolfo,Scott King,1,19,56,1995-96
 12/29/1995,Notre Dame,Scott King,Jay Pandolfo,Matt Wright,2,4,0,1995-96
 12/29/1995,Notre Dame,Doug Wood,Chris O'Sullivan,Brendan Walsh,2,6,6,1995-96
@@ -9004,7 +9004,7 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 11/06/1998,Princeton,Mike Pandolfo,,,1,18,48,1998-99
 11/06/1998,Princeton,Chris Heron,Russ Bartlett,Nick Gillis,2,9,37,1998-99
 11/06/1998,Princeton,Chris Dyment,Albie O'Connell,Mike Pandolfo,2,15,58,1998-99
-11/06/1998,Princeton,Mike Pandolfo,Jack Baker,Dave LoPresti,2,17,7,1998-99
+11/06/1998,Princeton,Mike Pandolfo,Jack Baker,David LoPresti,2,17,7,1998-99
 11/06/1998,Princeton,Russ Bartlett,Chris Heron,Juha Vuori,3,6,16,1998-99
 11/06/1998,Princeton,Tommi Degerman,Bobby Hanson,Dan Ronan,3,7,47,1998-99
 11/06/1998,Princeton,Dan Cavanaugh,Jack Baker,Dan Ronan,3,10,44,1998-99
