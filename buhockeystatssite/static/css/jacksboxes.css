@@ -1359,3 +1359,10 @@
     margin-top: -12px;
     font-style: italic;
 }
+
+.my-usage-unique {
+    text-align: center;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}

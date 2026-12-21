@@ -225,6 +225,12 @@ function buildPlayerUsage()
     const usage = Object.entries(getPlayerUsage()).sort((a, b) =>
         b[1].count - a[1].count || a[1].firstGame - b[1].firstGame || a[0].localeCompare(b[0]));
 
+    const unique = document.getElementById("myUniquePlayers");
+    if (unique)
+    {
+        unique.textContent = usage.length;
+    }
+
     if (usage.length === 0)
     {
         const empty = document.createElement("div");
