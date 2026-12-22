@@ -12,7 +12,7 @@
 01/26/1923,Boston College,Adolphus Provost,D,,1,0,1,1922-23
 01/26/1923,Boston College,Joseph Almer,F,,1,0,1,1922-23
 02/07/1923,Boston College,George Sterling,F,,1,0,1,1922-23
-02/07/1923,Boston College,Joseph Almer,F,,1,0,1,1922-23
+02/07/1923,Boston College,Joseph Almer,F,,1,1,2,1922-23
 02/08/1923,New Haven Club,Joseph Almer,F,,1,0,1,1922-23
 02/24/1923,Bates,Morey Kontoff,D,,2,0,2,1922-23
 02/24/1923,Bates,George Sterling,F,,2,0,2,1922-23
