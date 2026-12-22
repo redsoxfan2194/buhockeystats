@@ -2658,15 +2658,17 @@
 12/30/1958,Michigan State,Bob Marquis,F,JR,2,0,2,1958-59
 12/30/1958,Michigan State,Forbes Keith,F,,0,2,2,1958-59
 12/30/1958,Michigan State,Pete McCann,D,,0,1,1,1958-59
-01/10/1959,Providence,Forbes Keith,F,,2,0,2,1958-59
+01/10/1959,Providence,Forbes Keith,F,,2,1,3,1958-59
 01/10/1959,Providence,Allen Jarasitis,F,,1,0,1,1958-59
 01/10/1959,Providence,John Dooley,F,,1,0,1,1958-59
 01/10/1959,Providence,Larry Creighton,F,SR,1,1,2,1958-59
-01/10/1959,Providence,Pete McCann,D,,0,1,1,1958-59
+01/10/1959,Providence,Pete McCann,D,,0,2,2,1958-59
 01/10/1959,Providence,Bob Marquis,F,JR,1,2,3,1958-59
-01/10/1959,Providence,Bill Quinn,F,,2,0,2,1958-59
+01/10/1959,Providence,Bill Quinn,F,,2,1,3,1958-59
 01/10/1959,Providence,Ron DiVincenzo,D,,1,0,1,1958-59
-01/10/1959,Providence,Russ McCurdy,D,,0,1,1,1958-59
+01/10/1959,Providence,Russ McCurdy,D,,0,2,2,1958-59
+01/10/1959,Providence,Bill McCormack,F,,0,1,1,1958-59
+01/10/1959,Providence,Pat Enright,D,,0,1,1,1958-59
 01/14/1959,Boston College,Pete McCann,D,,0,1,1,1958-59
 01/14/1959,Boston College,Russ McCurdy,D,,0,1,1,1958-59
 01/14/1959,Boston College,Forbes Keith,F,,1,0,1,1958-59
