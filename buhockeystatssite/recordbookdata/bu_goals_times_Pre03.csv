@@ -3,16 +3,16 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 01/16/1920,Massachusetts,N/A,,,0,0,0,1919-20
 01/16/1920,Massachusetts,N/A,,,0,0,0,1919-20
 12/08/1922,MIT,N/A,,,0,0,0,1922-23
-12/08/22,MIT,N/A,,,0,0,0,1922-23
-12/08/22,MIT,N/A,,,0,0,0,1922-23
-12/08/22,MIT,N/A,,,0,0,0,1922-23
-01/11/23,Massachusetts,N/A,,,0,0,0,1922-23
-01/11/23,Massachusetts,N/A,,,0,0,0,1922-23
-01/11/23,Massachusetts,N/A,,,0,0,0,1922-23
-01/11/23,Massachusetts,N/A,,,0,0,0,1922-23
-01/11/23,Massachusetts,N/A,,,0,0,0,1922-23
-01/11/23,Massachusetts,N/A,,,0,0,0,1922-23
-01/17/23,MIT,N/A,,,0,0,0,1922-23
+12/08/1922,MIT,N/A,,,0,0,0,1922-23
+12/08/1922,MIT,N/A,,,0,0,0,1922-23
+12/08/1922,MIT,N/A,,,0,0,0,1922-23
+01/11/1923,Massachusetts,N/A,,,0,0,0,1922-23
+01/11/1923,Massachusetts,N/A,,,0,0,0,1922-23
+01/11/1923,Massachusetts,N/A,,,0,0,0,1922-23
+01/11/1923,Massachusetts,N/A,,,0,0,0,1922-23
+01/11/1923,Massachusetts,N/A,,,0,0,0,1922-23
+01/11/1923,Massachusetts,N/A,,,0,0,0,1922-23
+01/17/1923,MIT,N/A,,,0,0,0,1922-23
 01/26/1923,Boston College,N/A,,,0,0,0,1922-23
 01/26/1923,Boston College,N/A,,,0,0,0,1922-23
 02/07/1923,Boston College,N/A,,,0,0,0,1922-23
@@ -5024,44 +5024,44 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 03/15/1975,Harvard,Unknown,,,0,0,0,1974-75
 03/15/1975,Harvard,Unknown,,,0,0,0,1974-75
 03/15/1975,Harvard,Unknown,,,0,0,0,1974-75
-11/30/1975,Providence,Unknown,,,0,0,0,1975-76
-11/30/1975,Providence,Unknown,,,0,0,0,1975-76
-11/30/1975,Providence,Unknown,,,0,0,0,1975-76
-11/30/1975,Providence,Unknown,,,0,0,0,1975-76
-11/30/1975,Providence,Unknown,,,0,0,0,1975-76
-12/02/1975,New Hampshire,Unknown,,,0,0,0,1975-76
-12/02/1975,New Hampshire,Unknown,,,0,0,0,1975-76
-12/02/1975,New Hampshire,Unknown,,,0,0,0,1975-76
-12/02/1975,New Hampshire,Unknown,,,0,0,0,1975-76
-12/02/1975,New Hampshire,Unknown,,,0,0,0,1975-76
-12/02/1975,New Hampshire,Unknown,,,0,0,0,1975-76
+11/30/1975,Providence,Peter Marzo,Gary Fay,Peter Brown,1,2,35,1975-76
+11/30/1975,Providence,Gary Fay,Bill Robbins,Peter Brown,1,10,30,1975-76
+11/30/1975,Providence,Terry Meagher,Bill Robbins,Peter Marzo,3,0,21,1975-76
+11/30/1975,Providence,Terry Meagher,Peter Marzo,Bill Robbins,3,19,37,1975-76
+11/30/1975,Providence,Terry Meagher,Peter Marzo,,3,19,55,1975-76
+12/02/1975,New Hampshire,Terry Meagher,Gary Fay,Peter Brown,1,2,36,1975-76
+12/02/1975,New Hampshire,Ken Kuzyk,Mike Fidler,Bill Buckton,1,6,12,1975-76
+12/02/1975,New Hampshire,Peter Marzo,John Fox,,2,3,38,1975-76
+12/02/1975,New Hampshire,Mike Eruzione,Rick Meagher,,2,7,41,1975-76
+12/02/1975,New Hampshire,Rick Meagher,Terry Meagher,Mike Eruzione,2,11,24,1975-76
+12/02/1975,New Hampshire,Peter Marzo,Gary Fay,,2,13,42,1975-76
 12/04/1975,Dartmouth,Peter Marzo,Gary Fay,Peter Brown,2,2,39,1975-76
 12/04/1975,Dartmouth,Bill Buckton,Rick Meagher,Peter Brown,2,5,4,1975-76
 12/04/1975,Dartmouth,Mike Eruzione,Rick Meagher,,2,13,27,1975-76
 12/04/1975,Dartmouth,Ken Kuzyk,John Fox,John McClellan,2,14,45,1975-76
 12/04/1975,Dartmouth,Mike Eruzione,Rick Meagher,,3,19,59,1975-76
-12/10/1975,Harvard,Unknown,,,0,0,0,1975-76
-12/10/1975,Harvard,Unknown,,,0,0,0,1975-76
-12/10/1975,Harvard,Unknown,,,0,0,0,1975-76
-12/10/1975,Harvard,Unknown,,,0,0,0,1975-76
-12/10/1975,Harvard,Unknown,,,0,0,0,1975-76
-12/10/1975,Harvard,Unknown,,,0,0,0,1975-76
-12/10/1975,Harvard,Unknown,,,0,0,0,1975-76
-12/10/1975,Harvard,Unknown,,,0,0,0,1975-76
-12/29/1975,Michigan Tech,Unknown,,,0,0,0,1975-76
-12/29/1975,Michigan Tech,Unknown,,,0,0,0,1975-76
-12/30/1975,Pennsylvania,Unknown,,,0,0,0,1975-76
-12/30/1975,Pennsylvania,Unknown,,,0,0,0,1975-76
-12/30/1975,Pennsylvania,Unknown,,,0,0,0,1975-76
-12/30/1975,Pennsylvania,Unknown,,,0,0,0,1975-76
-01/03/1976,Princeton,Unknown,,,0,0,0,1975-76
-01/03/1976,Princeton,Unknown,,,0,0,0,1975-76
-01/03/1976,Princeton,Unknown,,,0,0,0,1975-76
-01/03/1976,Princeton,Unknown,,,0,0,0,1975-76
-01/06/1976,Northeastern,Unknown,,,0,0,0,1975-76
-01/06/1976,Northeastern,Unknown,,,0,0,0,1975-76
-01/06/1976,Northeastern,Unknown,,,0,0,0,1975-76
-01/06/1976,Northeastern,Unknown,,,0,0,0,1975-76
+12/10/1975,Harvard,Peter Marzo,Mike Fidler,Terry Meagher,1,2,23,1975-76
+12/10/1975,Harvard,Terry Meagher,Mike Fidler,Gary Fay,1,15,25,1975-76
+12/10/1975,Harvard,Rick Meagher,Peter Brown,Mike Eruzione,2,1,25,1975-76
+12/10/1975,Harvard,Mike Eruzione,Rick Meagher,,2,2,5,1975-76
+12/10/1975,Harvard,Ken Kuzyk,Peter Brown,Bob Dudley,2,4,8,1975-76
+12/10/1975,Harvard,Jack O'Callahan,Mike Fidler,Terry Meagher,2,5,27,1975-76
+12/10/1975,Harvard,Mike Fidler,Terry Meagher,Peter Marzo,3,1,12,1975-76
+12/10/1975,Harvard,Jack O'Callahan,John Fox,,3,17,45,1975-76
+12/29/1975,Michigan Tech,Peter Brown,,,2,0,0,1975-76
+12/29/1975,Michigan Tech,Mike Fidler,,,2,0,0,1975-76
+12/30/1975,Pennsylvania,Rick Meagher,,,1,0,0,1975-76
+12/30/1975,Pennsylvania,Mike Fidler,,,1,0,0,1975-76
+12/30/1975,Pennsylvania,Bill Buckton,,,3,17,9,1975-76
+12/30/1975,Pennsylvania,Terry Meagher,,,3,19,57,1975-76
+01/03/1976,Princeton,Ken Kuzyk,Mike Fidler,John McClellan,1,16,0,1975-76
+01/03/1976,Princeton,Bill Buckton,Rick Meagher,Mike Fidler,2,4,35,1975-76
+01/03/1976,Princeton,Ken Kuzyk,Mike Fidler,John McClellan,2,6,50,1975-76
+01/03/1976,Princeton,Mike Fidler,Peter Brown,Bob Sunderland,3,3,44,1975-76
+01/06/1976,Northeastern,Peter Brown,Rick Meagher,,1,9,53,1975-76
+01/06/1976,Northeastern,Mike Eruzione,Bill Buckton,Rick Meagher,2,12,22,1975-76
+01/06/1976,Northeastern,Bill Robbins,Terry Meagher,Jack O'Callahan,2,14,12,1975-76
+01/06/1976,Northeastern,Terry Meagher,Bill Robbins,,3,7,32,1975-76
 01/09/1976,Clarkson,Peter Brown,Rick Meagher,Mike Eruzione,1,15,52,1975-76
 01/09/1976,Clarkson,Mike Eruzione,Peter Brown,Gary Fay,1,15,52,1975-76
 01/09/1976,Clarkson,Rick Meagher,Mike Eruzione,Bob Sunderland,2,5,15,1975-76
@@ -5070,97 +5070,97 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 01/09/1976,Clarkson,Gary Fay,Bill Robbins,Terry Meagher,3,3,22,1975-76
 01/09/1976,Clarkson,Peter Marzo,,,3,7,18,1975-76
 01/09/1976,Clarkson,John McClellan,,,3,19,13,1975-76
-01/10/1976,St. Lawrence,Unknown,,,0,0,0,1975-76
-01/10/1976,St. Lawrence,Unknown,,,0,0,0,1975-76
-01/10/1976,St. Lawrence,Unknown,,,0,0,0,1975-76
-01/10/1976,St. Lawrence,Unknown,,,0,0,0,1975-76
-01/10/1976,St. Lawrence,Unknown,,,0,0,0,1975-76
-01/10/1976,St. Lawrence,Unknown,,,0,0,0,1975-76
-01/10/1976,St. Lawrence,Unknown,,,0,0,0,1975-76
-01/13/1976,Vermont,Unknown,,,0,0,0,1975-76
-01/13/1976,Vermont,Unknown,,,0,0,0,1975-76
-01/13/1976,Vermont,Unknown,,,0,0,0,1975-76
-01/13/1976,Vermont,Unknown,,,0,0,0,1975-76
-01/13/1976,Vermont,Unknown,,,0,0,0,1975-76
-01/16/1976,Boston College,Unknown,,,0,0,0,1975-76
-01/16/1976,Boston College,Unknown,,,0,0,0,1975-76
-01/16/1976,Boston College,Unknown,,,0,0,0,1975-76
-01/16/1976,Boston College,Unknown,,,0,0,0,1975-76
-01/20/1976,New Hampshire,Unknown,,,0,0,0,1975-76
-01/20/1976,New Hampshire,Unknown,,,0,0,0,1975-76
-01/20/1976,New Hampshire,Unknown,,,0,0,0,1975-76
-01/20/1976,New Hampshire,Unknown,,,0,0,0,1975-76
-01/20/1976,New Hampshire,Unknown,,,0,0,0,1975-76
-01/20/1976,New Hampshire,Unknown,,,0,0,0,1975-76
-01/23/1976,Merrimack,Unknown,,,0,0,0,1975-76
-01/23/1976,Merrimack,Unknown,,,0,0,0,1975-76
-01/23/1976,Merrimack,Unknown,,,0,0,0,1975-76
-01/23/1976,Merrimack,Unknown,,,0,0,0,1975-76
-01/23/1976,Merrimack,Unknown,,,0,0,0,1975-76
-01/23/1976,Merrimack,Unknown,,,0,0,0,1975-76
-01/23/1976,Merrimack,Unknown,,,0,0,0,1975-76
-01/27/1976,Brown,Unknown,,,0,0,0,1975-76
-01/27/1976,Brown,Unknown,,,0,0,0,1975-76
-01/27/1976,Brown,Unknown,,,0,0,0,1975-76
-01/27/1976,Brown,Unknown,,,0,0,0,1975-76
-01/27/1976,Brown,Unknown,,,0,0,0,1975-76
-01/27/1976,Brown,Unknown,,,0,0,0,1975-76
-01/27/1976,Brown,Unknown,,,0,0,0,1975-76
-01/27/1976,Brown,Unknown,,,0,0,0,1975-76
-01/27/1976,Brown,Unknown,,,0,0,0,1975-76
-01/30/1976,Vermont,Unknown,,,0,0,0,1975-76
-02/02/1976,Harvard,Unknown,,,0,0,0,1975-76
-02/02/1976,Harvard,Unknown,,,0,0,0,1975-76
-02/02/1976,Harvard,Unknown,,,0,0,0,1975-76
-02/02/1976,Harvard,Unknown,,,0,0,0,1975-76
-02/02/1976,Harvard,Unknown,,,0,0,0,1975-76
-02/02/1976,Harvard,Unknown,,,0,0,0,1975-76
-02/06/1976,Colgate,Unknown,,,0,0,0,1975-76
-02/06/1976,Colgate,Unknown,,,0,0,0,1975-76
-02/06/1976,Colgate,Unknown,,,0,0,0,1975-76
-02/06/1976,Colgate,Unknown,,,0,0,0,1975-76
-02/06/1976,Colgate,Unknown,,,0,0,0,1975-76
-02/06/1976,Colgate,Unknown,,,0,0,0,1975-76
-02/06/1976,Colgate,Unknown,,,0,0,0,1975-76
-02/06/1976,Colgate,Unknown,,,0,0,0,1975-76
-02/06/1976,Colgate,Unknown,,,0,0,0,1975-76
-02/06/1976,Colgate,Unknown,,,0,0,0,1975-76
-02/06/1976,Colgate,Unknown,,,0,0,0,1975-76
-02/06/1976,Colgate,Unknown,,,0,0,0,1975-76
-02/06/1976,Colgate,Unknown,,,0,0,0,1975-76
-02/09/1976,Boston College,Unknown,,,0,0,0,1975-76
-02/09/1976,Boston College,Unknown,,,0,0,0,1975-76
-02/09/1976,Boston College,Unknown,,,0,0,0,1975-76
-02/14/1976,Rensselaer,Unknown,,,0,0,0,1975-76
-02/14/1976,Rensselaer,Unknown,,,0,0,0,1975-76
-02/14/1976,Rensselaer,Unknown,,,0,0,0,1975-76
-02/14/1976,Rensselaer,Unknown,,,0,0,0,1975-76
-02/14/1976,Rensselaer,Unknown,,,0,0,0,1975-76
-02/18/1976,Boston College,Unknown,,,0,0,0,1975-76
-02/18/1976,Boston College,Unknown,,,0,0,0,1975-76
-02/18/1976,Boston College,Unknown,,,0,0,0,1975-76
-02/18/1976,Boston College,Unknown,,,0,0,0,1975-76
-02/18/1976,Boston College,Unknown,,,0,0,0,1975-76
-02/18/1976,Boston College,Unknown,,,0,0,0,1975-76
-02/21/1976,Yale,Unknown,,,0,0,0,1975-76
-02/21/1976,Yale,Unknown,,,0,0,0,1975-76
-02/21/1976,Yale,Unknown,,,0,0,0,1975-76
-02/21/1976,Yale,Unknown,,,0,0,0,1975-76
-02/21/1976,Yale,Unknown,,,0,0,0,1975-76
-02/21/1976,Yale,Unknown,,,0,0,0,1975-76
-02/21/1976,Yale,Unknown,,,0,0,0,1975-76
-02/21/1976,Yale,Unknown,,,0,0,0,1975-76
-02/21/1976,Yale,Unknown,,,0,0,0,1975-76
-02/21/1976,Yale,Unknown,,,0,0,0,1975-76
-02/21/1976,Yale,Unknown,,,0,0,0,1975-76
-02/21/1976,Yale,Unknown,,,0,0,0,1975-76
-02/28/1976,Northeastern,Unknown,,,0,0,0,1975-76
-02/28/1976,Northeastern,Unknown,,,0,0,0,1975-76
-02/28/1976,Northeastern,Unknown,,,0,0,0,1975-76
-02/28/1976,Northeastern,Unknown,,,0,0,0,1975-76
-02/28/1976,Northeastern,Unknown,,,0,0,0,1975-76
-02/28/1976,Northeastern,Unknown,,,0,0,0,1975-76
-03/02/1976,Cornell,Peter Brown,Mike Eruzione,Tony Meagher,1,11,7,1975-76
+01/10/1976,St. Lawrence,Bill Buckton,Jerry Gryp,Mike Eruzione,1,15,53,1975-76
+01/10/1976,St. Lawrence,Rick Meagher,Mike Eruzione,Bill Buckton,2,1,18,1975-76
+01/10/1976,St. Lawrence,Bill Buckton,Mike Eruzione,,2,2,30,1975-76
+01/10/1976,St. Lawrence,Mike Fidler,Ken Kuzyk,John McClellan,2,7,30,1975-76
+01/10/1976,St. Lawrence,Mike Fidler,Terry Meagher,Peter Marzo,2,8,54,1975-76
+01/10/1976,St. Lawrence,Bill Robbins,Gary Fay,Peter Marzo,3,4,3,1975-76
+01/10/1976,St. Lawrence,Bill Robbins,Terry Meagher,Peter Marzo,3,6,43,1975-76
+01/13/1976,Vermont,Terry Meagher,,,2,6,10,1975-76
+01/13/1976,Vermont,Ken Kuzyk,,,2,19,50,1975-76
+01/13/1976,Vermont,Jerry Gryp,,,3,1,34,1975-76
+01/13/1976,Vermont,Gary Fay,,,3,3,10,1975-76
+01/13/1976,Vermont,Ken Kuzyk,,,3,4,58,1975-76
+01/16/1976,Boston College,Bill Robbins,Terry Meagher,Peter Marzo,2,3,1,1975-76
+01/16/1976,Boston College,Terry Meagher,Peter Marzo,Bill Robbins,2,16,45,1975-76
+01/16/1976,Boston College,Mike Fidler,Bob Dudley,,3,17,56,1975-76
+01/16/1976,Boston College,Mike Eruzione,Bob Dudley,,3,19,55,1975-76
+01/20/1976,New Hampshire,Ken Kuzyk,Bob Dudley,Mike Fidler,1,6,48,1975-76
+01/20/1976,New Hampshire,Bob Dudley,Mike Fidler,John McClellan,1,14,46,1975-76
+01/20/1976,New Hampshire,Terry Meagher,Bill Robbins,Peter Brown,2,6,50,1975-76
+01/20/1976,New Hampshire,Bill Robbins,Gary Fay,Peter Brown,2,17,23,1975-76
+01/20/1976,New Hampshire,Bob Dudley,Ken Kuzyk,Gary Fay,2,18,40,1975-76
+01/20/1976,New Hampshire,Terry Meagher,Peter Brown,Gary Fay,3,12,58,1975-76
+01/23/1976,Merrimack,Mike Eruzione,Bill Buckton,Rick Meagher,1,13,31,1975-76
+01/23/1976,Merrimack,Mike Eruzione,Rick Meagher,,1,18,22,1975-76
+01/23/1976,Merrimack,Peter Marzo,Peter Brown,Gary Fay,3,0,42,1975-76
+01/23/1976,Merrimack,Bill Robbins,Peter Marzo,John McClellan,3,6,24,1975-76
+01/23/1976,Merrimack,Bob Dudley,,,3,12,11,1975-76
+01/23/1976,Merrimack,Bill Robbins,Terry Meagher,Bob Sunderland,3,13,33,1975-76
+01/23/1976,Merrimack,Bill Buckton,Rick Meagher,Mike Eruzione,3,16,17,1975-76
+01/27/1976,Brown,Ken Kuzyk,Mike Fidler,Bob Sunderland,1,3,21,1975-76
+01/27/1976,Brown,Mike Eruzione,Jack O'Callahan,,1,13,15,1975-76
+01/27/1976,Brown,Bob Dudley,Bill Buckton,,1,13,44,1975-76
+01/27/1976,Brown,Rick Meagher,,,2,6,24,1975-76
+01/27/1976,Brown,Terry Meagher,Mike Fidler,Peter Brown,2,15,48,1975-76
+01/27/1976,Brown,Bill Robbins,Peter Brown,Terry Meagher,3,0,26,1975-76
+01/27/1976,Brown,Jerry Gryp,Bob Dudley,Ken Kuzyk,3,6,30,1975-76
+01/27/1976,Brown,Bill Buckton,Mike Eruzione,Rick Meagher,3,10,46,1975-76
+01/27/1976,Brown,John Fox,Mickey Mullen,Gary Fay,3,14,52,1975-76
+01/30/1976,Vermont,Peter Marzo,,,1,9,35,1975-76
+02/02/1976,Harvard,Terry Meagher,Bill Robbins,Peter Marzo,1,4,32,1975-76
+02/02/1976,Harvard,Bill Buckton,Rick Meagher,Jack O'Callahan,1,5,3,1975-76
+02/02/1976,Harvard,Ken Kuzyk,Bob Dudley,Bob Sunderland,2,18,44,1975-76
+02/02/1976,Harvard,Mike Fidler,Bob Dudley,Jerry Gryp,3,5,54,1975-76
+02/02/1976,Harvard,Rick Meagher,Bill Buckton,Mike Eruzione,3,14,2,1975-76
+02/02/1976,Harvard,Mike Eruzione,Rick Meagher,Peter Brown,3,19,29,1975-76
+02/06/1976,Colgate,Bob Dudley,Jack O'Callahan,Mike Fidler,1,7,24,1975-76
+02/06/1976,Colgate,Jerry Gryp,Bob Dudley,Jack O'Callahan,1,7,53,1975-76
+02/06/1976,Colgate,Rick Meagher,Jack O'Callahan,,1,16,33,1975-76
+02/06/1976,Colgate,Bill Buckton,Rick Meagher,Mike Eruzione,1,16,52,1975-76
+02/06/1976,Colgate,Terry Meagher,Bill Robbins,Jack O'Callahan,2,5,48,1975-76
+02/06/1976,Colgate,Peter Marzo,Gary Fay,Peter Brown,2,11,12,1975-76
+02/06/1976,Colgate,Bill Robbins,Peter Marzo,Terry Meagher,2,14,0,1975-76
+02/06/1976,Colgate,Peter Marzo,Terry Meagher,Mike Eruzione,2,15,3,1975-76
+02/06/1976,Colgate,Terry Meagher,Mike Fidler,Peter Brown,3,1,24,1975-76
+02/06/1976,Colgate,Mike Eruzione,Bill Buckton,Rick Meagher,3,3,26,1975-76
+02/06/1976,Colgate,Mike Eruzione,Rick Meagher,,3,8,33,1975-76
+02/06/1976,Colgate,Mike Fidler,Bob Sunderland,,3,9,28,1975-76
+02/06/1976,Colgate,Marc Hetnik,John McClellan,Bob Sunderland,3,12,16,1975-76
+02/09/1976,Boston College,Terry Meagher,Peter Brown,Bob Dudley,2,7,31,1975-76
+02/09/1976,Boston College,Gary Fay,Peter Brown,Bob Dudley,3,1,38,1975-76
+02/09/1976,Boston College,Terry Meagher,Mike Eruzione,Mike Fidler,3,15,20,1975-76
+02/14/1976,Rensselaer,Terry Meagher,Peter Brown,Bill Robbins,1,1,29,1975-76
+02/14/1976,Rensselaer,Mike Eruzione,Rick Meagher,Jack O'Callahan,1,6,18,1975-76
+02/14/1976,Rensselaer,Terry Meagher,Peter Brown,Mike Fidler,1,17,22,1975-76
+02/14/1976,Rensselaer,Peter Marzo,Peter Brown,Gary Fay,2,18,29,1975-76
+02/14/1976,Rensselaer,Bill Buckton,Bob Sunderland,Marc Hetnik,3,2,45,1975-76
+02/18/1976,Boston College,Peter Brown,Bob Sunderland,Bob Dudley,1,1,9,1975-76
+02/18/1976,Boston College,Mike Fidler,Gary Fay,Peter Brown,1,6,44,1975-76
+02/18/1976,Boston College,Bob Dudley,Terry Meagher,Mike Eruzione,1,19,57,1975-76
+02/18/1976,Boston College,Mike Eruzione,,,3,0,19,1975-76
+02/18/1976,Boston College,Marc Hetnik,Ken Kuzyk,,3,15,56,1975-76
+02/18/1976,Boston College,Mike Fidler,Peter Marzo,,3,19,3,1975-76
+02/21/1976,Yale,Peter Brown,Bob Sunderland,Mickey Mullen,1,5,26,1975-76
+02/21/1976,Yale,Marc Hetnik,Ken Kuzyk,Peter Brown,1,17,36,1975-76
+02/21/1976,Yale,Mike Eruzione,Terry Meagher,Bob Dudley,2,1,8,1975-76
+02/21/1976,Yale,Mike Fidler,Peter Marzo,Mickey Mullen,2,4,56,1975-76
+02/21/1976,Yale,Bob Dudley,Terry Meagher,Bill Robbins,2,10,35,1975-76
+02/21/1976,Yale,Peter Marzo,Bob Sunderland,Mickey Mullen,2,12,25,1975-76
+02/21/1976,Yale,Jack O'Callahan,Jerry Gryp,Mike Eruzione,2,16,18,1975-76
+02/21/1976,Yale,Terry Meagher,Bob Dudley,Mike Eruzione,3,0,12,1975-76
+02/21/1976,Yale,Gary Fay,Bill Robbins,Jerry Gryp,3,10,50,1975-76
+02/21/1976,Yale,Bill Buckton,Matt Marden,Bill Robbins,3,16,48,1975-76
+02/21/1976,Yale,Bill Robbins,Peter Brown,Bob Sunderland,3,17,53,1975-76
+02/21/1976,Yale,Bill Buckton,Bob Dudley,,3,19,38,1975-76
+02/28/1976,Northeastern,Ken Kuzyk,Rick Meagher,Jack O'Callahan,2,2,53,1975-76
+02/28/1976,Northeastern,Bill Robbins,Peter Marzo,Peter Brown,2,10,6,1975-76
+02/28/1976,Northeastern,Rick Meagher,,,2,19,3,1975-76
+02/28/1976,Northeastern,Ken Kuzyk,Bill Robbins,Rick Meagher,3,7,29,1975-76
+02/28/1976,Northeastern,Mickey Mullen,Marc Hetnik,,3,10,50,1975-76
+02/28/1976,Northeastern,Rick Meagher,Peter Brown,,3,12,43,1975-76
+03/02/1976,Cornell,Peter Brown,Mike Eruzione,Terry Meagher,1,11,7,1975-76
 03/02/1976,Cornell,Mike Fidler,Bill Buckton,Jack O'Callahan,1,15,12,1975-76
 03/02/1976,Cornell,Peter Marzo,,,1,19,1,1975-76
 03/02/1976,Cornell,Mike Fidler,Bill Buckton,Peter Marzo,1,19,19,1975-76
