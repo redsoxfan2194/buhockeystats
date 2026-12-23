@@ -5339,10 +5339,10 @@
 12/02/1972,Brown,Paul O'Neil,F,SO,1,0,1,1972-73
 12/02/1972,Brown,Dick Decloe,F,,1,1,2,1972-73
 12/02/1972,Brown,Ken Kuzyk,F,FR,0,1,1,1972-73
-12/06/1972,Harvard,Mike LaGarde,D,SR,0,2,2,1972-73
+12/06/1972,Harvard,Mike LaGarde,D,SR,0,3,3,1972-73
 12/06/1972,Harvard,Dick Decloe,F,,1,0,1,1972-73
 12/06/1972,Harvard,Steve Dolloff,F,SR,1,1,2,1972-73
-12/06/1972,Harvard,Bill Bishop,F,SO,1,0,1,1972-73
+12/06/1972,Harvard,Bill Bishop,F,SO,1,1,2,1972-73
 12/06/1972,Harvard,Jerry Gryp,D,FR,1,0,1,1972-73
 12/06/1972,Harvard,Ray Cournoyea,F,JR,1,0,1,1972-73
 12/06/1972,Harvard,Bill Burlington,F,SO,0,1,1,1972-73
@@ -5402,13 +5402,13 @@
 01/03/1973,Rensselaer,Ray Cournoyea,F,JR,1,1,2,1972-73
 01/03/1973,Rensselaer,Steve Dolloff,F,SR,3,1,4,1972-73
 01/03/1973,Rensselaer,David Wisener,F,SR,0,1,1,1972-73
-01/06/1973,St. Louis,Vic Stanfield,D,SO,0,1,1,1972-73
+01/06/1973,St. Louis,Vic Stanfield,D,SO,0,2,2,1972-73
 01/06/1973,St. Louis,Larry Abbott,D,SR,0,1,1,1972-73
 01/06/1973,St. Louis,Bill Bishop,F,SO,0,1,1,1972-73
 01/06/1973,St. Louis,Bill Burlington,F,SO,1,0,1,1972-73
 01/06/1973,St. Louis,Paul O'Neil,F,SO,0,1,1,1972-73
 01/06/1973,St. Louis,Ray Cournoyea,F,JR,0,2,2,1972-73
-01/06/1973,St. Louis,Peter Brown,D,FR,0,1,1,1972-73
+01/06/1973,St. Louis,Peter Brown,D,FR,0,2,2,1972-73
 01/06/1973,St. Louis,Jim Lowell,F,SO,1,0,1,1972-73
 01/06/1973,St. Louis,Steve Dolloff,F,SR,1,1,2,1972-73
 01/06/1973,St. Louis,Dick Decloe,F,,0,1,1,1972-73
@@ -5421,7 +5421,7 @@
 01/09/1973,Vermont,Vic Stanfield,D,SO,0,3,3,1972-73
 01/09/1973,Vermont,Ray Cournoyea,F,JR,1,1,2,1972-73
 01/09/1973,Vermont,Bill Burlington,F,SO,1,0,1,1972-73
-01/09/1973,Vermont,Ken Kuzyk,F,FR,1,0,1,1972-73
+01/09/1973,Vermont,Ken Kuzyk,F,FR,1,1,2,1972-73
 01/09/1973,Vermont,David Wisener,F,SR,2,1,3,1972-73
 01/09/1973,Vermont,Paul O'Neil,F,SO,2,1,3,1972-73
 01/09/1973,Vermont,Mike LaGarde,D,SR,0,1,1,1972-73
@@ -5437,23 +5437,26 @@
 01/13/1973,Boston College,Ray Cournoyea,F,JR,1,0,1,1972-73
 01/17/1973,Northeastern,Bill Burlington,F,SO,0,2,2,1972-73
 01/17/1973,Northeastern,Vic Stanfield,D,SO,0,2,2,1972-73
-01/17/1973,Northeastern,Ken Kuzyk,F,FR,0,1,1,1972-73
+01/17/1973,Northeastern,Ken Kuzyk,F,FR,0,2,2,1972-73
 01/17/1973,Northeastern,Mike LaGarde,D,SR,0,2,2,1972-73
 01/17/1973,Northeastern,David Wisener,F,SR,1,1,2,1972-73
 01/17/1973,Northeastern,Peter Brown,D,FR,1,1,2,1972-73
-01/17/1973,Northeastern,Peter McCann,D,,1,0,1,1972-73
+01/17/1973,Northeastern,Peter McCann,D,,1,1,2,1972-73
 01/17/1973,Northeastern,David Warner,D,SR,1,0,1,1972-73
 01/17/1973,Northeastern,Paul O'Neil,F,SO,1,2,3,1972-73
 01/17/1973,Northeastern,Bill Bishop,F,SO,1,0,1,1972-73
 01/17/1973,Northeastern,Bill Robbins,F,FR,2,0,2,1972-73
 01/17/1973,Northeastern,Ray Cournoyea,F,JR,1,2,3,1972-73
 01/20/1973,Vermont,Ken Kuzyk,F,FR,1,0,1,1972-73
-01/20/1973,Vermont,Ray Cournoyea,F,JR,1,0,1,1972-73
+01/20/1973,Vermont,Ray Cournoyea,F,JR,1,1,2,1972-73
 01/20/1973,Vermont,David Wisener,F,SR,1,2,3,1972-73
 01/20/1973,Vermont,Bill Robbins,F,FR,1,2,3,1972-73
-01/20/1973,Vermont,Steve Dolloff,F,SR,1,0,1,1972-73
-01/20/1973,Vermont,Mike LaGarde,D,SR,1,0,1,1972-73
+01/20/1973,Vermont,Steve Dolloff,F,SR,1,2,3,1972-73
+01/20/1973,Vermont,Mike LaGarde,D,SR,1,1,2,1972-73
 01/20/1973,Vermont,Vic Stanfield,D,SO,1,0,1,1972-73
+01/20/1973,Vermont,Paul O'Neil,F,SO,0,1,1,1972-73
+01/20/1973,Vermont,Ed Walsh,G,JR,0,1,1,1972-73
+01/20/1973,Vermont,Peter Brown,D,FR,0,2,2,1972-73
 01/23/1973,Northeastern,Peter McCann,D,,0,1,1,1972-73
 01/23/1973,Northeastern,Steve Dolloff,F,SR,0,1,1,1972-73
 01/23/1973,Northeastern,Peter Brown,D,FR,0,1,1,1972-73
@@ -5464,21 +5467,23 @@
 01/23/1973,Northeastern,Ray Cournoyea,F,JR,1,0,1,1972-73
 01/26/1973,St. Lawrence,David Wisener,F,SR,1,0,1,1972-73
 01/26/1973,St. Lawrence,Mike LaGarde,D,SR,0,1,1,1972-73
-01/26/1973,St. Lawrence,Peter Brown,D,FR,0,1,1,1972-73
+01/26/1973,St. Lawrence,Peter Brown,D,FR,0,2,2,1972-73
 01/26/1973,St. Lawrence,Ken Kuzyk,F,FR,0,3,3,1972-73
 01/26/1973,St. Lawrence,Larry Abbott,D,SR,1,1,2,1972-73
-01/26/1973,St. Lawrence,Bill Burlington,F,SO,1,0,1,1972-73
+01/26/1973,St. Lawrence,Bill Burlington,F,SO,1,1,2,1972-73
 01/26/1973,St. Lawrence,Jerry Gryp,D,FR,0,1,1,1972-73
-01/26/1973,St. Lawrence,Bill Robbins,F,FR,1,1,2,1972-73
+01/26/1973,St. Lawrence,Bill Robbins,F,FR,1,2,3,1972-73
 01/26/1973,St. Lawrence,Vic Stanfield,D,SO,1,2,3,1972-73
 01/26/1973,St. Lawrence,Paul O'Neil,F,SO,3,1,4,1972-73
 01/26/1973,St. Lawrence,Steve Dolloff,F,SR,1,1,2,1972-73
+01/26/1973,St. Lawrence,Buddy Powers,F/D,SO,0,2,2,1972-73
+01/26/1973,St. Lawrence,David Warner,D,SR,0,1,1,1972-73
 01/30/1973,Massachusetts,Ray Cournoyea,F,JR,4,1,5,1972-73
-01/30/1973,Massachusetts,David Wisener,F,SR,2,1,3,1972-73
+01/30/1973,Massachusetts,David Wisener,F,SR,2,4,6,1972-73
 01/30/1973,Massachusetts,Steve Dolloff,F,SR,0,5,5,1972-73
 01/30/1973,Massachusetts,Ken Kuzyk,F,FR,1,0,1,1972-73
 01/30/1973,Massachusetts,Bill Robbins,F,FR,0,1,1,1972-73
-03/30/1973,Massachusetts,Paul O'Neil,F,SO,0,1,1,1972-73
+01/30/1973,Massachusetts,Paul O'Neil,F,SO,0,1,1,1972-73
 02/02/1973,Clarkson,Ken Kuzyk,F,FR,0,1,1,1972-73
 02/02/1973,Clarkson,Bill Burlington,F,SO,0,1,1,1972-73
 02/02/1973,Clarkson,Bill Bishop,F,SO,0,1,1,1972-73
@@ -5493,7 +5498,7 @@
 02/05/1973,Harvard,Bill Robbins,F,FR,0,1,1,1972-73
 02/05/1973,Harvard,Jim Lowell,F,SO,0,1,1,1972-73
 02/05/1973,Harvard,Steve Dolloff,F,SR,0,3,3,1972-73
-02/05/1973,Harvard,Vic Stanfield,D,SO,0,3,3,1972-73
+02/05/1973,Harvard,Vic Stanfield,D,SO,0,4,4,1972-73
 02/05/1973,Harvard,Buddy Powers,F/D,SO,1,1,2,1972-73
 02/05/1973,Harvard,Ray Cournoyea,F,JR,2,0,2,1972-73
 02/05/1973,Harvard,Paul O'Neil,F,SO,2,0,2,1972-73
@@ -5501,16 +5506,16 @@
 02/09/1973,Providence,Peter Brown,D,FR,0,1,1,1972-73
 02/09/1973,Providence,Buddy Powers,F/D,SO,0,1,1,1972-73
 02/09/1973,Providence,David Warner,D,SR,0,2,2,1972-73
-02/09/1973,Providence,Vic Stanfield,D,SO,0,1,1,1972-73
+02/09/1973,Providence,Vic Stanfield,D,SO,0,3,3,1972-73
 02/09/1973,Providence,Bill Bishop,F,SO,0,3,3,1972-73
 02/09/1973,Providence,Bill Robbins,F,FR,1,0,1,1972-73
 02/09/1973,Providence,Ray Cournoyea,F,JR,1,0,1,1972-73
 02/09/1973,Providence,Mike LaGarde,D,SR,0,1,1,1972-73
 02/09/1973,Providence,Larry Abbott,D,SR,0,1,1,1972-73
-02/09/1973,Providence,David Wisener,F,SR,1,1,2,1972-73
+02/09/1973,Providence,David Wisener,F,SR,1,2,3,1972-73
 02/09/1973,Providence,Bill Burlington,F,SO,2,1,3,1972-73
 02/09/1973,Providence,Steve Dolloff,F,SR,1,0,1,1972-73
-02/09/1973,Providence,Paul O'Neil,F,SO,1,0,1,1972-73
+02/09/1973,Providence,Paul O'Neil,F,SO,1,1,2,1972-73
 02/09/1973,Providence,Jim Glover,F,SO,1,1,2,1972-73
 02/12/1973,Boston College,David Wisener,F,SR,0,1,1,1972-73
 02/12/1973,Boston College,Mike LaGarde,D,SR,0,1,1,1972-73
