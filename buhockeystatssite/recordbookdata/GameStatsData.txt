@@ -4668,7 +4668,7 @@
 01/31/1970,Dartmouth,Larry Davenport,F,SR,0,2,2,1969-70
 01/31/1970,Dartmouth,Bob Gryp,F,SO,0,1,1,1969-70
 01/31/1970,Dartmouth,Dick Toomey,F,SR,0,1,1,1969-70
-01/31/1970,Dartmouth,Peter Thornton,F,JR,0,1,1,1969-70
+01/31/1970,Dartmouth,Peter Thornton,F,SO,0,1,1,1969-70
 02/02/1970,Harvard,Bob Gryp,F,SO,1,0,1,1969-70
 02/02/1970,Harvard,Steve Stirling,F,JR,1,1,2,1969-70
 02/02/1970,Harvard,Larry Davenport,F,SR,2,0,2,1969-70
