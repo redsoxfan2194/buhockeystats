@@ -78,7 +78,7 @@
 03/04/1926,Boston College,Chester Scott,F,,1,0,1,1925-26
 03/10/1926,Tech Beavers,William Goodale,D,,1,0,1,1925-26
 12/17/1926,MIT,Charles Viano,D,,1,0,1,1926-27
-12/17/1926,MIT,John Lawless,F,JR,1,1,1,1926-27
+12/17/1926,MIT,John Lawless,F,JR,1,1,2,1926-27
 12/17/1926,MIT,Ovila Gregoire,F,,0,1,1,1926-27
 01/13/1927,MIT,Benjamin Currier,F,,2,0,2,1926-27
 01/13/1927,MIT,Charles Viano,D,,0,1,1,1926-27
@@ -200,7 +200,7 @@
 02/26/1930,New Hampshire,Carl Clem,F,,2,0,2,1929-30
 02/26/1930,New Hampshire,Leo Baron,F,,2,0,2,1929-30
 02/26/1930,New Hampshire,Holmes Whitmore,F,,1,0,1,1929-30
-12/17/1930,Brown,Paul Bergholtz,F,,1,1,1,1930-31
+12/17/1930,Brown,Paul Bergholtz,F,,1,1,2,1930-31
 12/17/1930,Brown,Holmes Whitmore,F,,1,0,1,1930-31
 12/17/1930,Brown,Paul Toohey,F,,0,1,1,1930-31
 12/19/1930,MIT,Ronald Weafer,D,,1,0,1,1930-31
@@ -221,7 +221,7 @@
 02/21/1931,Brown,Carl Clem,F,,1,0,1,1930-31
 02/27/1931,New Hampshire,Paul Bergholtz,F,,1,0,1,1930-31
 02/27/1931,New Hampshire,Richard Lombard,F,,1,0,1,1930-31
-02/27/1931,New Hampshire,Walter Bender,F,SO,1,1,1,1930-31
+02/27/1931,New Hampshire,Walter Bender,F,SO,1,1,2,1930-31
 02/28/1931,Union Boat Club,Carl Clem,F,,1,0,1,1930-31
 02/28/1931,Union Boat Club,Paul Bergholtz,F,,1,0,1,1930-31
 02/28/1931,Union Boat Club,Richard Lombard,F,,1,0,1,1930-31
@@ -2850,7 +2850,7 @@
 02/15/1960,Harvard,Bill Quinn,F,,0,2,2,1959-60
 02/15/1960,Harvard,Bob Marquis,F,SR,0,2,2,1959-60
 02/15/1960,Harvard,Pete McCann,D,,1,0,1,1959-60
-02/19/1960,St. Lawrence,Don Goguen,D,,1,0,3,1959-60
+02/19/1960,St. Lawrence,Don Goguen,D,,1,2,3,1959-60
 02/19/1960,St. Lawrence,Bill McCormack,F,,1,0,1,1959-60
 02/19/1960,St. Lawrence,Don Spinney,F,,1,0,1,1959-60
 02/19/1960,St. Lawrence,Paul Hughes,F,,0,1,1,1959-60
@@ -5344,7 +5344,7 @@
 11/29/1972,Dartmouth,Paul O'Neil,F,SO,1,1,2,1972-73
 11/29/1972,Dartmouth,David Warner,D,SR,1,0,1,1972-73
 11/29/1972,Dartmouth,Vic Stanfield,D,SO,0,3,3,1972-73
-11/29/1972,Dartmouth,David Wisener,F,JR,0,1,1,1971-72
+11/29/1972,Dartmouth,David Wisener,F,SR,0,1,1,1972-73
 12/02/1972,Brown,David Wisener,F,SR,2,1,3,1972-73
 12/02/1972,Brown,Larry Abbott,D,SR,0,1,1,1972-73
 12/02/1972,Brown,Steve Dolloff,F,SR,0,3,3,1972-73
