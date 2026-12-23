@@ -4769,12 +4769,12 @@
 11/27/1970,St. Louis,Bob Gryp,F,JR,1,0,1,1970-71
 11/27/1970,St. Louis,Wayne Gowing,F,SR,1,1,2,1970-71
 11/27/1970,St. Louis,Steve Stirling,F,SR,1,1,2,1970-71
-11/27/1970,St. Louis,Bob Brown,D,JR,0,1,1,1970-71
+11/27/1970,St. Louis,Bob Brown,D,JR,0,2,2,1970-71
 11/27/1970,St. Louis,Ron Anderson,F,JR,0,2,2,1970-71
 11/27/1970,St. Louis,Guy Burrowes,F,JR,0,2,2,1970-71
 11/27/1970,St. Louis,Don Cahoon,F,JR,0,1,1,1970-71
 11/27/1970,St. Louis,Peter Thornton,F,JR,0,1,1,1970-71
-11/29/1970,St. Louis,Wayne Gowing,F,SR,2,1,3,1970-71
+11/29/1970,St. Louis,Wayne Gowing,F,SR,2,2,4,1970-71
 11/29/1970,St. Louis,Ron Anderson,F,JR,2,0,2,1970-71
 11/29/1970,St. Louis,Steve Stirling,F,SR,1,2,3,1970-71
 11/29/1970,St. Louis,Don Cahoon,F,JR,1,0,1,1970-71
@@ -4819,6 +4819,12 @@
 12/12/1970,Merrimack,Don Cahoon,F,JR,1,1,2,1970-71
 12/12/1970,Merrimack,Wayne Gowing,F,SR,1,0,1,1970-71
 12/12/1970,Merrimack,Ron Anderson,F,JR,1,0,1,1970-71
+12/12/1970,Merrimack,Steve Dolloff,F,SO,0,1,1,1970-71
+12/12/1970,Merrimack,Peter Thornton,F,JR,0,1,1,1970-71
+12/12/1970,Merrimack,Mike LaGarde,D,SO,0,1,1,1970-71
+12/12/1970,Merrimack,Guy Burrowes,F,JR,0,1,1,1970-71
+12/12/1970,Merrimack,Bob Murray,D,JR,0,1,1,1970-71
+12/12/1970,Merrimack,Bill Flynn,F,JR,0,1,1,1970-71
 12/22/1970,Minnesota,Steve Stirling,F,SR,2,1,3,1970-71
 12/22/1970,Minnesota,Bob Gryp,F,JR,2,0,2,1970-71
 12/22/1970,Minnesota,Ron Anderson,F,JR,1,0,1,1970-71
@@ -4829,7 +4835,7 @@
 12/22/1970,Minnesota,Ric Jordan,D,JR,0,2,2,1970-71
 12/22/1970,Minnesota,Peter Thornton,F,JR,0,2,2,1970-71
 12/22/1970,Minnesota,Bob Brown,D,JR,0,1,1,1970-71
-12/22/1970,Minnesota,Wayne Gowing,F,SR,0,1,1,1970-71
+12/22/1970,Minnesota,Wayne Gowing,F,SR,0,2,2,1970-71
 12/28/1970,Providence,Ron Anderson,F,JR,2,0,2,1970-71
 12/28/1970,Providence,Bob Gryp,F,JR,1,0,1,1970-71
 12/28/1970,Providence,Guy Burrowes,F,JR,1,1,2,1970-71
@@ -4838,7 +4844,7 @@
 12/29/1970,Notre Dame,Bob Brown,D,JR,1,1,2,1970-71
 12/29/1970,Notre Dame,Ric Jordan,D,JR,1,3,4,1970-71
 12/29/1970,Notre Dame,Steve Dolloff,F,SO,1,0,1,1970-71
-12/29/1970,Notre Dame,Wayne Gowing,F,SR,1,0,1,1970-71
+12/29/1970,Notre Dame,Wayne Gowing,F,SR,1,1,2,1970-71
 12/29/1970,Notre Dame,John Danby,F,JR,2,1,3,1970-71
 12/29/1970,Notre Dame,Steve Stirling,F,SR,0,2,2,1970-71
 12/29/1970,Notre Dame,Ron Anderson,F,JR,0,1,1,1970-71
@@ -4867,13 +4873,14 @@
 01/09/1971,Boston College,Guy Burrowes,F,JR,0,2,2,1970-71
 01/09/1971,Boston College,Peter Yetten,D,SR,0,1,1,1970-71
 01/09/1971,Boston College,Ric Jordan,D,JR,0,2,2,1970-71
+01/09/1971,Boston College,Steve Dolloff,F,SO,0,2,2,1970-71
 01/13/1971,Northeastern,John Danby,F,JR,2,2,4,1970-71
 01/13/1971,Northeastern,Bob Gryp,F,JR,1,1,2,1970-71
 01/13/1971,Northeastern,Steve Stirling,F,SR,1,0,1,1970-71
 01/13/1971,Northeastern,Ron Anderson,F,JR,1,2,3,1970-71
 01/13/1971,Northeastern,Guy Burrowes,F,JR,1,0,1,1970-71
 01/13/1971,Northeastern,Steve Dolloff,F,SO,1,2,3,1970-71
-01/13/1971,Northeastern,Paul Giandomenico,F,JR,1,0,1,1970-71
+01/13/1971,Northeastern,Paul Giandomenico,F,JR,1,1,2,1970-71
 01/13/1971,Northeastern,Wayne Gowing,F,SR,1,2,3,1970-71
 01/13/1971,Northeastern,Bob Brown,D,JR,0,1,1,1970-71
 01/13/1971,Northeastern,Ric Jordan,D,JR,0,2,2,1970-71
