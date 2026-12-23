@@ -4997,7 +4997,7 @@
 02/27/1971,Providence,Bob Gryp,F,JR,1,1,2,1970-71
 02/27/1971,Providence,Bob Brown,D,JR,1,0,1,1970-71
 02/27/1971,Providence,John Danby,F,JR,2,2,4,1970-71
-03/05/1971,Colgate,Steve Dolloff,F,SO,0,1,1,1970-71
+03/05/1971,Colgate,Steve Dolloff,F,SO,0,2,2,1970-71
 03/05/1971,Colgate,Wayne Gowing,F,SR,0,1,1,1970-71
 03/05/1971,Colgate,Steve Stirling,F,SR,1,1,2,1970-71
 03/05/1971,Colgate,Ric Jordan,D,JR,1,1,2,1970-71
@@ -5007,6 +5007,7 @@
 03/05/1971,Colgate,Bob Gryp,F,JR,1,0,1,1970-71
 03/05/1971,Colgate,Mike LaGarde,D,SO,1,0,1,1970-71
 03/05/1971,Colgate,Bob Brown,D,JR,1,2,3,1970-71
+03/05/1971,Colgate,Guy Burrowes,F,JR,0,1,1,1970-71
 03/09/1971,Rensselaer,Wayne Gowing,F,SR,0,1,1,1970-71
 03/09/1971,Rensselaer,Steve Stirling,F,SR,2,4,6,1970-71
 03/09/1971,Rensselaer,Steve Dolloff,F,SO,1,0,1,1970-71
@@ -5084,6 +5085,7 @@
 12/11/1971,Princeton,Guy Burrowes,F,SR,0,1,1,1971-72
 12/11/1971,Princeton,Paul Giandomenico,F,SR,0,1,1,1971-72
 12/11/1971,Princeton,David Wisener,F,JR,0,1,1,1971-72
+12/11/1971,Princeton,Larry Abbott,D,JR,0,1,1,1971-72
 12/13/1971,Ohio University,John Danby,F,SR,2,2,4,1971-72
 12/13/1971,Ohio University,Paul Giandomenico,F,SR,1,0,1,1971-72
 12/13/1971,Ohio University,Guy Burrowes,F,SR,1,1,2,1971-72
@@ -5120,7 +5122,7 @@
 12/29/1971,Minnesota,Paul Giandomenico,F,SR,0,1,1,1971-72
 12/29/1971,Minnesota,Peter Thornton,F,SR,0,1,1,1971-72
 12/29/1971,Minnesota,David Wisener,F,JR,0,1,1,1971-72
-12/29/1971,Minnesota,Bob Brown,D,SR,0,1,1,1971-72
+12/29/1971,Minnesota,Bob Brown,D,SR,0,2,2,1971-72
 12/29/1971,Minnesota,Ric Jordan,D,SR,0,1,1,1971-72
 12/30/1971,Cornell,Guy Burrowes,F,SR,1,0,1,1971-72
 12/30/1971,Cornell,Peter Thornton,F,SR,1,0,1,1971-72
@@ -5142,6 +5144,7 @@
 01/04/1972,Merrimack,Guy Burrowes,F,SR,0,1,1,1971-72
 01/04/1972,Merrimack,John Danby,F,SR,1,1,2,1971-72
 01/04/1972,Merrimack,Paul Giandomenico,F,SR,0,1,1,1971-72
+01/04/1972,Merrimack,Mike LaGarde,D,JR,0,1,1,1971-72
 01/07/1972,Clarkson,John Danby,F,SR,1,0,1,1971-72
 01/07/1972,Clarkson,David Wisener,F,JR,1,0,1,1971-72
 01/07/1972,Clarkson,Ron Anderson,F,SR,0,1,1,1971-72
@@ -5150,7 +5153,11 @@
 01/08/1972,St. Lawrence,John Danby,F,SR,2,1,3,1971-72
 01/08/1972,St. Lawrence,Guy Burrowes,F,SR,1,0,1,1971-72
 01/08/1972,St. Lawrence,Bill Flynn,F,SR,1,0,1,1971-72
-01/08/1972,St. Lawrence,Steve Dolloff,F,JR,1,0,1,1971-72
+01/08/1972,St. Lawrence,Steve Dolloff,F,JR,1,1,2,1971-72
+01/08/1972,St. Lawrence,Bob Brown,D,SR,0,1,1,1971-72
+01/08/1972,St. Lawrence,Bob Gryp,F,SR,0,2,2,1971-72
+01/08/1972,St. Lawrence,David Warner,D,JR,0,1,1,1971-72
+01/08/1972,St. Lawrence,Peter Thornton,F,SR,0,1,1,1971-72
 01/14/1972,Boston College,David Wisener,F,JR,2,0,2,1971-72
 01/14/1972,Boston College,Bob Brown,D,SR,1,0,1,1971-72
 01/14/1972,Boston College,Ray Cournoyea,F,SO,1,1,2,1971-72
@@ -5164,29 +5171,30 @@
 01/19/1972,Massachusetts,Bob Brown,D,SR,1,0,1,1971-72
 01/19/1972,Massachusetts,Ric Jordan,D,SR,1,1,2,1971-72
 01/19/1972,Massachusetts,Ray Cournoyea,F,SO,1,1,2,1971-72
-01/19/1972,Massachusetts,Guy Burrowes,F,SR,1,1,2,1971-72
-01/19/1972,Massachusetts,Ron Anderson,F,SR,0,1,1,1971-72
+01/19/1972,Massachusetts,Guy Burrowes,F,SR,1,2,3,1971-72
+01/19/1972,Massachusetts,Ron Anderson,F,SR,0,4,4,1971-72
 01/19/1972,Massachusetts,Bob Gryp,F,SR,0,3,3,1971-72
 01/19/1972,Massachusetts,David Warner,D,JR,0,1,1,1971-72
 01/22/1972,Vermont,Ron Anderson,F,SR,2,0,2,1971-72
-01/22/1972,Vermont,Bob Gryp,F,SR,1,0,1,1971-72
+01/22/1972,Vermont,Bob Gryp,F,SR,1,1,2,1971-72
 01/22/1972,Vermont,Mike LaGarde,D,JR,1,0,1,1971-72
-01/22/1972,Vermont,Bob Brown,D,SR,1,1,2,1971-72
+01/22/1972,Vermont,Bob Brown,D,SR,1,2,3,1971-72
 01/22/1972,Vermont,Ric Jordan,D,SR,1,2,3,1971-72
-01/22/1972,Vermont,David Wisener,F,JR,1,0,1,1971-72
+01/22/1972,Vermont,David Wisener,F,JR,1,1,2,1971-72
 01/22/1972,Vermont,Guy Burrowes,F,SR,0,3,3,1971-72
-01/22/1972,Vermont,Bob Murray,D,SR,0,1,1,1971-72
+01/22/1972,Vermont,Bob Murray,D,SR,0,2,2,1971-72
 01/22/1972,Vermont,Ray Cournoyea,F,SO,0,1,1,1971-72
 01/22/1972,Vermont,Don Cahoon,F,SR,0,1,1,1971-72
 01/26/1972,Providence,Guy Burrowes,F,SR,3,1,4,1971-72
 01/26/1972,Providence,Bob Brown,D,SR,1,0,1,1971-72
 01/26/1972,Providence,Peter Thornton,F,SR,1,0,1,1971-72
-01/26/1972,Providence,Mike LaGarde,D,JR,1,1,2,1971-72
+01/26/1972,Providence,Mike LaGarde,D,JR,1,2,3,1971-72
 01/26/1972,Providence,Ray Cournoyea,F,SO,1,0,1,1971-72
 01/26/1972,Providence,Bob Gryp,F,SR,0,3,3,1971-72
 01/26/1972,Providence,Ric Jordan,D,SR,0,2,2,1971-72
 01/26/1972,Providence,Ron Anderson,F,SR,0,2,2,1971-72
 01/26/1972,Providence,David Wisener,F,JR,0,1,1,1971-72
+01/26/1972,Providence,Steve Dolloff,F,JR,0,1,1,1971-72
 01/29/1972,St. Louis,Bob Gryp,F,SR,1,0,1,1971-72
 01/29/1972,St. Louis,Don Cahoon,F,SR,1,2,3,1971-72
 01/29/1972,St. Louis,Paul Giandomenico,F,SR,1,0,1,1971-72
@@ -5239,6 +5247,9 @@
 02/18/1972,Rensselaer,John Danby,F,SR,0,2,2,1971-72
 02/18/1972,Rensselaer,Bob Murray,D,SR,0,1,1,1971-72
 02/18/1972,Rensselaer,Peter Thornton,F,SR,0,1,1,1971-72
+02/18/1972,Rensselaer,Bill Flynn,F,SR,0,1,1,1971-72
+02/18/1972,Rensselaer,Ray Cournoyea,F,SO,0,1,1,1971-72
+02/18/1972,Rensselaer,Steve Dolloff,F,JR,0,1,1,1971-72
 02/23/1972,Boston College,Ron Anderson,F,SR,2,1,3,1971-72
 02/23/1972,Boston College,Ric Jordan,D,SR,1,1,2,1971-72
 02/23/1972,Boston College,Don Cahoon,F,SR,1,0,1,1971-72
@@ -5246,13 +5257,14 @@
 02/23/1972,Boston College,Steve Dolloff,F,JR,0,3,3,1971-72
 02/23/1972,Boston College,John Danby,F,SR,0,1,1,1971-72
 02/23/1972,Boston College,Guy Burrowes,F,SR,0,1,1,1971-72
+02/23/1972,Boston College,Bill Flynn,F,SR,0,1,1,1971-72
 02/26/1972,Providence,Ron Anderson,F,SR,3,0,3,1971-72
 02/26/1972,Providence,Paul Giandomenico,F,SR,1,0,1,1971-72
 02/26/1972,Providence,Guy Burrowes,F,SR,1,1,2,1971-72
-02/26/1972,Providence,Bill Flynn,F,SR,1,0,1,1971-72
+02/26/1972,Providence,Bill Flynn,F,SR,1,1,2,1971-72
 02/26/1972,Providence,Bob Gryp,F,SR,0,1,1,1971-72
 02/26/1972,Providence,Don Cahoon,F,SR,0,1,1,1971-72
-02/26/1972,Providence,Mike LaGarde,D,JR,0,2,2,1971-72
+02/26/1972,Providence,Mike LaGarde,D,JR,0,3,3,1971-72
 02/26/1972,Providence,Steve Dolloff,F,JR,0,2,2,1971-72
 02/26/1972,Providence,Bob Brown,D,SR,0,1,1,1971-72
 02/26/1972,Providence,Ric Jordan,D,SR,0,1,1,1971-72
@@ -5332,6 +5344,7 @@
 11/29/1972,Dartmouth,Paul O'Neil,F,SO,1,1,2,1972-73
 11/29/1972,Dartmouth,David Warner,D,SR,1,0,1,1972-73
 11/29/1972,Dartmouth,Vic Stanfield,D,SO,0,3,3,1972-73
+11/29/1972,Dartmouth,David Wisener,F,JR,0,1,1,1971-72
 12/02/1972,Brown,David Wisener,F,SR,2,1,3,1972-73
 12/02/1972,Brown,Larry Abbott,D,SR,0,1,1,1972-73
 12/02/1972,Brown,Steve Dolloff,F,SR,0,3,3,1972-73

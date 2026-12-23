@@ -4255,7 +4255,7 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 03/05/1971,Colgate,Mike LaGarde,Don Cahoon,,2,4,56,1970-71
 03/05/1971,Colgate,Ric Jordan,Bob Brown,Steve Dolloff,2,14,26,1970-71
 03/05/1971,Colgate,Bob Gryp,John Danby,Ric Jordan,2,18,15,1970-71
-03/05/1971,Colgate,Unknown,,,2,0,0,1970-71
+03/05/1971,Colgate,Ron Anderson,Guy Burrowes,Steve Dolloff,2,14,26,1970-71
 03/05/1971,Colgate,John Danby,Bob Brown,,3,9,43,1970-71
 03/09/1971,Rensselaer,John Danby,Steve Stirling,Ric Jordan,1,5,11,1970-71
 03/09/1971,Rensselaer,Steve Stirling,Wayne Gowing,Ric Jordan,1,6,7,1970-71
@@ -4293,27 +4293,27 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 12/01/1971,Brown,Bob Brown,Ric Jordan,Bob Gryp,1,6,31,1971-72
 12/01/1971,Brown,Bob Gryp,Bob Brown,Bob Murray,2,13,49,1971-72
 12/01/1971,Brown,Bob Gryp,John Danby,Bob Brown,3,3,4,1971-72
-12/04/1971,New Hampshire,Unknown,,,0,0,0,1971-72
-12/04/1971,New Hampshire,Unknown,,,0,0,0,1971-72
+12/04/1971,New Hampshire,Paul Giandomenico,Steve Dolloff,Don Cahoon,1,16,47,1971-72
+12/04/1971,New Hampshire,Bob Gryp,John Danby,Guy Burrowes,3,9,11,1971-72
 12/08/1971,Harvard,Peter Thornton,David Wisener,,1,14,3,1971-72
 12/08/1971,Harvard,Ron Anderson,Peter Thornton,Bob Brown,1,14,48,1971-72
 12/08/1971,Harvard,Ron Anderson,,,2,10,41,1971-72
 12/08/1971,Harvard,Guy Burrowes,John Danby,Bob Gryp,3,0,8,1971-72
-12/11/1971,Princeton,Unknown,,,0,0,0,1971-72
-12/11/1971,Princeton,Unknown,,,0,0,0,1971-72
-12/11/1971,Princeton,Unknown,,,0,0,0,1971-72
-12/11/1971,Princeton,Unknown,,,0,0,0,1971-72
-12/11/1971,Princeton,Unknown,,,0,0,0,1971-72
-12/11/1971,Princeton,Unknown,,,0,0,0,1971-72
-12/13/1971,Ohio University,Unknown,,,0,0,0,1971-72
-12/13/1971,Ohio University,Unknown,,,0,0,0,1971-72
-12/13/1971,Ohio University,Unknown,,,0,0,0,1971-72
-12/13/1971,Ohio University,Unknown,,,0,0,0,1971-72
-12/13/1971,Ohio University,Unknown,,,0,0,0,1971-72
-12/13/1971,Ohio University,Unknown,,,0,0,0,1971-72
-12/13/1971,Ohio University,Unknown,,,0,0,0,1971-72
-12/13/1971,Ohio University,Unknown,,,0,0,0,1971-72
-12/13/1971,Ohio University,Unknown,,,0,0,0,1971-72
+12/11/1971,Princeton,Bob Brown,Guy Burrowes,Bob Gryp,2,0,0,1971-72
+12/11/1971,Princeton,Ric Jordan,Bob Gryp,Bob Brown,2,0,0,1971-72
+12/11/1971,Princeton,John Danby,,,2,0,0,1971-72
+12/11/1971,Princeton,Ron Anderson,Ric Jordan,David Wisener,3,0,0,1971-72
+12/11/1971,Princeton,Steve Dolloff,Paul Giandomenico,Bob Gryp,3,0,0,1971-72
+12/11/1971,Princeton,Ron Anderson,Larry Abbott,,3,0,0,1971-72
+12/13/1971,Ohio University,N/A,,,0,0,0,1971-72
+12/13/1971,Ohio University,N/A,,,0,0,0,1971-72
+12/13/1971,Ohio University,N/A,,,0,0,0,1971-72
+12/13/1971,Ohio University,N/A,,,0,0,0,1971-72
+12/13/1971,Ohio University,N/A,,,0,0,0,1971-72
+12/13/1971,Ohio University,N/A,,,0,0,0,1971-72
+12/13/1971,Ohio University,N/A,,,0,0,0,1971-72
+12/13/1971,Ohio University,N/A,,,0,0,0,1971-72
+12/13/1971,Ohio University,N/A,,,0,0,0,1971-72
 12/21/1971,Northeastern,Guy Burrowes,John Danby,Bob Gryp,2,1,34,1971-72
 12/21/1971,Northeastern,Ric Jordan,John Danby,Bob Brown,2,7,8,1971-72
 12/21/1971,Northeastern,John Danby,Bob Brown,Guy Burrowes,2,15,58,1971-72
@@ -4322,98 +4322,98 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 12/22/1971,Rensselaer,Guy Burrowes,Bob Brown,John Danby,3,9,8,1971-72
 12/22/1971,Rensselaer,Bob Brown,John Danby,,3,18,46,1971-72
 12/22/1971,Rensselaer,John Danby,Guy Burrowes,Bob Gryp,3,19,2,1971-72
-12/29/1971,Minnesota,Unknown,,,0,0,0,1971-72
-12/29/1971,Minnesota,Unknown,,,0,0,0,1971-72
-12/29/1971,Minnesota,Unknown,,,0,0,0,1971-72
-12/29/1971,Minnesota,Unknown,,,0,0,0,1971-72
-12/30/1971,Cornell,Unknown,,,0,0,0,1971-72
-12/30/1971,Cornell,Unknown,,,0,0,0,1971-72
-01/04/1972,Merrimack,Unknown,,,0,0,0,1971-72
-01/04/1972,Merrimack,Unknown,,,0,0,0,1971-72
-01/04/1972,Merrimack,Unknown,,,0,0,0,1971-72
-01/04/1972,Merrimack,Unknown,,,0,0,0,1971-72
-01/04/1972,Merrimack,Unknown,,,0,0,0,1971-72
-01/04/1972,Merrimack,Unknown,,,0,0,0,1971-72
-01/04/1972,Merrimack,Unknown,,,0,0,0,1971-72
-01/04/1972,Merrimack,Unknown,,,0,0,0,1971-72
-01/04/1972,Merrimack,Unknown,,,0,0,0,1971-72
-01/04/1972,Merrimack,Unknown,,,0,0,0,1971-72
-01/04/1972,Merrimack,Unknown,,,0,0,0,1971-72
-01/04/1972,Merrimack,Unknown,,,0,0,0,1971-72
-01/04/1972,Merrimack,Unknown,,,0,0,0,1971-72
-01/07/1972,Clarkson,Unknown,,,0,0,0,1971-72
-01/07/1972,Clarkson,Unknown,,,0,0,0,1971-72
-01/08/1972,St. Lawrence,Unknown,,,0,0,0,1971-72
-01/08/1972,St. Lawrence,Unknown,,,0,0,0,1971-72
-01/08/1972,St. Lawrence,Unknown,,,0,0,0,1971-72
-01/08/1972,St. Lawrence,Unknown,,,0,0,0,1971-72
-01/08/1972,St. Lawrence,Unknown,,,0,0,0,1971-72
-01/14/1972,Boston College,Unknown,,,0,0,0,1971-72
-01/14/1972,Boston College,Unknown,,,0,0,0,1971-72
-01/14/1972,Boston College,Unknown,,,0,0,0,1971-72
-01/14/1972,Boston College,Unknown,,,0,0,0,1971-72
-01/19/1972,Massachusetts,Unknown,,,0,0,0,1971-72
-01/19/1972,Massachusetts,Unknown,,,0,0,0,1971-72
-01/19/1972,Massachusetts,Unknown,,,0,0,0,1971-72
-01/19/1972,Massachusetts,Unknown,,,0,0,0,1971-72
-01/19/1972,Massachusetts,Unknown,,,0,0,0,1971-72
-01/19/1972,Massachusetts,Unknown,,,0,0,0,1971-72
-01/22/1972,Vermont,Unknown,,,0,0,0,1971-72
-01/22/1972,Vermont,Unknown,,,0,0,0,1971-72
-01/22/1972,Vermont,Unknown,,,0,0,0,1971-72
-01/22/1972,Vermont,Unknown,,,0,0,0,1971-72
-01/22/1972,Vermont,Unknown,,,0,0,0,1971-72
-01/22/1972,Vermont,Unknown,,,0,0,0,1971-72
-01/22/1972,Vermont,Unknown,,,0,0,0,1971-72
-01/26/1972,Providence,Unknown,,,0,0,0,1971-72
-01/26/1972,Providence,Unknown,,,0,0,0,1971-72
-01/26/1972,Providence,Unknown,,,0,0,0,1971-72
-01/26/1972,Providence,Unknown,,,0,0,0,1971-72
-01/26/1972,Providence,Unknown,,,0,0,0,1971-72
-01/26/1972,Providence,Unknown,,,0,0,0,1971-72
-01/26/1972,Providence,Unknown,,,0,0,0,1971-72
+12/29/1971,Minnesota,Steve Dolloff,,,2,10,5,1971-72
+12/29/1971,Minnesota,Steve Dolloff,Peter Thornton,,3,6,19,1971-72
+12/29/1971,Minnesota,Don Cahoon,David Wisener,Bob Brown,3,19,8,1971-72
+12/29/1971,Minnesota,John Danby,Ric Jordan,Bob Brown,OT2,0,47,1971-72
+12/30/1971,Cornell,Guy Burrowes,John Danby,,2,9,36,1971-72
+12/30/1971,Cornell,Peter Thornton,Steve Dolloff,Paul Giandomenico,2,13,39,1971-72
+01/04/1972,Merrimack,Bob Murray,Guy Burrowes,Bob Gryp,1,0,0,1971-72
+01/04/1972,Merrimack,Don Cahoon,David Wisener,Ron Anderson,1,0,0,1971-72
+01/04/1972,Merrimack,Jim Connors,Bill Flynn,Ray Cournoyea,1,0,0,1971-72
+01/04/1972,Merrimack,Don Cahoon,Ron Anderson,Bob Murray,1,0,0,1971-72
+01/04/1972,Merrimack,Ric Jordan,Ron Anderson,Bob Brown,2,0,0,1971-72
+01/04/1972,Merrimack,John Danby,Bob Gryp,Ron Anderson,2,0,0,1971-72
+01/04/1972,Merrimack,John Danby,David Wisener,Bob Brown,2,0,0,1971-72
+01/04/1972,Merrimack,Ron Anderson,Don Cahoon,,2,0,0,1971-72
+01/04/1972,Merrimack,Steve Dolloff,John Danby,,2,0,0,1971-72
+01/04/1972,Merrimack,Peter Thornton,Steve Dolloff,Paul Giandomenico,2,0,0,1971-72
+01/04/1972,Merrimack,Steve Dolloff,Ray Cournoyea,Mike LaGarde,3,0,0,1971-72
+01/04/1972,Merrimack,David Wisener,Don Cahoon,,3,0,0,1971-72
+01/04/1972,Merrimack,Bob Gryp,Ron Anderson,Ric Jordan,3,0,0,1971-72
+01/07/1972,Clarkson,David Wisener,Bob Murray,,3,12,39,1971-72
+01/07/1972,Clarkson,John Danby,Ron Anderson,Bob Gryp,3,0,0,1971-72
+01/08/1972,St. Lawrence,John Danby,Bob Brown,Bob Gryp,1,5,21,1971-72
+01/08/1972,St. Lawrence,Guy Burrowes,Bob Gryp,John Danby,1,0,0,1971-72
+01/08/1972,St. Lawrence,John Danby,David Warner,,1,0,0,1971-72
+01/08/1972,St. Lawrence,Bill Flynn,Peter Thornton,Steve Dolloff,2,0,0,1971-72
+01/08/1972,St. Lawrence,Steve Dolloff,,,3,0,0,1971-72
+01/14/1972,Boston College,David Wisener,Guy Burrowes,Bob Gryp,1,8,57,1971-72
+01/14/1972,Boston College,David Wisener,Bob Gryp,Ric Jordan,1,12,36,1971-72
+01/14/1972,Boston College,Bob Brown,Ray Cournoyea,Ric Jordan,2,1,0,1971-72
+01/14/1972,Boston College,Ray Cournoyea,Don Cahoon,Ron Anderson,2,18,7,1971-72
+01/19/1972,Massachusetts,Don Cahoon,Ray Cournoyea,Ron Anderson,1,18,21,1971-72
+01/19/1972,Massachusetts,David Wisener,Bob Gryp,Guy Burrowes,2,2,12,1971-72
+01/19/1972,Massachusetts,Bob Brown,Ric Jordan,Ron Anderson,2,12,54,1971-72
+01/19/1972,Massachusetts,Ric Jordan,Ron Anderson,Guy Burrowes,3,0,40,1971-72
+01/19/1972,Massachusetts,Ray Cournoyea,David Warner,Ron Anderson,3,7,30,1971-72
+01/19/1972,Massachusetts,Guy Burrowes,Bob Gryp,David Wisener,3,17,28,1971-72
+01/22/1972,Vermont,Ron Anderson,Bob Murray,Ray Cournoyea,1,1,15,1971-72
+01/22/1972,Vermont,Bob Gryp,Bob Brown,Guy Burrowes,1,15,20,1971-72
+01/22/1972,Vermont,Ron Anderson,Ric Jordan,Guy Burrowes,1,16,48,1971-72
+01/22/1972,Vermont,Mike LaGarde,Don Cahoon,Bob Murray,2,12,25,1971-72
+01/22/1972,Vermont,Bob Brown,David Wisener,Guy Burrowes,3,1,6,1971-72
+01/22/1972,Vermont,Ric Jordan,Bob Gryp,Bob Brown,3,8,57,1971-72
+01/22/1972,Vermont,David Wisener,Ric Jordan,,3,16,58,1971-72
+01/26/1972,Providence,Bob Brown,Ric Jordan,Ron Anderson,1,17,51,1971-72
+01/26/1972,Providence,Peter Thornton,Steve Dolloff,Mike LaGarde,2,3,22,1971-72
+01/26/1972,Providence,Guy Burrowes,Bob Gryp,,2,5,26,1971-72
+01/26/1972,Providence,Guy Burrowes,David Wisener,,2,8,52,1971-72
+01/26/1972,Providence,Mike LaGarde,Bob Gryp,Guy Burrowes,3,9,44,1971-72
+01/26/1972,Providence,Ray Cournoyea,Ron Anderson,Ric Jordan,3,10,44,1971-72
+01/26/1972,Providence,Guy Burrowes,Mike LaGarde,Bob Gryp,3,17,33,1971-72
 01/29/1972,St. Louis,Bob Gryp,Guy Burrowes,Bob Brown,1,0,46,1971-72
 01/29/1972,St. Louis,Don Cahoon,Ray Cournoyea,Ron Anderson,1,19,28,1971-72
 01/29/1972,St. Louis,Paul Giandomenico,,,2,16,57,1971-72
 01/29/1972,St. Louis,Ray Cournoyea,Don Cahoon,Ron Anderson,2,18,37,1971-72
 01/29/1972,St. Louis,Ron Anderson,Bill Flynn,Don Cahoon,3,3,4,1971-72
-02/03/1972,Colgate,Unknown,,,0,0,0,1971-72
-02/03/1972,Colgate,Unknown,,,0,0,0,1971-72
-02/03/1972,Colgate,Unknown,,,0,0,0,1971-72
-02/03/1972,Colgate,Unknown,,,0,0,0,1971-72
-02/03/1972,Colgate,Unknown,,,0,0,0,1971-72
+02/03/1972,Colgate,Bob Brown,Guy Burrowes,,2,1,9,1971-72
+02/03/1972,Colgate,Bob Gryp,John Danby,Ron Anderson,3,6,7,1971-72
+02/03/1972,Colgate,Paul Giandomenico,Steve Dolloff,,3,8,5,1971-72
+02/03/1972,Colgate,Don Cahoon,,,3,9,31,1971-72
+02/03/1972,Colgate,Bob Brown,Peter Thornton,,3,15,59,1971-72
 02/07/1972,Boston College,Mike LaGarde,Peter Thornton,,2,12,44,1971-72
 02/07/1972,Boston College,John Danby,Bob Brown,Ric Jordan,2,15,30,1971-72
 02/07/1972,Boston College,John Danby,Paul Giandomenico,Peter Thornton,3,3,39,1971-72
 02/07/1972,Boston College,Paul Giandomenico,Steve Dolloff,,3,14,16,1971-72
-02/11/1972,New Hampshire,Unknown,,,0,0,0,1971-72
-02/11/1972,New Hampshire,Unknown,,,0,0,0,1971-72
-02/11/1972,New Hampshire,Unknown,,,0,0,0,1971-72
-02/11/1972,New Hampshire,Unknown,,,0,0,0,1971-72
-02/11/1972,New Hampshire,Unknown,,,0,0,0,1971-72
-02/11/1972,New Hampshire,Unknown,,,0,0,0,1971-72
+02/11/1972,New Hampshire,Peter Thornton,Paul Giandomenico,Steve Dolloff,1,5,32,1971-72
+02/11/1972,New Hampshire,Don Cahoon,Mike LaGarde,John Danby,1,12,53,1971-72
+02/11/1972,New Hampshire,John Danby,Bob Gryp,Ric Jordan,2,12,24,1971-72
+02/11/1972,New Hampshire,John Danby,Don Cahoon,Bob Brown,3,0,33,1971-72
+02/11/1972,New Hampshire,Bob Brown,,,3,5,4,1971-72
+02/11/1972,New Hampshire,David Wisener,Bob Gryp,,3,8,29,1971-72
 02/14/1972,Harvard,John Danby,Ron Anderson,Bob Gryp,1,12,18,1971-72
 02/14/1972,Harvard,Ric Jordan,Bob Brown,John Danby,2,3,2,1971-72
 02/14/1972,Harvard,Peter Thornton,Ron Anderson,Bob Murray,3,11,10,1971-72
 02/14/1972,Harvard,John Danby,Don Cahoon,Ric Jordan,3,13,3,1971-72
-02/18/1972,Rensselaer,Unknown,,,0,0,0,1971-72
-02/18/1972,Rensselaer,Unknown,,,0,0,0,1971-72
-02/18/1972,Rensselaer,Unknown,,,0,0,0,1971-72
-02/18/1972,Rensselaer,Unknown,,,0,0,0,1971-72
-02/18/1972,Rensselaer,Unknown,,,0,0,0,1971-72
-02/18/1972,Rensselaer,Unknown,,,0,0,0,1971-72
-02/18/1972,Rensselaer,Unknown,,,0,0,0,1971-72
-02/23/1972,Boston College,Unknown,,,0,0,0,1971-72
-02/23/1972,Boston College,Unknown,,,0,0,0,1971-72
-02/23/1972,Boston College,Unknown,,,0,0,0,1971-72
-02/23/1972,Boston College,Unknown,,,0,0,0,1971-72
-02/23/1972,Boston College,Unknown,,,0,0,0,1971-72
-02/26/1972,Providence,Unknown,,,0,0,0,1971-72
-02/26/1972,Providence,Unknown,,,0,0,0,1971-72
-02/26/1972,Providence,Unknown,,,0,0,0,1971-72
-02/26/1972,Providence,Unknown,,,0,0,0,1971-72
-02/26/1972,Providence,Unknown,,,0,0,0,1971-72
-02/26/1972,Providence,Unknown,,,0,0,0,1971-72
+02/18/1972,Rensselaer,Paul Giandomenico,Bob Murray,Peter Thornton,1,15,3,1971-72
+02/18/1972,Rensselaer,Bob Gryp,Ric Jordan,Bob Brown,1,13,43,1971-72
+02/18/1972,Rensselaer,Ric Jordan,John Danby,Bob Gryp,2,4,40,1971-72
+02/18/1972,Rensselaer,Don Cahoon,Bob Brown,Steve Dolloff,2,15,35,1971-72
+02/18/1972,Rensselaer,Ron Anderson,Bob Brown,John Danby,3,4,33,1971-72
+02/18/1972,Rensselaer,David Wisener,,,3,14,1,1971-72
+02/18/1972,Rensselaer,Ric Jordan,Bill Flynn,Ray Cournoyea,3,19,51,1971-72
+02/23/1972,Boston College,Ric Jordan,Steve Dolloff,Bob Brown,1,2,54,1971-72
+02/23/1972,Boston College,Ron Anderson,John Danby,,1,5,37,1971-72
+02/23/1972,Boston College,Ron Anderson,Guy Burrowes,Steve Dolloff,2,11,40,1971-72
+02/23/1972,Boston College,Don Cahoon,Ron Anderson,Bill Flynn,2,6,26,1971-72
+02/23/1972,Boston College,Bob Brown,Steve Dolloff,,3,6,26,1971-72
+02/26/1972,Providence,Ron Anderson,Bob Gryp,Guy Burrowes,1,8,44,1971-72
+02/26/1972,Providence,Ron Anderson,Don Cahoon,Mike LaGarde,2,1,51,1971-72
+02/26/1972,Providence,Ron Anderson,Mike LaGarde,,3,2,23,1971-72
+02/26/1972,Providence,Paul Giandomenico,Bill Flynn,Steve Dolloff,3,3,2,1971-72
+02/26/1972,Providence,Guy Burrowes,Bob Brown,Ric Jordan,3,10,11,1971-72
+02/26/1972,Providence,Bill Flynn,Steve Dolloff,Mike LaGarde,3,15,35,1971-72
 03/01/1972,Cornell,Don Cahoon,John Danby,Ron Anderson,1,17,0,1971-72
 03/01/1972,Cornell,John Danby,Bob Brown,Ric Jordan,3,8,4,1971-72
 03/07/1972,Rensselaer,Bob Brown,John Danby,,1,14,31,1971-72
@@ -4467,7 +4467,7 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 11/29/1972,Dartmouth,Paul O'Neil,Vic Stanfield,,3,5,40,1972-73
 11/29/1972,Dartmouth,Dick Decloe,Vic Stanfield,,3,10,35,1972-73
 11/29/1972,Dartmouth,Dick Decloe,Paul O'Neil,Vic Stanfield,3,13,41,1972-73
-11/29/1972,Dartmouth,David Wisener,Steve Dolloff,,3,19,45,1972-73
+11/29/1972,Dartmouth,David Warner,Steve Dolloff,,3,19,45,1972-73
 12/02/1972,Brown,Paul O'Neil,Larry Abbott,Dick Decloe,1,4,34,1972-73
 12/02/1972,Brown,Ray Cournoyea,David Wisener,Steve Dolloff,1,13,31,1972-73
 12/02/1972,Brown,Dick Decloe,Ken Kuzyk,,1,17,50,1972-73

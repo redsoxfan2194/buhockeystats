@@ -1540,7 +1540,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/04/1938,Brown,Clifton McCaleb,F,,1,0,0,0,1937-38
 03/04/1938,Brown,Frederick Kelleher,F,,1,0,0,0,1937-38
 03/04/1938,Brown,George Hoar,D,,1,0,0,0,1937-38
-03/04/1938,Brown,Joe Conaty,F,,1,0,0,0,1937-38
 03/04/1938,Brown,John Dewhurst,F,,1,0,0,0,1937-38
 03/04/1938,Brown,John Elliot,F,,1,0,0,0,1937-38
 03/04/1938,Brown,Richard Dow,F,,1,0,0,0,1937-38
@@ -4927,13 +4926,11 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/30/1958,Michigan State,Ron DiVincenzo,D,,1,0,0,0,1958-59
 12/30/1958,Michigan State,Russ McCurdy,D,,1,0,0,0,1958-59
 01/10/1959,Providence,Andy Giuliotti,F,,1,0,0,0,1958-59
-01/10/1959,Providence,Bill McCormack,F,,1,0,0,0,1958-59
 01/10/1959,Providence,Don Dolan,F,,1,0,0,0,1958-59
 01/10/1959,Providence,Earl Cornish,F,,1,0,0,0,1958-59
 01/10/1959,Providence,George Flynn,F,,1,0,0,0,1958-59
 01/10/1959,Providence,Jim Cross,F,,1,0,0,0,1958-59
 01/10/1959,Providence,John Leahy,F,,1,0,0,0,1958-59
-01/10/1959,Providence,Pat Enright,D,,1,0,0,0,1958-59
 01/14/1959,Boston College,Andy Giuliotti,F,,1,0,0,0,1958-59
 01/14/1959,Boston College,Bill Quinn,F,,1,0,0,0,1958-59
 01/14/1959,Boston College,Don Dolan,F,,1,0,0,0,1958-59
@@ -9356,7 +9353,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/05/1971,Colgate,Bill Flynn,F,JR,1,0,0,0,1970-71
 03/05/1971,Colgate,Bob Murray,D,JR,1,0,0,0,1970-71
 03/05/1971,Colgate,David Warner,D,SO,1,0,0,0,1970-71
-03/05/1971,Colgate,Guy Burrowes,F,JR,1,0,0,0,1970-71
 03/05/1971,Colgate,Larry Abbott,D,SO,1,0,0,0,1970-71
 03/05/1971,Colgate,Olivier Prechac,F,SR,1,0,0,0,1970-71
 03/05/1971,Colgate,Paul Giandomenico,F,JR,1,0,0,0,1970-71
@@ -9476,7 +9472,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/11/1971,Princeton,David Warner,D,JR,1,0,0,0,1971-72
 12/11/1971,Princeton,Don Cahoon,F,SR,1,0,0,0,1971-72
 12/11/1971,Princeton,Jim Connors,F,SO,1,0,0,0,1971-72
-12/11/1971,Princeton,Larry Abbott,D,JR,1,0,0,0,1971-72
 12/11/1971,Princeton,Mike LaGarde,D,JR,1,0,0,0,1971-72
 12/11/1971,Princeton,Peter Thornton,F,SR,1,0,0,0,1971-72
 12/11/1971,Princeton,Ray Cournoyea,F,SO,1,0,0,0,1971-72
@@ -9535,7 +9530,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/30/1971,Cornell,Ron Anderson,F,SR,1,0,0,0,1971-72
 01/04/1972,Merrimack,David Warner,D,JR,1,0,0,0,1971-72
 01/04/1972,Merrimack,Larry Abbott,D,JR,1,0,0,0,1971-72
-01/04/1972,Merrimack,Mike LaGarde,D,JR,1,0,0,0,1971-72
 01/04/1972,Merrimack,Ray Fowle,F,SO,1,0,0,0,1971-72
 01/07/1972,Clarkson,Bill Flynn,F,SR,1,0,0,0,1971-72
 01/07/1972,Clarkson,Bob Brown,D,SR,1,0,0,0,1971-72
@@ -9551,17 +9545,13 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/07/1972,Clarkson,Ray Fowle,F,SO,1,0,0,0,1971-72
 01/07/1972,Clarkson,Ric Jordan,D,SR,1,0,0,0,1971-72
 01/07/1972,Clarkson,Steve Dolloff,F,JR,1,0,0,0,1971-72
-01/08/1972,St. Lawrence,Bob Brown,D,SR,1,0,0,0,1971-72
-01/08/1972,St. Lawrence,Bob Gryp,F,SR,1,0,0,0,1971-72
 01/08/1972,St. Lawrence,Bob Murray,D,SR,1,0,0,0,1971-72
-01/08/1972,St. Lawrence,David Warner,D,JR,1,0,0,0,1971-72
 01/08/1972,St. Lawrence,David Wisener,F,JR,1,0,0,0,1971-72
 01/08/1972,St. Lawrence,Don Cahoon,F,SR,1,0,0,0,1971-72
 01/08/1972,St. Lawrence,Jim Connors,F,SO,1,0,0,0,1971-72
 01/08/1972,St. Lawrence,Larry Abbott,D,JR,1,0,0,0,1971-72
 01/08/1972,St. Lawrence,Mike LaGarde,D,JR,1,0,0,0,1971-72
 01/08/1972,St. Lawrence,Paul Giandomenico,F,SR,1,0,0,0,1971-72
-01/08/1972,St. Lawrence,Peter Thornton,F,SR,1,0,0,0,1971-72
 01/08/1972,St. Lawrence,Ray Cournoyea,F,SO,1,0,0,0,1971-72
 01/08/1972,St. Lawrence,Ray Fowle,F,SO,1,0,0,0,1971-72
 01/08/1972,St. Lawrence,Ric Jordan,D,SR,1,0,0,0,1971-72
@@ -9605,7 +9595,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/26/1972,Providence,Larry Abbott,D,JR,1,0,0,0,1971-72
 01/26/1972,Providence,Paul Giandomenico,F,SR,1,0,0,0,1971-72
 01/26/1972,Providence,Ray Fowle,F,SO,1,0,0,0,1971-72
-01/26/1972,Providence,Steve Dolloff,F,JR,1,0,0,0,1971-72
 01/29/1972,St. Louis,Bob Murray,D,SR,1,0,0,0,1971-72
 01/29/1972,St. Louis,David Warner,D,JR,1,0,0,0,1971-72
 01/29/1972,St. Louis,David Wisener,F,JR,1,0,0,0,1971-72
@@ -9659,16 +9648,12 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/14/1972,Harvard,Ray Cournoyea,F,SO,1,0,0,0,1971-72
 02/14/1972,Harvard,Ray Fowle,F,SO,1,0,0,0,1971-72
 02/14/1972,Harvard,Steve Dolloff,F,JR,1,0,0,0,1971-72
-02/18/1972,Rensselaer,Bill Flynn,F,SR,1,0,0,0,1971-72
 02/18/1972,Rensselaer,David Warner,D,JR,1,0,0,0,1971-72
 02/18/1972,Rensselaer,Guy Burrowes,F,SR,1,0,0,0,1971-72
 02/18/1972,Rensselaer,Jim Connors,F,SO,1,0,0,0,1971-72
 02/18/1972,Rensselaer,Larry Abbott,D,JR,1,0,0,0,1971-72
 02/18/1972,Rensselaer,Mike LaGarde,D,JR,1,0,0,0,1971-72
-02/18/1972,Rensselaer,Ray Cournoyea,F,SO,1,0,0,0,1971-72
 02/18/1972,Rensselaer,Ray Fowle,F,SO,1,0,0,0,1971-72
-02/18/1972,Rensselaer,Steve Dolloff,F,JR,1,0,0,0,1971-72
-02/23/1972,Boston College,Bill Flynn,F,SR,1,0,0,0,1971-72
 02/23/1972,Boston College,Bob Gryp,F,SR,1,0,0,0,1971-72
 02/23/1972,Boston College,Bob Murray,D,SR,1,0,0,0,1971-72
 02/23/1972,Boston College,David Warner,D,JR,1,0,0,0,1971-72
@@ -9797,7 +9782,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 11/29/1972,Dartmouth,Bill Burlington,F,SO,1,0,0,0,1972-73
 11/29/1972,Dartmouth,Bill Robbins,F,FR,1,0,0,0,1972-73
 11/29/1972,Dartmouth,Buddy Powers,F/D,SO,1,0,0,0,1972-73
-11/29/1972,Dartmouth,David Wisener,F,SR,1,0,0,0,1972-73
 11/29/1972,Dartmouth,Jerry Gryp,D,FR,1,0,0,0,1972-73
 11/29/1972,Dartmouth,Jim Glover,F,SO,1,0,0,0,1972-73
 11/29/1972,Dartmouth,Jim Lowell,F,SO,1,0,0,0,1972-73
@@ -9941,8 +9925,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/20/1973,Vermont,Jim Glover,F,SO,1,0,0,0,1972-73
 01/20/1973,Vermont,Jim Lowell,F,SO,1,0,0,0,1972-73
 01/20/1973,Vermont,Larry Abbott,D,SR,1,0,0,0,1972-73
-01/20/1973,Vermont,Paul O'Neil,F,SO,1,0,0,0,1972-73
-01/20/1973,Vermont,Peter Brown,D,FR,1,0,0,0,1972-73
 01/20/1973,Vermont,Peter Marzo,F,FR,1,0,0,0,1972-73
 01/20/1973,Vermont,Peter McCann,D,,1,0,0,0,1972-73
 01/23/1973,Northeastern,Bill Bishop,F,SO,1,0,0,0,1972-73
@@ -9958,8 +9940,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/23/1973,Northeastern,Larry Abbott,D,SR,1,0,0,0,1972-73
 01/23/1973,Northeastern,Peter Marzo,F,FR,1,0,0,0,1972-73
 01/26/1973,St. Lawrence,Bill Bishop,F,SO,1,0,0,0,1972-73
-01/26/1973,St. Lawrence,Buddy Powers,F/D,SO,1,0,0,0,1972-73
-01/26/1973,St. Lawrence,David Warner,D,SR,1,0,0,0,1972-73
 01/26/1973,St. Lawrence,Dick Decloe,F,,1,0,0,0,1972-73
 01/26/1973,St. Lawrence,Jim Glover,F,SO,1,0,0,0,1972-73
 01/26/1973,St. Lawrence,Jim Lowell,F,SO,1,0,0,0,1972-73
@@ -9976,7 +9956,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/30/1973,Massachusetts,Jim Lowell,F,SO,1,0,0,0,1972-73
 01/30/1973,Massachusetts,Larry Abbott,D,SR,1,0,0,0,1972-73
 01/30/1973,Massachusetts,Mike LaGarde,D,SR,1,0,0,0,1972-73
-01/30/1973,Massachusetts,Paul O'Neil,F,SO,1,0,0,0,1972-73
 01/30/1973,Massachusetts,Peter Brown,D,FR,1,0,0,0,1972-73
 01/30/1973,Massachusetts,Peter Marzo,F,FR,1,0,0,0,1972-73
 01/30/1973,Massachusetts,Peter McCann,D,,1,0,0,0,1972-73
@@ -10095,7 +10074,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/06/1973,Pennsylvania,Peter McCann,D,,1,0,0,0,1972-73
 03/06/1973,Pennsylvania,Ray Cournoyea,F,JR,1,0,0,0,1972-73
 11/25/1973,Bowling Green,Bill Robbins,F,SO,1,0,0,0,1973-74
-11/25/1973,Bowling Green,Bob Sunderland,D,FR,1,0,0,0,1973-74
 11/25/1973,Bowling Green,Chris Bannerman,D,SO,1,0,0,0,1973-74
 11/25/1973,Bowling Green,Dana Sennett,F,,1,0,0,0,1973-74
 11/25/1973,Bowling Green,Ed Walsh,G,SR,1,0,0,0,1973-74
@@ -10155,7 +10133,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/08/1973,Princeton,Bill Bishop,F,JR,1,0,0,0,1973-74
 12/08/1973,Princeton,Bill Burlington,F,JR,1,0,0,0,1973-74
 12/08/1973,Princeton,Bill Robbins,F,SO,1,0,0,0,1973-74
-12/08/1973,Princeton,Bob Sunderland,D,FR,1,0,0,0,1973-74
 12/08/1973,Princeton,Buddy Powers,F/D,JR,1,0,0,0,1973-74
 12/08/1973,Princeton,Dana Sennett,F,,1,0,0,0,1973-74
 12/08/1973,Princeton,Ed Walsh,G,SR,1,0,0,0,1973-74
@@ -10230,15 +10207,12 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/04/1974,Clarkson,Bill Bishop,F,JR,1,0,0,0,1973-74
 01/04/1974,Clarkson,Bob Sunderland,D,FR,1,0,0,0,1973-74
 01/04/1974,Clarkson,Buddy Powers,F/D,JR,1,0,0,0,1973-74
-01/04/1974,Clarkson,Chris Bannerman,D,SO,1,0,0,0,1973-74
 01/04/1974,Clarkson,Dana Sennett,F,,1,0,0,0,1973-74
 01/04/1974,Clarkson,Ed Walsh,G,SR,1,0,0,0,1973-74
 01/04/1974,Clarkson,Gary Fay,D,FR,1,0,0,0,1973-74
 01/04/1974,Clarkson,Jim Glover,F,JR,1,0,0,0,1973-74
-01/04/1974,Clarkson,John McClellan,F,FR,1,0,0,0,1973-74
 01/04/1974,Clarkson,Ken Kuzyk,F,SO,1,0,0,0,1973-74
 01/04/1974,Clarkson,Ray Cournoyea,F,SR,1,0,0,0,1973-74
-01/04/1974,Clarkson,Rick Meagher,F,FR,1,0,0,0,1973-74
 01/04/1974,Clarkson,Stan Mescon,F,,1,0,0,0,1973-74
 01/05/1974,St. Lawrence,Bill Buckton,F,SO,1,0,0,0,1973-74
 01/05/1974,St. Lawrence,Bill Burlington,F,JR,1,0,0,0,1973-74
@@ -10320,7 +10294,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/23/1974,Cornell,Stan Mescon,F,,1,0,0,0,1973-74
 01/26/1974,Clarkson,Bill Buckton,F,SO,1,0,0,0,1973-74
 01/26/1974,Clarkson,Bob Sunderland,D,FR,1,0,0,0,1973-74
-01/26/1974,Clarkson,Chris Bannerman,D,SO,1,0,0,0,1973-74
 01/26/1974,Clarkson,Dana Sennett,F,,1,0,0,0,1973-74
 01/26/1974,Clarkson,Ed Walsh,G,SR,1,0,0,0,1973-74
 01/26/1974,Clarkson,Mike Eruzione,F,FR,1,0,0,0,1973-74
@@ -10341,7 +10314,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/01/1974,Vermont,Dana Sennett,F,,1,0,0,0,1973-74
 02/01/1974,Vermont,Ed Walsh,G,SR,1,0,0,0,1973-74
 02/01/1974,Vermont,Gary Fay,D,FR,1,0,0,0,1973-74
-02/01/1974,Vermont,Jim Glover,F,JR,1,0,0,0,1973-74
 02/01/1974,Vermont,Jim Lowell,F,JR,1,0,0,0,1973-74
 02/01/1974,Vermont,John McClellan,F,FR,1,0,0,0,1973-74
 02/01/1974,Vermont,Ken Kuzyk,F,SO,1,0,0,0,1973-74
@@ -10404,8 +10376,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/20/1974,Boston College,Ray Cournoyea,F,SR,1,0,0,0,1973-74
 02/20/1974,Boston College,Stan Mescon,F,,1,0,0,0,1973-74
 02/20/1974,Boston College,Terry Meagher,F,SO,1,0,0,0,1973-74
-02/23/1974,Colgate,Bill Bishop,F,JR,1,0,0,0,1973-74
-02/23/1974,Colgate,Bill Buckton,F,SO,1,0,0,0,1973-74
 02/23/1974,Colgate,Bob Sunderland,D,FR,1,0,0,0,1973-74
 02/23/1974,Colgate,Buddy Powers,F/D,JR,1,0,0,0,1973-74
 02/23/1974,Colgate,Dana Sennett,F,,1,0,0,0,1973-74
@@ -10416,7 +10386,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/23/1974,Colgate,Stan Mescon,F,,1,0,0,0,1973-74
 02/23/1974,Colgate,Terry Meagher,F,SO,1,0,0,0,1973-74
 02/26/1974,Providence,Bill Bishop,F,JR,1,0,0,0,1973-74
-02/26/1974,Providence,Bill Buckton,F,SO,1,0,0,0,1973-74
 02/26/1974,Providence,Bob Sunderland,D,FR,1,0,0,0,1973-74
 02/26/1974,Providence,Dana Sennett,F,,1,0,0,0,1973-74
 02/26/1974,Providence,Ed Walsh,G,SR,1,0,0,0,1973-74
@@ -10434,7 +10403,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/28/1974,Merrimack,Ray Cournoyea,F,SR,1,0,0,0,1973-74
 02/28/1974,Merrimack,Rick Meagher,F,FR,1,0,0,0,1973-74
 02/28/1974,Merrimack,Stan Mescon,F,,1,0,0,0,1973-74
-03/05/1974,Dartmouth,Bill Burlington,F,JR,1,0,0,0,1973-74
 03/05/1974,Dartmouth,Bob Sunderland,D,FR,1,0,0,0,1973-74
 03/05/1974,Dartmouth,Buddy Powers,F/D,JR,1,0,0,0,1973-74
 03/05/1974,Dartmouth,Dana Sennett,F,,1,0,0,0,1973-74
@@ -10505,13 +10473,11 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 11/23/1974,Providence,Bill Bishop,F,SR,1,0,0,0,1974-75
 11/23/1974,Providence,Bill Buckton,F,JR,1,0,0,0,1974-75
 11/23/1974,Providence,Bill Robbins,F,JR,1,0,0,0,1974-75
-11/23/1974,Providence,Bob Dudley,D,SO,1,0,0,0,1974-75
 11/23/1974,Providence,Bob Sunderland,D,SO,1,0,0,0,1974-75
 11/23/1974,Providence,Chris Bannerman,D,JR,1,0,0,0,1974-75
 11/23/1974,Providence,Gary Fay,D,SO,1,0,0,0,1974-75
 11/23/1974,Providence,Jerry Gryp,D,JR,1,0,0,0,1974-75
 11/23/1974,Providence,Jim Lowell,F,SR,1,0,0,0,1974-75
-11/23/1974,Providence,John McClellan,F,SO,1,0,0,0,1974-75
 11/23/1974,Providence,Peter Brown,D,JR,1,0,0,0,1974-75
 11/23/1974,Providence,Terry Meagher,F,JR,1,0,0,0,1974-75
 11/28/1974,Clarkson,Bill Bishop,F,SR,1,0,0,0,1974-75
@@ -10632,7 +10598,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/12/1975,St. Louis,Ken Kuzyk,F,JR,1,0,0,0,1974-75
 01/12/1975,St. Louis,Mike Fidler,F,FR,1,0,0,0,1974-75
 01/12/1975,St. Louis,Peter Brown,D,JR,1,0,0,0,1974-75
-01/12/1975,St. Louis,Vic Stanfield,D,SR,1,0,0,0,1974-75
 01/15/1975,Vermont,Bill Bishop,F,SR,1,0,0,0,1974-75
 01/15/1975,Vermont,Bill Buckton,F,JR,1,0,0,0,1974-75
 01/15/1975,Vermont,Bill Burlington,F,SR,1,0,0,0,1974-75
@@ -10654,27 +10619,22 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/18/1975,Boston College,Peter Marzo,F,JR,1,0,0,0,1974-75
 01/21/1975,New Hampshire,Bill Bishop,F,SR,1,0,0,0,1974-75
 01/21/1975,New Hampshire,Bill Robbins,F,JR,1,0,0,0,1974-75
-01/21/1975,New Hampshire,Buddy Powers,F/D,SR,1,0,0,0,1974-75
 01/21/1975,New Hampshire,Chris Bannerman,D,JR,1,0,0,0,1974-75
 01/21/1975,New Hampshire,Gary Fay,D,SO,1,0,0,0,1974-75
 01/21/1975,New Hampshire,Jerry Gryp,D,JR,1,0,0,0,1974-75
 01/21/1975,New Hampshire,Jim Lowell,F,SR,1,0,0,0,1974-75
-01/21/1975,New Hampshire,John McClellan,F,SO,1,0,0,0,1974-75
 01/21/1975,New Hampshire,Peter Brown,D,JR,1,0,0,0,1974-75
 01/21/1975,New Hampshire,Peter Marzo,F,JR,1,0,0,0,1974-75
 01/21/1975,New Hampshire,Terry Meagher,F,JR,1,0,0,0,1974-75
 01/21/1975,New Hampshire,Vic Stanfield,D,SR,1,0,0,0,1974-75
 01/24/1975,Princeton,Bill Bishop,F,SR,1,0,0,0,1974-75
-01/24/1975,Princeton,Bill Robbins,F,JR,1,0,0,0,1974-75
 01/24/1975,Princeton,Bob Dudley,D,SO,1,0,0,0,1974-75
 01/24/1975,Princeton,Bob Sunderland,D,SO,1,0,0,0,1974-75
 01/24/1975,Princeton,Buddy Powers,F/D,SR,1,0,0,0,1974-75
 01/24/1975,Princeton,Chris Bannerman,D,JR,1,0,0,0,1974-75
 01/24/1975,Princeton,Jim Glover,F,SR,1,0,0,0,1974-75
 01/24/1975,Princeton,Jim Lowell,F,SR,1,0,0,0,1974-75
-01/24/1975,Princeton,John McClellan,F,SO,1,0,0,0,1974-75
 01/24/1975,Princeton,Peter Brown,D,JR,1,0,0,0,1974-75
-01/24/1975,Princeton,Terry Meagher,F,JR,1,0,0,0,1974-75
 01/25/1975,St. Lawrence,Bill Bishop,F,SR,1,0,0,0,1974-75
 01/25/1975,St. Lawrence,Bob Dudley,D,SO,1,0,0,0,1974-75
 01/25/1975,St. Lawrence,Buddy Powers,F/D,SR,1,0,0,0,1974-75
@@ -10718,7 +10678,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/03/1975,Boston College,Mike Fidler,F,FR,1,0,0,0,1974-75
 02/03/1975,Boston College,Peter Brown,D,JR,1,0,0,0,1974-75
 02/03/1975,Boston College,Rick Meagher,F,SO,1,0,0,0,1974-75
-02/03/1975,Boston College,Terry Meagher,F,JR,1,0,0,0,1974-75
 02/08/1975,Colgate,Bill Bishop,F,SR,1,0,0,0,1974-75
 02/08/1975,Colgate,Bill Burlington,F,SR,1,0,0,0,1974-75
 02/08/1975,Colgate,Bill Robbins,F,JR,1,0,0,0,1974-75
@@ -10779,7 +10738,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/26/1975,Cornell,John McClellan,F,SO,1,0,0,0,1974-75
 02/26/1975,Cornell,Ken Kuzyk,F,JR,1,0,0,0,1974-75
 02/26/1975,Cornell,Rick Meagher,F,SO,1,0,0,0,1974-75
-02/26/1975,Cornell,Vic Stanfield,D,SR,1,0,0,0,1974-75
 03/01/1975,Northeastern,Bill Bishop,F,SR,1,0,0,0,1974-75
 03/01/1975,Northeastern,Chris Bannerman,D,JR,1,0,0,0,1974-75
 03/01/1975,Northeastern,Jerry Gryp,D,JR,1,0,0,0,1974-75
@@ -10807,7 +10765,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/07/1975,Vermont,Peter Brown,D,JR,1,0,0,0,1974-75
 03/07/1975,Vermont,Vic Stanfield,D,SR,1,0,0,0,1974-75
 03/08/1975,Harvard,Bill Bishop,F,SR,1,0,0,0,1974-75
-03/08/1975,Harvard,Bob Sunderland,D,SO,1,0,0,0,1974-75
 03/08/1975,Harvard,Chris Bannerman,D,JR,1,0,0,0,1974-75
 03/08/1975,Harvard,Gary Fay,D,SO,1,0,0,0,1974-75
 03/08/1975,Harvard,Jerry Gryp,D,JR,1,0,0,0,1974-75
@@ -10949,7 +10906,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/06/1976,Northeastern,Bob Sunderland,D,JR,1,0,0,0,1975-76
 01/06/1976,Northeastern,Chris Bannerman,D,SR,1,0,0,0,1975-76
 01/06/1976,Northeastern,Gary Fay,D,JR,1,0,0,0,1975-76
-01/06/1976,Northeastern,Jack O'Callahan,D,FR,1,0,0,0,1975-76
 01/06/1976,Northeastern,Jerry Gryp,D,SR,1,0,0,0,1975-76
 01/06/1976,Northeastern,John Fox,D,FR,1,0,0,0,1975-76
 01/06/1976,Northeastern,John McClellan,F,JR,1,0,0,0,1975-76
@@ -11107,7 +11063,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/09/1976,Boston College,Rick Meagher,F,JR,1,0,0,0,1975-76
 02/09/1976,Boston College,Vince Mullins,F,,1,0,0,0,1975-76
 02/14/1976,Rensselaer,Bill O'Neill,D,FR,1,0,0,0,1975-76
-02/14/1976,Rensselaer,Bill Robbins,F,SR,1,0,0,0,1975-76
 02/14/1976,Rensselaer,Bob Boileau,F,FR,1,0,0,0,1975-76
 02/14/1976,Rensselaer,Bob Dudley,D,JR,1,0,0,0,1975-76
 02/14/1976,Rensselaer,Chris Bannerman,D,SR,1,0,0,0,1975-76
