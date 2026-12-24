@@ -4150,14 +4150,15 @@
 11/29/1967,Yale,Mike Hyndman,F,SO,2,1,3,1967-68
 11/29/1967,Yale,Serge Boily,F,JR,1,2,3,1967-68
 11/29/1967,Yale,Wayne Decker,D,SO,1,0,1,1967-68
-12/01/1967,New Hampshire,Serge Boily,F,JR,2,2,4,1967-68
+12/01/1967,New Hampshire,Serge Boily,F,JR,2,3,5,1967-68
 12/01/1967,New Hampshire,Bill Hinch,D,JR,1,0,1,1967-68
 12/01/1967,New Hampshire,Darrell Abbott,D,JR,1,1,2,1967-68
 12/01/1967,New Hampshire,Larry Davenport,F,SO,1,0,1,1967-68
-12/01/1967,New Hampshire,Mike Hyndman,F,SO,1,2,3,1967-68
+12/01/1967,New Hampshire,Mike Hyndman,F,SO,1,3,4,1967-68
 12/01/1967,New Hampshire,Eddie Wright,F,JR,1,1,2,1967-68
 12/01/1967,New Hampshire,Mickey Gray,F,JR,0,1,1,1967-68
 12/01/1967,New Hampshire,Herb Wakabayashi,F,JR,0,1,1,1967-68
+12/01/1967,New Hampshire,Dick Toomey,F,SO,0,1,1,1967-68
 12/06/1967,Harvard,Mike Hyndman,F,SO,0,1,1,1967-68
 12/06/1967,Harvard,Mickey Gray,F,JR,0,1,1,1967-68
 12/06/1967,Harvard,Larry Davenport,F,SO,1,0,1,1967-68
@@ -4172,6 +4173,7 @@
 12/09/1967,Eastern Nationals,Mike Hyndman,F,SO,1,0,1,1967-68
 12/09/1967,Eastern Nationals,Darrell Abbott,D,JR,0,2,2,1967-68
 12/09/1967,Eastern Nationals,Bill Hinch,D,JR,0,1,1,1967-68
+12/09/1967,Eastern Nationals,Larry Davenport,F,SO,0,1,1,1967-68
 12/12/1967,Boston College,Wayne Decker,D,SO,0,1,1,1967-68
 12/12/1967,Boston College,Mike Hyndman,F,SO,1,1,2,1967-68
 12/12/1967,Boston College,Mickey Gray,F,JR,1,1,2,1967-68
@@ -4205,12 +4207,12 @@
 12/29/1967,Northeastern,Wayne Decker,D,SO,0,1,1,1967-68
 12/29/1967,Northeastern,Jim Dakin,D,JR,0,1,1,1967-68
 12/30/1967,St. Francis Xavier,Herb Wakabayashi,F,JR,2,1,3,1967-68
-12/30/1967,St. Francis Xavier,Dick Toomey,F,SO,1,0,1,1967-68
+12/30/1967,St. Francis Xavier,Dick Toomey,F,SO,1,1,2,1967-68
 12/30/1967,St. Francis Xavier,Mike Hyndman,F,SO,1,1,2,1967-68
 12/30/1967,St. Francis Xavier,Serge Boily,F,JR,1,0,1,1967-68
-12/30/1967,St. Francis Xavier,Larry Davenport,F,SO,1,0,1,1967-68
+12/30/1967,St. Francis Xavier,Larry Davenport,F,SO,1,1,2,1967-68
 12/30/1967,St. Francis Xavier,Darrell Abbott,D,JR,1,0,1,1967-68
-12/30/1967,St. Francis Xavier,Bill Hinch,D,JR,0,3,3,1967-68
+12/30/1967,St. Francis Xavier,Bill Hinch,D,JR,0,4,4,1967-68
 12/30/1967,St. Francis Xavier,Jack Parker,F,SR,0,1,1,1967-68
 12/30/1967,St. Francis Xavier,Eddie Wright,F,JR,0,1,1,1967-68
 12/30/1967,St. Francis Xavier,Mickey Gray,F,JR,0,1,1,1967-68
@@ -4219,7 +4221,7 @@
 01/06/1968,Rensselaer,Eddie Wright,F,JR,0,1,1,1967-68
 01/06/1968,Rensselaer,Herb Wakabayashi,F,JR,2,0,2,1967-68
 01/06/1968,Rensselaer,Serge Boily,F,JR,0,1,1,1967-68
-01/09/1968,Loyola of Montreal,Jack Parker,F,SR,3,0,3,1967-68
+01/09/1968,Loyola of Montreal,Jack Parker,F,SR,3,1,4,1967-68
 01/09/1968,Loyola of Montreal,Darrell Abbott,D,JR,2,0,2,1967-68
 01/09/1968,Loyola of Montreal,Larry Davenport,F,SO,1,1,2,1967-68
 01/09/1968,Loyola of Montreal,Eddie Wright,F,JR,1,1,2,1967-68
@@ -4230,6 +4232,8 @@
 01/09/1968,Loyola of Montreal,Paul Fontas,F,,0,2,2,1967-68
 01/09/1968,Loyola of Montreal,Blaine Maus,F,JR,0,2,2,1967-68
 01/09/1968,Loyola of Montreal,Wayne Decker,D,SO,0,2,2,1967-68
+01/09/1968,Loyola of Montreal,Dick Toomey,F,SO,0,1,1,1967-68
+01/09/1968,Loyola of Montreal,Herb Wakabayashi,F,JR,0,2,2,1967-68
 01/10/1968,Loyola of Montreal,Herb Wakabayashi,F,JR,1,0,1,1967-68
 01/10/1968,Loyola of Montreal,Bill Hinch,D,JR,1,0,1,1967-68
 01/10/1968,Loyola of Montreal,Jack Parker,F,SR,1,0,1,1967-68
@@ -4251,27 +4255,30 @@
 01/23/1968,Cornell,Larry Davenport,F,SO,1,0,1,1967-68
 01/23/1968,Cornell,Jack Parker,F,SR,0,1,1,1967-68
 01/23/1968,Cornell,Mickey Gray,F,JR,0,1,1,1967-68
-01/27/1968,Colgate,Larry Davenport,F,SO,1,0,1,1967-68
-01/27/1968,Colgate,Mike Hyndman,F,SO,1,0,1,1967-68
+01/23/1968,Cornell,Mike Hyndman,F,SO,1,0,1,1967-68
+01/27/1968,Colgate,Jim Dakin,D,JR,0,1,1,1967-68
+01/27/1968,Colgate,Mickey Gray,F,JR,0,2,2,1967-68
+01/27/1968,Colgate,Larry Davenport,F,SO,1,1,2,1967-68
+01/27/1968,Colgate,Mike Hyndman,F,SO,1,2,3,1967-68
 01/27/1968,Colgate,Serge Boily,F,JR,1,0,1,1967-68
-01/27/1968,Colgate,Darrell Abbott,D,JR,1,0,1,1967-68
-01/27/1968,Colgate,Herb Wakabayashi,F,JR,1,0,1,1967-68
-01/31/1968,Princeton,Larry Davenport,F,SO,1,0,1,1967-68
+01/27/1968,Colgate,Darrell Abbott,D,JR,1,1,2,1967-68
+01/27/1968,Colgate,Herb Wakabayashi,F,JR,1,1,2,1967-68
+01/31/1968,Princeton,Larry Davenport,F,SO,1,1,2,1967-68
 01/31/1968,Princeton,Jack Parker,F,SR,1,0,1,1967-68
 01/31/1968,Princeton,Mike Hyndman,F,SO,0,1,1,1967-68
 01/31/1968,Princeton,Wayne Decker,D,SO,0,1,1,1967-68
 01/31/1968,Princeton,Blaine Maus,F,JR,0,1,1,1967-68
 01/31/1968,Princeton,Darrell Abbott,D,JR,0,1,1,1967-68
-02/02/1968,Providence,Herb Wakabayashi,F,JR,3,1,4,1967-68
+02/02/1968,Providence,Herb Wakabayashi,F,JR,3,2,5,1967-68
 02/02/1968,Providence,Dick Toomey,F,SO,2,2,4,1967-68
-02/02/1968,Providence,Larry Davenport,F,SO,2,1,3,1967-68
+02/02/1968,Providence,Larry Davenport,F,SO,2,2,4,1967-68
 02/02/1968,Providence,Jack Parker,F,SR,2,1,3,1967-68
 02/02/1968,Providence,Mike Hyndman,F,SO,1,2,3,1967-68
 02/02/1968,Providence,Mickey Gray,F,JR,1,1,2,1967-68
 02/02/1968,Providence,Bill Hinch,D,JR,1,1,2,1967-68
-02/02/1968,Providence,Glen Gama,F,,1,0,1,1967-68
+02/02/1968,Providence,Glen Gama,F,,1,1,2,1967-68
 02/02/1968,Providence,Serge Boily,F,JR,0,2,2,1967-68
-02/02/1968,Providence,Darrell Abbott,D,JR,0,2,2,1967-68
+02/02/1968,Providence,Darrell Abbott,D,JR,0,3,3,1967-68
 02/02/1968,Providence,Wayne Decker,D,SO,0,1,1,1967-68
 02/02/1968,Providence,Eddie Wright,F,JR,0,1,1,1967-68
 02/05/1968,Northeastern,Mike Hyndman,F,SO,2,0,2,1967-68
@@ -4307,7 +4314,7 @@
 02/17/1968,Army,Larry Davenport,F,SO,0,1,1,1967-68
 02/20/1968,Northeastern,Mickey Gray,F,JR,2,2,4,1967-68
 02/20/1968,Northeastern,Eddie Wright,F,JR,2,0,2,1967-68
-02/20/1968,Northeastern,Dick Toomey,F,SO,1,0,1,1967-68
+02/20/1968,Northeastern,Dick Toomey,F,SO,1,1,2,1967-68
 02/20/1968,Northeastern,Herb Wakabayashi,F,JR,1,0,1,1967-68
 02/20/1968,Northeastern,Mike Hyndman,F,SO,1,1,2,1967-68
 02/20/1968,Northeastern,Jack Parker,F,SR,1,1,2,1967-68
@@ -4322,6 +4329,7 @@
 02/23/1968,Clarkson,Dick Toomey,F,SO,1,1,2,1967-68
 02/23/1968,Clarkson,Wayne Decker,D,SO,1,1,2,1967-68
 02/23/1968,Clarkson,Mike Hyndman,F,SO,1,1,2,1967-68
+02/23/1968,Clarkson,Darrell Abbott,D,JR,0,1,1,1967-68
 02/24/1968,St. Lawrence,Mickey Gray,F,JR,1,1,2,1967-68
 02/24/1968,St. Lawrence,Herb Wakabayashi,F,JR,1,0,1,1967-68
 02/24/1968,St. Lawrence,Larry Davenport,F,SO,0,1,1,1967-68
@@ -4367,7 +4375,7 @@
 11/29/1968,New Brunswick,Wayne Decker,D,JR,0,1,1,1968-69
 11/29/1968,New Brunswick,Bill Hinch,D,SR,0,1,1,1968-69
 11/30/1968,New Brunswick,Serge Boily,F,SR,2,2,4,1968-69
-11/30/1968,New Brunswick,Eddie Wright,F,SR,2,1,3,1968-69
+11/30/1968,New Brunswick,Eddie Wright,F,SR,2,2,4,1968-69
 11/30/1968,New Brunswick,Steve Stirling,F,SO,2,1,3,1968-69
 11/30/1968,New Brunswick,Herb Wakabayashi,F,SR,2,1,3,1968-69
 11/30/1968,New Brunswick,Mike Hyndman,F,JR,1,0,1,1968-69
@@ -4431,8 +4439,8 @@
 01/04/1969,New Hampshire,Serge Boily,F,SR,0,1,1,1968-69
 01/04/1969,New Hampshire,Larry Davenport,F,JR,0,1,1,1968-69
 01/08/1969,Yale,Wayne Gowing,F,SO,1,0,1,1968-69
-01/08/1969,Yale,Darrell Abbott,D,SR,1,0,1,1968-69
-01/08/1969,Yale,Larry Davenport,F,JR,1,0,1,1968-69
+01/08/1969,Yale,Darrell Abbott,D,SR,1,1,2,1968-69
+01/08/1969,Yale,Larry Davenport,F,JR,1,1,2,1968-69
 01/08/1969,Yale,Dick Toomey,F,JR,1,1,2,1968-69
 01/08/1969,Yale,Mickey Gray,F,SR,1,1,2,1968-69
 01/08/1969,Yale,Steve Stirling,F,SO,0,2,2,1968-69
