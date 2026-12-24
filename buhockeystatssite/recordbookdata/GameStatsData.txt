@@ -4595,6 +4595,7 @@
 12/06/1969,Princeton,Guy Burrowes,F,SO,0,4,4,1969-70
 12/06/1969,Princeton,Bill Fenwick,F,,0,1,1,1969-70
 12/06/1969,Princeton,Coleman Donaldson,F,,0,1,1,1969-70
+12/06/1969,Princeton,Bob Murray,D,SO,0,2,2,1969-70
 12/29/1969,Northeastern,Larry Davenport,F,SR,2,2,4,1969-70
 12/29/1969,Northeastern,Don Cahoon,F,SO,1,1,2,1969-70
 12/29/1969,Northeastern,Steve Stirling,F,JR,2,2,4,1969-70
@@ -4625,8 +4626,11 @@
 01/09/1970,Clarkson,Dick Toomey,F,SR,1,0,1,1969-70
 01/09/1970,Clarkson,Joe Meehan,F,,0,1,1,1969-70
 01/09/1970,Clarkson,Mike Hyndman,F,SR,0,1,1,1969-70
+01/09/1970,Clarkson,Peter Yetten,D,JR,0,1,1,1969-70
+01/10/1970,St. Lawrence,Wayne Gowing,F,JR,1,0,1,1969-70
+01/10/1970,St. Lawrence,Peter Thornton,F,SO,0,1,1,1969-70
 01/10/1970,St. Lawrence,Don Cahoon,F,SO,1,0,1,1969-70
-01/10/1970,St. Lawrence,Joe Meehan,F,,1,0,1,1969-70
+01/10/1970,St. Lawrence,Joe Meehan,F,,1,1,2,1969-70
 01/10/1970,St. Lawrence,Larry Davenport,F,SR,1,1,2,1969-70
 01/10/1970,St. Lawrence,Dick Toomey,F,SR,1,0,1,1969-70
 01/10/1970,St. Lawrence,Wayne Decker,D,SR,1,0,1,1969-70
@@ -4653,6 +4657,7 @@
 01/23/1970,Colgate,Dick Toomey,F,SR,0,1,1,1969-70
 01/23/1970,Colgate,Wayne Gowing,F,JR,0,1,1,1969-70
 01/23/1970,Colgate,Bob Gryp,F,SO,0,2,2,1969-70
+01/23/1970,Colgate,Ted Bryand,D,,0,1,1,1969-70
 01/27/1970,Boston College,Larry Davenport,F,SR,2,3,5,1969-70
 01/27/1970,Boston College,Dick Toomey,F,SR,1,1,2,1969-70
 01/27/1970,Boston College,John Danby,F,SO,3,1,4,1969-70
@@ -4660,6 +4665,9 @@
 01/27/1970,Boston College,Don Cahoon,F,SO,1,0,1,1969-70
 01/27/1970,Boston College,Wayne Gowing,F,JR,0,3,3,1969-70
 01/27/1970,Boston College,Bob Gryp,F,SO,0,1,1,1969-70
+01/27/1970,Boston College,Ted Bryand,D,,0,1,1,1969-70
+01/27/1970,Boston College,Mike Hyndman,F,SR,0,1,1,1969-70
+01/27/1970,Boston College,Bill Fenwick,F,,0,1,1,1969-70
 01/31/1970,Dartmouth,John Danby,F,SO,1,1,2,1969-70
 01/31/1970,Dartmouth,Mike Hyndman,F,SR,1,2,3,1969-70
 01/31/1970,Dartmouth,Guy Burrowes,F,SO,1,0,1,1969-70
@@ -4680,30 +4688,37 @@
 02/02/1970,Harvard,Bob Murray,D,SO,0,1,1,1969-70
 02/06/1970,Providence,Guy Burrowes,F,SO,2,0,2,1969-70
 02/06/1970,Providence,John Danby,F,SO,2,0,2,1969-70
-02/06/1970,Providence,Steve Stirling,F,JR,1,1,2,1969-70
+02/06/1970,Providence,Steve Stirling,F,JR,1,3,4,1969-70
 02/06/1970,Providence,Peter Thornton,F,SO,1,2,3,1969-70
-02/06/1970,Providence,Dick Toomey,F,SR,1,0,1,1969-70
+02/06/1970,Providence,Dick Toomey,F,SR,1,1,2,1969-70
 02/06/1970,Providence,Larry Davenport,F,SR,0,3,3,1969-70
-02/06/1970,Providence,Mike Hyndman,F,SR,0,2,2,1969-70
-02/06/1970,Providence,Wayne Gowing,F,JR,1,0,1,1969-70
+02/06/1970,Providence,Mike Hyndman,F,SR,0,4,4,1969-70
+02/06/1970,Providence,Wayne Gowing,F,JR,1,1,2,1969-70
+02/06/1970,Providence,Ted Bryand,D,,0,2,2,1969-70
+02/09/1970,Boston College,John Danby,F,SO,0,2,2,1969-70
+02/09/1970,Boston College,Bill Fenwick,F,,0,1,1,1969-70
 02/09/1970,Boston College,Wayne Gowing,F,JR,3,0,3,1969-70
 02/09/1970,Boston College,Peter Thornton,F,SO,1,0,1,1969-70
 02/09/1970,Boston College,Larry Davenport,F,SR,1,2,3,1969-70
 02/09/1970,Boston College,Dick Toomey,F,SR,0,1,1,1969-70
 02/09/1970,Boston College,Mike Hyndman,F,SR,0,3,3,1969-70
 02/14/1970,Northeastern,Larry Davenport,F,SR,3,1,4,1969-70
-02/14/1970,Northeastern,Bob Gryp,F,SO,1,1,2,1969-70
+02/14/1970,Northeastern,Bob Gryp,F,SO,1,2,3,1969-70
 02/14/1970,Northeastern,Peter Thornton,F,SO,1,0,1,1969-70
 02/14/1970,Northeastern,Don Cahoon,F,SO,1,0,1,1969-70
 02/14/1970,Northeastern,Dick Toomey,F,SR,1,0,1,1969-70
 02/14/1970,Northeastern,Wayne Gowing,F,JR,1,1,2,1969-70
-02/14/1970,Northeastern,John Danby,F,SO,1,0,1,1969-70
+02/14/1970,Northeastern,John Danby,F,SO,1,2,3,1969-70
 02/14/1970,Northeastern,Mike Hyndman,F,SR,0,4,4,1969-70
 02/14/1970,Northeastern,Guy Burrowes,F,SO,0,1,1,1969-70
+02/14/1970,Northeastern,Wayne Decker,D,SR,0,1,1,1969-70
+02/14/1970,Northeastern,Steve Stirling,F,JR,0,2,2,1969-70
+02/14/1970,Northeastern,Bill Fenwick,F,,0,1,1,1969-70
+02/17/1970,Merrimack,Bruce Hatton,F,SR,0,2,2,1969-70
 02/17/1970,Merrimack,Guy Burrowes,F,SO,2,1,3,1969-70
 02/17/1970,Merrimack,Steve Stirling,F,JR,2,1,3,1969-70
-02/17/1970,Merrimack,Mike Hyndman,F,SR,1,1,2,1969-70
-02/17/1970,Merrimack,Bob Gryp,F,SO,1,1,2,1969-70
+02/17/1970,Merrimack,Mike Hyndman,F,SR,1,4,5,1969-70
+02/17/1970,Merrimack,Bob Gryp,F,SO,1,2,3,1969-70
 02/17/1970,Merrimack,Don Cahoon,F,SO,1,3,4,1969-70
 02/17/1970,Merrimack,Peter Thornton,F,SO,1,1,2,1969-70
 02/17/1970,Merrimack,John Danby,F,SO,1,2,3,1969-70
@@ -4713,12 +4728,14 @@
 02/17/1970,Merrimack,Wayne Decker,D,SR,0,2,2,1969-70
 02/17/1970,Merrimack,Peter Yetten,D,JR,0,1,1,1969-70
 02/17/1970,Merrimack,Larry Davenport,F,SR,0,2,2,1969-70
-02/17/1970,Merrimack,Dick Toomey,F,SR,0,1,1,1969-70
-02/21/1970,New Hampshire,Larry Davenport,F,SR,1,0,1,1969-70
+02/17/1970,Merrimack,Dick Toomey,F,SR,0,2,2,1969-70
+02/21/1970,New Hampshire,Larry Davenport,F,SR,1,1,2,1969-70
 02/21/1970,New Hampshire,Bob Gryp,F,SO,1,0,1,1969-70
 02/21/1970,New Hampshire,Dick Toomey,F,SR,0,1,1,1969-70
 02/21/1970,New Hampshire,John Danby,F,SO,0,1,1,1969-70
 02/21/1970,New Hampshire,Mike Hyndman,F,SR,0,1,1,1969-70
+02/21/1970,New Hampshire,Wayne Decker,D,SR,0,1,1,1969-70
+02/25/1970,Boston College,Bill Fenwick,F,,0,1,1,1969-70
 02/25/1970,Boston College,John Danby,F,SO,2,1,3,1969-70
 02/25/1970,Boston College,Wayne Gowing,F,JR,2,0,2,1969-70
 02/25/1970,Boston College,Peter Thornton,F,SO,2,0,2,1969-70
@@ -4729,19 +4746,19 @@
 02/25/1970,Boston College,Wayne Decker,D,SR,0,1,1,1969-70
 02/25/1970,Boston College,Dick Toomey,F,SR,0,1,1,1969-70
 02/25/1970,Boston College,Bob Gryp,F,SO,0,1,1,1969-70
-02/28/1970,Providence,Larry Davenport,F,SR,1,0,1,1969-70
+02/28/1970,Providence,Larry Davenport,F,SR,1,1,2,1969-70
 02/28/1970,Providence,Steve Stirling,F,JR,1,0,1,1969-70
 02/28/1970,Providence,John Danby,F,SO,2,1,3,1969-70
 02/28/1970,Providence,Bob Murray,D,SO,1,0,1,1969-70
 02/28/1970,Providence,Dick Toomey,F,SR,0,2,2,1969-70
 02/28/1970,Providence,Wayne Decker,D,SR,0,1,1,1969-70
-02/28/1970,Providence,Wayne Gowing,F,JR,0,1,1,1969-70
+02/28/1970,Providence,Wayne Gowing,F,JR,0,2,2,1969-70
 02/28/1970,Providence,Mike Hyndman,F,SR,0,1,1,1969-70
 03/05/1970,Clarkson,Bob Gryp,F,SO,1,0,1,1969-70
 03/05/1970,Clarkson,Dick Toomey,F,SR,3,0,3,1969-70
 03/05/1970,Clarkson,Larry Davenport,F,SR,1,1,2,1969-70
 03/05/1970,Clarkson,Don Cahoon,F,SO,0,1,1,1969-70
-03/05/1970,Clarkson,Guy Burrowes,F,SO,0,1,1,1969-70
+03/05/1970,Clarkson,Guy Burrowes,F,SO,0,2,2,1969-70
 03/05/1970,Clarkson,Wayne Gowing,F,JR,0,2,2,1969-70
 03/05/1970,Clarkson,Steve Stirling,F,JR,0,3,3,1969-70
 03/05/1970,Clarkson,Peter Thornton,F,SO,0,3,3,1969-70
@@ -4755,10 +4772,11 @@
 03/13/1970,Clarkson,John Danby,F,SO,2,0,2,1969-70
 03/13/1970,Clarkson,Ted Bryand,D,,0,1,1,1969-70
 03/13/1970,Clarkson,Bob Gryp,F,SO,0,1,1,1969-70
+03/13/1970,Clarkson,Peter Thornton,F,SO,0,1,1,1969-70
 03/14/1970,Harvard,Larry Davenport,F,SR,2,2,4,1969-70
 03/14/1970,Harvard,Dick Toomey,F,SR,3,0,3,1969-70
-03/14/1970,Harvard,Wayne Gowing,F,JR,1,1,2,1969-70
-03/14/1970,Harvard,John Danby,F,SO,1,0,1,1969-70
+03/14/1970,Harvard,Wayne Gowing,F,JR,1,2,3,1969-70
+03/14/1970,Harvard,John Danby,F,SO,1,1,2,1969-70
 03/14/1970,Harvard,Mike Hyndman,F,SR,0,3,3,1969-70
 03/14/1970,Harvard,Steve Stirling,F,JR,0,3,3,1969-70
 03/14/1970,Harvard,Peter Thornton,F,SO,0,1,1,1969-70
