@@ -3392,25 +3392,25 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 03/19/1966,Denver,Unknown,,,0,0,0,1965-66
 03/19/1966,Denver,Unknown,,,0,0,0,1965-66
 03/19/1966,Denver,Unknown,,,0,0,0,1965-66
-11/25/1966,New Brunswick,Unknown,,,0,0,0,1966-67
-11/25/1966,New Brunswick,Unknown,,,0,0,0,1966-67
-11/25/1966,New Brunswick,Unknown,,,0,0,0,1966-67
-11/25/1966,New Brunswick,Unknown,,,0,0,0,1966-67
-11/25/1966,New Brunswick,Unknown,,,0,0,0,1966-67
-11/25/1966,New Brunswick,Unknown,,,0,0,0,1966-67
-11/25/1966,New Brunswick,Unknown,,,0,0,0,1966-67
-11/25/1966,New Brunswick,Unknown,,,0,0,0,1966-67
-11/25/1966,New Brunswick,Unknown,,,0,0,0,1966-67
-11/25/1966,New Brunswick,Unknown,,,0,0,0,1966-67
-11/26/1966,New Brunswick,Unknown,,,0,0,0,1966-67
-11/26/1966,New Brunswick,Unknown,,,0,0,0,1966-67
-11/26/1966,New Brunswick,Unknown,,,0,0,0,1966-67
-11/26/1966,New Brunswick,Unknown,,,0,0,0,1966-67
-11/26/1966,New Brunswick,Unknown,,,0,0,0,1966-67
-11/26/1966,New Brunswick,Unknown,,,0,0,0,1966-67
-11/26/1966,New Brunswick,Unknown,,,0,0,0,1966-67
-11/26/1966,New Brunswick,Unknown,,,0,0,0,1966-67
-11/26/1966,New Brunswick,Unknown,,,0,0,0,1966-67
+11/25/1966,New Brunswick,Mickey Gray,Serge Boily,Brian Gilmour,1,0,0,1966-67
+11/25/1966,New Brunswick,Mike Sobeski,Jim Quinn,,1,0,0,1966-67
+11/25/1966,New Brunswick,Herb Wakabayashi,Serge Boily,Brian Gilmour,2,0,0,1966-67
+11/25/1966,New Brunswick,Serge Boily,Herb Wakabayashi,,2,0,0,1966-67
+11/25/1966,New Brunswick,Fred Bassi,Jim Quinn,Mike Sobeski,2,0,0,1966-67
+11/25/1966,New Brunswick,Bill Hinch,Jack Parker,,2,0,0,1966-67
+11/25/1966,New Brunswick,Mike Sobeski,Fred Bassi,Jim Quinn,3,0,0,1966-67
+11/25/1966,New Brunswick,Serge Boily,Mickey Gray,Herb Wakabayashi,3,0,0,1966-67
+11/25/1966,New Brunswick,Pete McLachlan,,,3,0,0,1966-67
+11/25/1966,New Brunswick,Brian Gilmour,John Crawley,Charlie Morgan,3,0,0,1966-67
+11/26/1966,New Brunswick,Serge Boily,Herb Wakabayashi,Mickey Gray,2,0,0,1966-67
+11/26/1966,New Brunswick,Jim Quinn,Jim Dakin,,2,0,0,1966-67
+11/26/1966,New Brunswick,Jim Quinn,Mike Sobeski,Fred Bassi,2,0,0,1966-67
+11/26/1966,New Brunswick,Mickey Gray,Herb Wakabayashi,Darrell Abbott,2,0,0,1966-67
+11/26/1966,New Brunswick,Serge Boily,Herb Wakabayashi,Brian Gilmour,2,0,0,1966-67
+11/26/1966,New Brunswick,Brian Gilmour,Jim Quinn,,3,0,0,1966-67
+11/26/1966,New Brunswick,Fred Bassi,Mike Sobeski,Brian Gilmour,3,0,0,1966-67
+11/26/1966,New Brunswick,Serge Boily,Mickey Gray,Herb Wakabayashi,3,0,0,1966-67
+11/26/1966,New Brunswick,N/A,,,3,0,0,1966-67
 11/30/1966,Rensselaer,Serge Boily,Herb Wakabayashi,,1,16,52,1966-67
 11/30/1966,Rensselaer,Mike Sobeski,Brian Gilmour,Fred Bassi,1,19,38,1966-67
 11/30/1966,Rensselaer,Serge Boily,Herb Wakabayashi,,2,1,57,1966-67
@@ -3422,18 +3422,18 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 12/03/1966,Boston College,Mickey Gray,Herb Wakabayashi,,2,8,39,1966-67
 12/03/1966,Boston College,Bill Riley Jr.,Brian Gilmour,,2,8,39,1966-67
 12/03/1966,Boston College,Charlie Morgan,Brian Gilmour,,3,11,25,1966-67
-12/06/1966,Providence,Unknown,,,0,0,0,1966-67
-12/06/1966,Providence,Unknown,,,0,0,0,1966-67
-12/06/1966,Providence,Unknown,,,0,0,0,1966-67
-12/06/1966,Providence,Unknown,,,0,0,0,1966-67
-12/06/1966,Providence,Unknown,,,0,0,0,1966-67
-12/06/1966,Providence,Unknown,,,0,0,0,1966-67
-12/06/1966,Providence,Unknown,,,0,0,0,1966-67
-12/06/1966,Providence,Unknown,,,0,0,0,1966-67
-12/06/1966,Providence,Unknown,,,0,0,0,1966-67
-12/10/1966,Eastern Nationals,Unknown,,,0,0,0,1966-67
-12/10/1966,Eastern Nationals,Unknown,,,0,0,0,1966-67
-12/10/1966,Eastern Nationals,Unknown,,,0,0,0,1966-67
+12/06/1966,Providence,Serge Boily,Herb Wakabayashi,Mickey Gray,1,10,3,1966-67
+12/06/1966,Providence,Jim Wood,Pete McLachlan,,1,12,35,1966-67
+12/06/1966,Providence,Jim Quinn,Bill Riley Jr.,Darrell Abbott,1,13,26,1966-67
+12/06/1966,Providence,Serge Boily,Herb Wakabayashi,Mickey Gray,1,19,29,1966-67
+12/06/1966,Providence,Mickey Gray,,,2,7,34,1966-67
+12/06/1966,Providence,Pete McLachlan,Brian Gilmour,Herb Wakabayashi,3,9,20,1966-67
+12/06/1966,Providence,Jim Wood,Charlie Morgan,Bill Hinch,3,11,32,1966-67
+12/06/1966,Providence,Mickey Gray,Herb Wakabayashi,,3,15,8,1966-67
+12/06/1966,Providence,Jim Quinn,,,3,19,30,1966-67
+12/10/1966,Eastern Nationals,Fred Bassi,Pete McLachlan,Bill Riley Jr.,2,0,0,1966-67
+12/10/1966,Eastern Nationals,Bill Riley Jr.,Jim Quinn,Fred Bassi,3,0,0,1966-67
+12/10/1966,Eastern Nationals,Bill Riley Jr.,Fred Bassi,Jim Quinn,3,0,0,1966-67
 12/13/1966,Boston College,Fred Bassi,Bill Riley Jr.,Jim Quinn,1,4,45,1966-67
 12/13/1966,Boston College,Jim Quinn,Fred Bassi,Mike Sobeski,1,11,5,1966-67
 12/13/1966,Boston College,Darrell Abbott,Charlie Morgan,Brian Gilmour,1,14,50,1966-67
@@ -3442,30 +3442,30 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 12/13/1966,Boston College,Mike Sobeski,Fred Bassi,Jim Quinn,3,1,0,1966-67
 12/13/1966,Boston College,Mickey Gray,Serge Boily,Herb Wakabayashi,3,12,12,1966-67
 12/13/1966,Boston College,Mickey Gray,Herb Wakabayashi,Brian Gilmour,3,18,28,1966-67
-12/17/1966,Princeton,Unknown,,,0,0,0,1966-67
-12/17/1966,Princeton,Unknown,,,0,0,0,1966-67
-12/17/1966,Princeton,Unknown,,,0,0,0,1966-67
-12/17/1966,Princeton,Unknown,,,0,0,0,1966-67
-12/17/1966,Princeton,Unknown,,,0,0,0,1966-67
-12/17/1966,Princeton,Unknown,,,0,0,0,1966-67
-12/17/1966,Princeton,Unknown,,,0,0,0,1966-67
-12/17/1966,Princeton,Unknown,,,0,0,0,1966-67
-12/17/1966,Princeton,Unknown,,,0,0,0,1966-67
-12/17/1966,Princeton,Unknown,,,0,0,0,1966-67
-12/17/1966,Princeton,Unknown,,,0,0,0,1966-67
-12/17/1966,Princeton,Unknown,,,0,0,0,1966-67
-12/17/1966,Princeton,Unknown,,,0,0,0,1966-67
-12/19/1966,Minnesota,Unknown,,,0,0,0,1966-67
-12/19/1966,Minnesota,Unknown,,,0,0,0,1966-67
-12/19/1966,Minnesota,Unknown,,,0,0,0,1966-67
-12/19/1966,Minnesota,Unknown,,,0,0,0,1966-67
-12/19/1966,Minnesota,Unknown,,,0,0,0,1966-67
-12/19/1966,Minnesota,Unknown,,,0,0,0,1966-67
-12/19/1966,Minnesota,Unknown,,,0,0,0,1966-67
-12/19/1966,Minnesota,Unknown,,,0,0,0,1966-67
-12/20/1966,Clarkson,Unknown,,,0,0,0,1966-67
-12/20/1966,Clarkson,Unknown,,,0,0,0,1966-67
-12/20/1966,Clarkson,Unknown,,,0,0,0,1966-67
+12/17/1966,Princeton,Fred Bassi,Mike Sobeski,,1,0,0,1966-67
+12/17/1966,Princeton,Mickey Gray,Herb Wakabayashi,Serge Boily,1,0,0,1966-67
+12/17/1966,Princeton,Jim Quinn,Mike Sobeski,Pete McLachlan,1,0,0,1966-67
+12/17/1966,Princeton,Serge Boily,Herb Wakabayashi,,1,0,0,1966-67
+12/17/1966,Princeton,Fred Bassi,Jim Quinn,Mike Sobeski,2,0,0,1966-67
+12/17/1966,Princeton,Mickey Gray,Herb Wakabayashi,Serge Boily,2,0,0,1966-67
+12/17/1966,Princeton,Mickey Gray,Serge Boily,,2,0,0,1966-67
+12/17/1966,Princeton,Mickey Gray,Herb Wakabayashi,,2,0,0,1966-67
+12/17/1966,Princeton,Fred Bassi,Jim Quinn,Pete McLachlan,3,0,0,1966-67
+12/17/1966,Princeton,Jim Quinn,Mike Sobeski,Darrell Abbott,3,0,0,1966-67
+12/17/1966,Princeton,Fred Bassi,,,3,0,0,1966-67
+12/17/1966,Princeton,Pete McLachlan,Serge Boily,Brian Gilmour,3,0,0,1966-67
+12/17/1966,Princeton,Fred Bassi,,,3,0,0,1966-67
+12/19/1966,Minnesota,Pete McLachlan,Bill Hinch,Charlie Morgan,2,3,1,1966-67
+12/19/1966,Minnesota,Bill Hinch,,,2,10,14,1966-67
+12/19/1966,Minnesota,Brian Gilmour,Pete McLachlan,Jim Quinn,2,13,29,1966-67
+12/19/1966,Minnesota,Mickey Gray,Pete McLachlan,,2,19,0,1966-67
+12/19/1966,Minnesota,Mickey Gray,Herb Wakabayashi,Serge Boily,3,4,51,1966-67
+12/19/1966,Minnesota,Charlie Morgan,Darrell Abbott,Brian Gilmour,3,13,29,1966-67
+12/19/1966,Minnesota,Mickey Gray,,,3,0,0,1966-67
+12/19/1966,Minnesota,Mickey Gray,,,3,0,0,1966-67
+12/20/1966,Clarkson,Mike Sobeski,Pete McLachlan,,2,0,53,1966-67
+12/20/1966,Clarkson,Charlie Morgan,Brian Gilmour,,2,2,35,1966-67
+12/20/1966,Clarkson,Herb Wakabayashi,Mickey Gray,,2,16,24,1966-67
 12/28/1966,Harvard,Herb Wakabayashi,Mickey Gray,Brian Gilmour,1,3,9,1966-67
 12/28/1966,Harvard,Fred Bassi,Mike Sobeski,Jim Quinn,1,16,57,1966-67
 12/28/1966,Harvard,Brian Gilmour,Herb Wakabayashi,,2,1,56,1966-67
@@ -3493,23 +3493,23 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 01/07/1967,Clarkson,Herb Wakabayashi,Bill Riley Jr.,,3,14,48,1966-67
 01/07/1967,Clarkson,Jack Parker,John Cooke,,3,15,48,1966-67
 01/07/1967,Clarkson,Herb Wakabayashi,Eddie Wright,Mickey Gray,3,17,40,1966-67
-01/27/1967,Denver,John Cooke,,,2,0,0,1966-67
-01/28/1967,Denver,Unknown,,,0,0,0,1966-67
-02/01/1967,Brown,Unknown,,,0,0,0,1966-67
-02/01/1967,Brown,Unknown,,,0,0,0,1966-67
-02/01/1967,Brown,Unknown,,,0,0,0,1966-67
-02/01/1967,Brown,Unknown,,,0,0,0,1966-67
-02/01/1967,Brown,Unknown,,,0,0,0,1966-67
-02/01/1967,Brown,Unknown,,,0,0,0,1966-67
-02/01/1967,Brown,Unknown,,,0,0,0,1966-67
-02/04/1967,Yale,Unknown,,,0,0,0,1966-67
-02/04/1967,Yale,Unknown,,,0,0,0,1966-67
-02/04/1967,Yale,Unknown,,,0,0,0,1966-67
-02/04/1967,Yale,Unknown,,,0,0,0,1966-67
-02/04/1967,Yale,Unknown,,,0,0,0,1966-67
-02/04/1967,Yale,Unknown,,,0,0,0,1966-67
-02/04/1967,Yale,Unknown,,,0,0,0,1966-67
-02/04/1967,Yale,Unknown,,,0,0,0,1966-67
+01/27/1967,Denver,John Cooke,Pete McLachlan,,2,3,27,1966-67
+01/28/1967,Denver,Jack Parker,John Cooke,,2,13,12,1966-67
+02/01/1967,Brown,Fred Bassi,Brian Gilmour,,1,4,30,1966-67
+02/01/1967,Brown,Mike Sobeski,Jim Quinn,,1,8,50,1966-67
+02/01/1967,Brown,Jim Wood,Serge Boily,Herb Wakabayashi,1,10,5,1966-67
+02/01/1967,Brown,Mickey Gray,Brian Gilmour,Serge Boily,1,14,20,1966-67
+02/01/1967,Brown,Brian Gilmour,Jim Quinn,Mike Sobeski,2,0,58,1966-67
+02/01/1967,Brown,Fred Bassi,,,3,1,30,1966-67
+02/01/1967,Brown,Pete McLachlan,Serge Boily,,3,7,45,1966-67
+02/04/1967,Yale,Pete McLachlan,,,1,4,36,1966-67
+02/04/1967,Yale,Herb Wakabayashi,,,1,16,21,1966-67
+02/04/1967,Yale,Herb Wakabayashi,,,1,16,33,1966-67
+02/04/1967,Yale,Fred Bassi,,,3,1,4,1966-67
+02/04/1967,Yale,Herb Wakabayashi,Mickey Gray,,3,6,16,1966-67
+02/04/1967,Yale,Mike Sobeski,,,0,0,0,1966-67
+02/04/1967,Yale,Mike Sobeski,,,0,0,0,1966-67
+02/04/1967,Yale,Brian Gilmour,,,0,0,0,1966-67
 02/09/1967,Harvard,Serge Boily,Herb Wakabayashi,,1,1,56,1966-67
 02/09/1967,Harvard,Serge Boily,Herb Wakabayashi,,1,7,6,1966-67
 02/09/1967,Harvard,Jim Quinn,,,1,18,37,1966-67
@@ -3529,48 +3529,48 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 02/13/1967,Northeastern,Serge Boily,Herb Wakabayashi,Brian Gilmour,2,14,30,1966-67
 02/13/1967,Northeastern,Brian Gilmour,Jim Quinn,,3,13,21,1966-67
 02/13/1967,Northeastern,Bill Hinch,Bill Riley Jr.,John Cooke,3,15,4,1966-67
-02/18/1967,Army,Unknown,,,0,0,0,1966-67
-02/18/1967,Army,Unknown,,,0,0,0,1966-67
-02/18/1967,Army,Unknown,,,0,0,0,1966-67
-02/18/1967,Army,Unknown,,,0,0,0,1966-67
-02/18/1967,Army,Unknown,,,0,0,0,1966-67
-02/18/1967,Army,Unknown,,,0,0,0,1966-67
-02/18/1967,Army,Unknown,,,0,0,0,1966-67
-02/18/1967,Army,Unknown,,,0,0,0,1966-67
-02/18/1967,Army,Unknown,,,0,0,0,1966-67
-02/18/1967,Army,Unknown,,,0,0,0,1966-67
-02/18/1967,Army,Unknown,,,0,0,0,1966-67
-02/18/1967,Army,Unknown,,,0,0,0,1966-67
+02/18/1967,Army,Bill Riley Jr.,John Cooke,Jack Parker,1,0,0,1966-67
+02/18/1967,Army,Mike Sobeski,Jim Quinn,Fred Bassi,1,0,0,1966-67
+02/18/1967,Army,Serge Boily,Herb Wakabayashi,Pete McLachlan,2,0,0,1966-67
+02/18/1967,Army,Jim Quinn,Mike Sobeski,Pete McLachlan,2,0,0,1966-67
+02/18/1967,Army,Bill Riley Jr.,Jack Parker,John Cooke,2,0,0,1966-67
+02/18/1967,Army,Brian Gilmour,Pete McLachlan,,2,0,0,1966-67
+02/18/1967,Army,Fred Bassi,Jim Quinn,Mike Sobeski,3,0,0,1966-67
+02/18/1967,Army,Fred Bassi,Jim Quinn,Mike Sobeski,3,0,0,1966-67
+02/18/1967,Army,Herb Wakabayashi,Serge Boily,,3,0,0,1966-67
+02/18/1967,Army,Jim Quinn,Fred Bassi,Bill Hinch,3,0,0,1966-67
+02/18/1967,Army,Fred Bassi,Jim Quinn,Brian Gilmour,3,0,0,1966-67
+02/18/1967,Army,Serge Boily,Herb Wakabayashi,Mickey Gray,3,0,0,1966-67
 02/21/1967,Northeastern,Jim Quinn,Mike Sobeski,Fred Bassi,1,14,7,1966-67
 02/21/1967,Northeastern,John Cooke,Bill Hinch,Jack Parker,2,10,6,1966-67
-02/24/1967,Providence,Unknown,,,0,0,0,1966-67
-02/24/1967,Providence,Unknown,,,0,0,0,1966-67
-02/24/1967,Providence,Unknown,,,0,0,0,1966-67
-02/24/1967,Providence,Unknown,,,0,0,0,1966-67
-02/24/1967,Providence,Unknown,,,0,0,0,1966-67
-02/24/1967,Providence,Unknown,,,0,0,0,1966-67
-02/24/1967,Providence,Unknown,,,0,0,0,1966-67
-02/24/1967,Providence,Unknown,,,0,0,0,1966-67
-02/24/1967,Providence,Unknown,,,0,0,0,1966-67
-02/24/1967,Providence,Unknown,,,0,0,0,1966-67
-02/24/1967,Providence,Unknown,,,0,0,0,1966-67
-03/01/1967,Dartmouth,Unknown,,,0,0,0,1966-67
-03/01/1967,Dartmouth,Unknown,,,0,0,0,1966-67
-03/01/1967,Dartmouth,Unknown,,,0,0,0,1966-67
-03/01/1967,Dartmouth,Unknown,,,0,0,0,1966-67
-03/01/1967,Dartmouth,Unknown,,,0,0,0,1966-67
-03/01/1967,Dartmouth,Unknown,,,0,0,0,1966-67
-03/01/1967,Dartmouth,Unknown,,,0,0,0,1966-67
-03/01/1967,Dartmouth,Unknown,,,0,0,0,1966-67
-03/01/1967,Dartmouth,Unknown,,,0,0,0,1966-67
-03/01/1967,Dartmouth,Unknown,,,0,0,0,1966-67
-03/01/1967,Dartmouth,Unknown,,,0,0,0,1966-67
-03/01/1967,Dartmouth,Unknown,,,0,0,0,1966-67
-03/01/1967,Dartmouth,Unknown,,,0,0,0,1966-67
-03/04/1967,Colgate,Unknown,,,0,0,0,1966-67
-03/04/1967,Colgate,Unknown,,,0,0,0,1966-67
-03/04/1967,Colgate,Unknown,,,0,0,0,1966-67
-03/04/1967,Colgate,Unknown,,,0,0,0,1966-67
+02/24/1967,Providence,Serge Boily,Herb Wakabayashi,Mickey Gray,1,2,27,1966-67
+02/24/1967,Providence,Fred Bassi,,,1,6,58,1966-67
+02/24/1967,Providence,Serge Boily,Mickey Gray,Bill Hinch,1,7,39,1966-67
+02/24/1967,Providence,Serge Boily,Pete McLachlan,Herb Wakabayashi,1,13,24,1966-67
+02/24/1967,Providence,John Cooke,Brian Gilmour,Jack Parker,1,15,33,1966-67
+02/24/1967,Providence,Serge Boily,Pete McLachlan,Herb Wakabayashi,2,2,32,1966-67
+02/24/1967,Providence,John Cooke,Bill Riley Jr.,Pete McLachlan,2,5,0,1966-67
+02/24/1967,Providence,Brian Gilmour,Mike Sobeski,Jim Quinn,3,0,13,1966-67
+02/24/1967,Providence,Darrell Abbott,Serge Boily,Herb Wakabayashi,3,2,58,1966-67
+02/24/1967,Providence,Bill Riley Jr.,Jack Parker,John Cooke,3,15,44,1966-67
+02/24/1967,Providence,John Cooke,Brian Gilmour,Jack Parker,3,19,48,1966-67
+03/01/1967,Dartmouth,Fred Bassi,Jim Quinn,Brian Gilmour,1,0,35,1966-67
+03/01/1967,Dartmouth,Serge Boily,Bill Hinch,Herb Wakabayashi,1,2,0,1966-67
+03/01/1967,Dartmouth,Mickey Gray,Herb Wakabayashi,Pete McLachlan,1,7,4,1966-67
+03/01/1967,Dartmouth,Herb Wakabayashi,Mickey Gray,Serge Boily,1,7,21,1966-67
+03/01/1967,Dartmouth,Mickey Gray,Bill Hinch,Herb Wakabayashi,1,13,55,1966-67
+03/01/1967,Dartmouth,Jim Quinn,Jim Wood,Bill Hinch,1,17,23,1966-67
+03/01/1967,Dartmouth,Serge Boily,Herb Wakabayashi,Mickey Gray,2,5,12,1966-67
+03/01/1967,Dartmouth,Herb Wakabayashi,Mickey Gray,Serge Boily,2,13,50,1966-67
+03/01/1967,Dartmouth,John Cooke,Brian Gilmour,Jack Parker,2,18,0,1966-67
+03/01/1967,Dartmouth,Brian Gilmour,John Cooke,Bill Riley Jr.,3,0,48,1966-67
+03/01/1967,Dartmouth,Serge Boily,Mickey Gray,Darrell Abbott,3,1,27,1966-67
+03/01/1967,Dartmouth,Mike Sobeski,Brian Gilmour,,3,4,18,1966-67
+03/01/1967,Dartmouth,Mike Sobeski,Fred Bassi,Jim Quinn,3,10,35,1966-67
+03/04/1967,Colgate,Fred Bassi,Mike Sobeski,,2,12,59,1966-67
+03/04/1967,Colgate,Fred Bassi,Mike Sobeski,,3,0,26,1966-67
+03/04/1967,Colgate,Jim Quinn,Fred Bassi,Mike Sobeski,3,7,47,1966-67
+03/04/1967,Colgate,Mickey Gray,Bill Hinch,Herb Wakabayashi,3,12,15,1966-67
 03/07/1967,Harvard,Fred Bassi,Mike Sobeski,Brian Gilmour,1,2,0,1966-67
 03/07/1967,Harvard,Mike Sobeski,Fred Bassi,Bill Hinch,1,18,39,1966-67
 03/07/1967,Harvard,Jim Quinn,,,2,6,34,1966-67
