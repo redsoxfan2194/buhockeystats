@@ -3411,7 +3411,7 @@
 12/05/1964,Dartmouth,Shaun Quinlan,F,,0,2,2,1964-65
 12/05/1964,Dartmouth,Bob Martell,F,SR,0,3,3,1964-65
 12/05/1964,Dartmouth,Jim Wood,F,SO,0,2,2,1964-65
-12/05/1964,Dartmouth,Brian Gilmour,D,SO,0,1,1,1964-65
+12/05/1964,Dartmouth,Brian Gilmour,D,SO,0,2,2,1964-65
 12/05/1964,Dartmouth,Jim Todaro,F,JR,0,1,1,1964-65
 12/09/1964,Harvard,Brian Gilmour,D,SO,0,1,1,1964-65
 12/09/1964,Harvard,Dennis O'Connell,F,JR,1,0,1,1964-65
@@ -3556,12 +3556,14 @@
 02/20/1965,Rensselaer,Jim Wood,F,SO,1,0,1,1964-65
 02/20/1965,Rensselaer,Bruce Fennie,F,JR,2,0,2,1964-65
 02/20/1965,Rensselaer,Fred Bassi,F,SO,2,2,4,1964-65
-02/20/1965,Rensselaer,Mike Sobeski,F,SO,1,0,1,1964-65
+02/20/1965,Rensselaer,Mike Sobeski,F,SO,1,1,2,1964-65
 02/20/1965,Rensselaer,Bob Sylvia,F,SR,1,1,2,1964-65
 02/20/1965,Rensselaer,Jim Quinn,F,SO,1,1,2,1964-65
 02/20/1965,Rensselaer,Pete McLachlan,D,SO,0,1,1,1964-65
 02/20/1965,Rensselaer,Frank D'Orio,F,,0,1,1,1964-65
 02/20/1965,Rensselaer,Vic Conte,D,JR,0,1,1,1964-65
+02/20/1965,Rensselaer,Brian Gilmour,D,SO,0,1,1,1964-65
+02/20/1965,Rensselaer,Tom Ross,D,JR,0,1,1,1964-65
 02/23/1965,Boston College,Tom Ross,D,JR,0,2,2,1964-65
 02/23/1965,Boston College,Jim Wood,F,SO,1,2,3,1964-65
 02/23/1965,Boston College,Jim Quinn,F,SO,0,1,1,1964-65
@@ -3750,6 +3752,7 @@
 01/21/1966,Eastern Nationals,Jack Parker,F,SO,0,1,1,1965-66
 01/21/1966,Eastern Nationals,Dennis O'Connell,F,SR,0,1,1,1965-66
 01/21/1966,Eastern Nationals,Vic Conte,D,SR,0,1,1,1965-66
+01/21/1966,Eastern Nationals,Fred Bassi,F,JR,0,1,1,1965-66
 01/25/1966,Colby,Vic Conte,D,SR,1,0,1,1965-66
 01/25/1966,Colby,Pete McLachlan,D,JR,1,1,2,1965-66
 01/25/1966,Colby,Mike Sobeski,F,JR,0,3,3,1965-66
@@ -3790,7 +3793,7 @@
 02/12/1966,Army,Brian Gilmour,D,JR,1,0,1,1965-66
 02/12/1966,Army,Jim Wood,F,JR,1,1,2,1965-66
 02/12/1966,Army,Jim Quinn,F,JR,0,1,1,1965-66
-02/12/1966,Army,Mike Sobeski,F,JR,0,1,1,1965-66
+02/12/1966,Army,Mike Sobeski,F,JR,0,2,2,1965-66
 02/14/1966,Harvard,Jim Quinn,F,JR,0,1,1,1965-66
 02/14/1966,Harvard,Vic Conte,D,SR,0,1,1,1965-66
 02/14/1966,Harvard,Pete McLachlan,D,JR,2,0,2,1965-66
