@@ -73,7 +73,7 @@
 02/11/1926,Dartmouth,Ovila Gregoire,F,,1,0,1,1925-26
 02/11/1926,Dartmouth,John Lawless,F,,0,1,1,1925-26
 03/01/1926,MIT,Chester Scott,F,,1,0,1,1925-26
-03/01/1926,MIT,Ovila Gregoire,F,,1,0,1,1925-26
+03/01/1926,MIT,John Lawless,F,,1,1,2,1925-26
 03/04/1926,Boston College,John Lawless,F,,2,0,2,1925-26
 03/04/1926,Boston College,Chester Scott,F,,1,0,1,1925-26
 03/10/1926,Tech Beavers,William Goodale,D,,1,0,1,1925-26
@@ -115,7 +115,7 @@
 02/11/1928,Bowdoin,John Lawless,F,SR,1,0,1,1927-28
 02/11/1928,Bowdoin,Benjamin Currier,F,JR,1,0,1,1927-28
 02/11/1928,Bowdoin,Holmes Whitmore,F,,1,0,1,1927-28
-02/11/1928,Bowdoin,Richard Lombard,F,,1,0,1,1927-28
+02/11/1928,Bowdoin,Richard Lombard,F,,1,1,2,1927-28
 02/11/1928,Bowdoin,Hugo Nelson,F,,1,0,1,1927-28
 02/15/1928,Boston College,John Lawless,F,SR,2,1,3,1927-28
 02/15/1928,Boston College,Holmes Whitmore,F,,1,0,1,1927-28
