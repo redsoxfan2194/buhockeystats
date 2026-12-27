@@ -437,6 +437,8 @@ def players():
                     dfStat = pd.merge(burb.dfGameStatsWomens,burb.dfGamesWomens.drop_duplicates('date')[['date','location','arena','tourney']],on='date')
                 elif formData['position'] == 'goalie':
                     dfStat = pd.merge(burb.dfGameStatsGoalieWomens,burb.dfGamesWomens.drop_duplicates('date')[['date','location','arena','tourney']],on='date')
+        if formData['type'] in ['game', 'streak']:
+            dfStat = addSeasonNumbers(dfStat, formData['gender'], formData['position'])
         if seasVals == []:
             seasVals = list(dfStat.season.unique())
             
@@ -995,6 +997,16 @@ def statsbot():
 # comparison operators offered by the records page score/rank filters
 FILTER_OPS = {'==': operator.eq, '>=': operator.ge, '>': operator.gt,
               '<': operator.lt, '<=': operator.le}
+
+
+def addSeasonNumbers(dfStat, gender, position):
+    ''' Adds each player's number that season, from the season stats, to game stats '''
+    if gender == 'Womens':
+        dfSeas = burb.dfSeasGoalieWomens if position == 'goalie' else burb.dfSeasSkateWomens
+    else:
+        dfSeas = burb.dfSeasGoalieMens if position == 'goalie' else burb.dfSeasSkateMens
+    numbers = dfSeas[['name', 'season', 'number']].drop_duplicates(['name', 'season'])
+    return dfStat.drop(columns='number', errors='ignore').merge(numbers, on=['name', 'season'], how='left')
 
 
 def formNumber(value):
