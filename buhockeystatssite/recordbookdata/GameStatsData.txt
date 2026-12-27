@@ -244,7 +244,7 @@
 01/15/1932,Bates,Carl Clem,F,,1,1,2,1931-32
 01/15/1932,Bates,Richard French,F,,0,1,1,1931-32
 01/30/1932,Army,John Walker,D,,2,0,2,1931-32
-01/30/1932,Army,Ronald Weafer,D,,2,1,2,1931-32
+01/30/1932,Army,Ronald Weafer,D,,2,1,3,1931-32
 01/30/1932,Army,Carl Clem,F,,2,2,4,1931-32
 01/30/1932,Army,Lindsey Rice,F,,1,0,1,1931-32
 01/30/1932,Army,Walter Bender,F,JR,1,0,1,1931-32
@@ -4277,7 +4277,6 @@
 01/20/1968,Dartmouth,Mike Hyndman,F,SO,1,4,5,1967-68
 01/20/1968,Dartmouth,Jim Dakin,D,JR,0,1,1,1967-68
 01/23/1968,Cornell,Bill Hinch,D,JR,1,0,1,1967-68
-01/23/1968,Cornell,Larry Davenport,F,SO,1,0,1,1967-68
 01/23/1968,Cornell,Jack Parker,F,SR,0,1,1,1967-68
 01/23/1968,Cornell,Mickey Gray,F,JR,0,1,1,1967-68
 01/23/1968,Cornell,Mike Hyndman,F,SO,1,0,1,1967-68
@@ -4660,7 +4659,6 @@
 01/09/1970,Clarkson,Joe Meehan,F,,0,1,1,1969-70
 01/09/1970,Clarkson,Mike Hyndman,F,SR,0,1,1,1969-70
 01/09/1970,Clarkson,Peter Yetten,D,JR,0,1,1,1969-70
-01/10/1970,St. Lawrence,Wayne Gowing,F,JR,1,0,1,1969-70
 01/10/1970,St. Lawrence,Peter Thornton,F,SO,0,1,1,1969-70
 01/10/1970,St. Lawrence,Don Cahoon,F,SO,1,0,1,1969-70
 01/10/1970,St. Lawrence,Joe Meehan,F,,1,1,2,1969-70

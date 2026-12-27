@@ -368,7 +368,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/11/1926,Dartmouth,Thomas Cummings,F,,1,0,0,0,1925-26
 02/11/1926,Dartmouth,William Goodale,D,,1,0,0,0,1925-26
 02/11/1926,Dartmouth,— McLean,F,,1,0,0,0,1925-26
-03/01/1926,MIT,John Lawless,F,,1,0,0,0,1925-26
+03/01/1926,MIT,Ovila Gregoire,F,,1,0,0,0,1925-26
 03/01/1926,MIT,Julian Kontoff,F,,1,0,0,0,1925-26
 03/01/1926,MIT,Rod Ling,D,,1,0,0,0,1925-26
 03/01/1926,MIT,Thomas Cummings,F,,1,0,0,0,1925-26
@@ -523,7 +523,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/14/1928,Brown,Holmes Goddard,D,,1,0,0,0,1928-29
 12/14/1928,Brown,Hugo Nelson,F,,1,0,0,0,1928-29
 12/14/1928,Brown,Leo Baron,F,,1,0,0,0,1928-29
-12/14/1928,Brown,Paul Bergholtz,F,,1,0,0,0,1928-29
 12/14/1928,Brown,Randell Snow,F,,1,0,0,0,1928-29
 12/14/1928,Brown,Stephen Roblin,F,,1,0,0,0,1928-29
 12/14/1928,Brown,W. Fredrickson,F,,1,0,0,0,1928-29
@@ -660,7 +659,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/15/1930,Harvard,Leo Baron,F,,1,0,0,0,1929-30
 01/15/1930,Harvard,Paul Bergholtz,F,,1,0,0,0,1929-30
 01/15/1930,Harvard,Richard French,F,,1,0,0,0,1929-30
-01/15/1930,Harvard,Richard Lombard,F,,1,0,0,0,1929-30
 01/17/1930,Bowdoin,Carl Clem,F,,1,0,0,0,1929-30
 01/17/1930,Bowdoin,Holmes Whitmore,F,,1,0,0,0,1929-30
 01/17/1930,Bowdoin,Jacob Arkin,F,,1,0,0,0,1929-30
@@ -774,7 +772,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/27/1931,New Hampshire,John Walker,F,,1,0,0,0,1930-31
 02/27/1931,New Hampshire,Leo Baron,F,,1,0,0,0,1930-31
 02/27/1931,New Hampshire,Paul Toohey,F,,1,0,0,0,1930-31
-02/27/1931,New Hampshire,Richard French,F,,1,0,0,0,1930-31
 02/27/1931,New Hampshire,Ronald Weafer,F,,1,0,0,0,1930-31
 02/28/1931,Union Boat Club,Arthur Wilson,F,,1,0,0,0,1930-31
 02/28/1931,Union Boat Club,Holmes Whitmore,F,,1,0,0,0,1930-31
@@ -847,7 +844,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/30/1932,Army,Joseph McDonald,F,,1,0,0,0,1931-32
 01/30/1932,Army,Kenneth Slade,F,,1,0,0,0,1931-32
 01/30/1932,Army,Richard French,F,,1,0,0,0,1931-32
-01/30/1932,Army,Walter Bender,F,JR,1,0,0,0,1931-32
 02/05/1932,Princeton,Carl Clem,F,,1,0,0,0,1931-32
 02/05/1932,Princeton,Daniel Harrington,F,,1,0,0,0,1931-32
 02/05/1932,Princeton,James Smith,F,,1,0,0,0,1931-32
