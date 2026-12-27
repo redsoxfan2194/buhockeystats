@@ -381,7 +381,7 @@
 15	Jack Kelley	F/D	SR	21	4	16	20	—/18	1951-52
 9	Jack Martin	F			12	15	27	—/10	1951-52
 8	Jerry Denning	F	SO	21	7	17	24	—/—	1950-51
-8	Jerry Denning	F	SR		8	8	16	—/—	1951-52
+8	Jerry Denning	F	JR		8	8	16	—/—	1951-52
 3	Joe Folino	F			4	7	11	—/46	1951-52
 21	Keith Barnhill	F	JR		11	3	14	—/—	1950-51
 21	Keith Barnhill	F	SR	20	19	10	29	—/13	1951-52
@@ -407,7 +407,7 @@
 3	Dick Lee	D			8	21	29	—/68	1952-53
 17	Dick Rodenhiser	F	SO	22	29	20	49	—/12	1952-53
 19	Frank Toperzer	F			8	4	12	—/6	1952-53
-8	Jerry Denning	F	JR	22	17	17	34	—/—	1952-53
+8	Jerry Denning	F	SR	22	17	17	34	—/—	1952-53
 11	Mario Zanetti	F	SR	22	12	16	28	—/0	1952-53
 16	Paul Cleary	F		22	10	15	25	—/—	1952-53
 14	Paul Whalen	F		22	15	19	34	—/10	1952-53

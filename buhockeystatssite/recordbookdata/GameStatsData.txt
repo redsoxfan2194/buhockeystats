@@ -1699,7 +1699,7 @@
 12/17/1951,Harvard,Mario Zanetti,F,JR,1,2,3,1951-52
 12/17/1951,Harvard,Keith Barnhill,F,SR,1,2,3,1951-52
 12/17/1951,Harvard,Jack Martin,F,,1,0,1,1951-52
-12/17/1951,Harvard,Jerry Denning,F,SR,1,0,1,1951-52
+12/17/1951,Harvard,Jerry Denning,F,JR,1,0,1,1951-52
 12/17/1951,Harvard,Dick Rodenhiser,F,FR,2,2,4,1951-52
 12/17/1951,Harvard,Dick Kelley,F,SR,2,3,5,1951-52
 12/17/1951,Harvard,Bill Downing,D,SR,0,1,1,1951-52
@@ -1714,7 +1714,7 @@
 01/07/1952,Tufts,Paul Cleary,F,,1,0,1,1951-52
 01/07/1952,Tufts,Mario Zanetti,F,JR,2,0,2,1951-52
 01/07/1952,Tufts,Keith Barnhill,F,SR,1,1,2,1951-52
-01/07/1952,Tufts,Jerry Denning,F,SR,1,3,4,1951-52
+01/07/1952,Tufts,Jerry Denning,F,JR,1,3,4,1951-52
 01/07/1952,Tufts,Tony Cicoria,F,,0,1,1,1951-52
 01/07/1952,Tufts,Dick Rodenhiser,F,FR,3,2,5,1951-52
 01/07/1952,Tufts,Dick Lee,D,,1,0,1,1951-52
@@ -1736,7 +1736,7 @@
 01/28/1952,Tufts,Paul Cleary,F,,2,0,2,1951-52
 01/28/1952,Tufts,Mario Zanetti,F,JR,2,1,3,1951-52
 01/28/1952,Tufts,Keith Barnhill,F,SR,1,0,1,1951-52
-01/28/1952,Tufts,Jerry Denning,F,SR,1,2,3,1951-52
+01/28/1952,Tufts,Jerry Denning,F,JR,1,2,3,1951-52
 01/28/1952,Tufts,Jack Martin,F,,1,0,1,1951-52
 01/28/1952,Tufts,Dick Rodenhiser,F,FR,2,1,3,1951-52
 01/28/1952,Tufts,Dick Lee,D,,1,0,1,1951-52
@@ -1756,7 +1756,7 @@
 02/04/1952,Boston College,Paul Whalen,F,,1,0,1,1951-52
 02/09/1952,Army,Keith Barnhill,F,SR,2,1,3,1951-52
 02/09/1952,Army,Mario Zanetti,F,JR,1,0,1,1951-52
-02/09/1952,Army,Jerry Denning,F,SR,0,2,2,1951-52
+02/09/1952,Army,Jerry Denning,F,JR,0,2,2,1951-52
 02/09/1952,Army,Jack Martin,F,,1,1,2,1951-52
 02/09/1952,Army,Jack Kelley,F/D,SR,0,1,1,1951-52
 02/09/1952,Army,Dick Lee,D,,1,0,1,1951-52
@@ -1765,7 +1765,7 @@
 02/11/1952,MIT,Paul Cleary,F,,1,1,2,1951-52
 02/11/1952,MIT,Mario Zanetti,F,JR,3,1,4,1951-52
 02/11/1952,MIT,Keith Barnhill,F,SR,1,1,2,1951-52
-02/11/1952,MIT,Jerry Denning,F,SR,2,1,3,1951-52
+02/11/1952,MIT,Jerry Denning,F,JR,2,1,3,1951-52
 02/11/1952,MIT,Jack Martin,F,,0,2,2,1951-52
 02/11/1952,MIT,Paul Whalen,F,,1,4,5,1951-52
 02/11/1952,MIT,Frank Toperzer,F,,1,1,2,1951-52
@@ -1778,7 +1778,7 @@
 02/13/1952,Boston College,Paul Whalen,F,,0,1,1,1951-52
 02/13/1952,Boston College,Paul Cleary,F,,1,0,1,1951-52
 02/13/1952,Boston College,Keith Barnhill,F,SR,3,0,3,1951-52
-02/13/1952,Boston College,Jerry Denning,F,SR,0,1,1,1951-52
+02/13/1952,Boston College,Jerry Denning,F,JR,0,1,1,1951-52
 02/13/1952,Boston College,Frank Toperzer,F,,1,0,1,1951-52
 02/13/1952,Boston College,Dick Rodenhiser,F,FR,1,0,1,1951-52
 02/13/1952,Boston College,Dick Kelley,F,SR,0,3,3,1951-52
@@ -1790,7 +1790,7 @@
 02/20/1952,Northeastern,Paul Whalen,F,,0,1,1,1951-52
 02/20/1952,Northeastern,Mario Zanetti,F,JR,1,0,1,1951-52
 02/20/1952,Northeastern,Jack Martin,F,,0,1,1,1951-52
-02/20/1952,Northeastern,Jerry Denning,F,SR,0,1,1,1951-52
+02/20/1952,Northeastern,Jerry Denning,F,JR,0,1,1,1951-52
 02/20/1952,Northeastern,Dick Rodenhiser,F,FR,2,0,2,1951-52
 02/20/1952,Northeastern,Dick Kelley,F,SR,0,1,1,1951-52
 02/20/1952,Northeastern,Bob Barrett,F,SR,1,0,1,1951-52
@@ -1806,7 +1806,7 @@
 02/25/1952,Harvard,Dick Rodenhiser,F,FR,1,2,3,1951-52
 02/25/1952,Harvard,Dick Kelley,F,SR,3,0,3,1951-52
 02/25/1952,Harvard,Bill Downing,D,SR,0,1,1,1951-52
-02/25/1952,Harvard,Jerry Denning,F,SR,2,1,3,1951-52
+02/25/1952,Harvard,Jerry Denning,F,JR,2,1,3,1951-52
 02/27/1952,Dartmouth,Paul Whalen,F,,0,1,1,1951-52
 02/27/1952,Dartmouth,Paul Cleary,F,,1,0,1,1951-52
 02/27/1952,Dartmouth,Mario Zanetti,F,JR,1,1,2,1951-52
@@ -1814,7 +1814,7 @@
 02/27/1952,Dartmouth,Dick Rodenhiser,F,FR,2,0,2,1951-52
 02/27/1952,Dartmouth,Dick Kelley,F,SR,1,2,3,1951-52
 02/27/1952,Dartmouth,Bill Downing,D,SR,0,1,1,1951-52
-02/27/1952,Dartmouth,Jerry Denning,F,SR,0,1,1,1951-52
+02/27/1952,Dartmouth,Jerry Denning,F,JR,0,1,1,1951-52
 03/01/1952,Northeastern,Dick Kelley,F,SR,1,1,2,1951-52
 03/01/1952,Northeastern,Dick Rodenhiser,F,FR,1,2,3,1951-52
 03/01/1952,Northeastern,Jack Martin,F,,1,0,1,1951-52
@@ -1826,11 +1826,11 @@
 03/06/1952,Brown,Bob Barrett,F,SR,0,1,1,1951-52
 03/06/1952,Brown,Dick Kelley,F,SR,2,0,2,1951-52
 03/06/1952,Brown,Dick Rodenhiser,F,FR,1,1,2,1951-52
-03/06/1952,Brown,Jerry Denning,F,SR,0,1,1,1951-52
+03/06/1952,Brown,Jerry Denning,F,JR,0,1,1,1951-52
 03/06/1952,Brown,Mario Zanetti,F,JR,0,1,1,1951-52
 12/04/1952,Brown,Dick Lee,D,,0,1,1,1952-53
 12/04/1952,Brown,Dick Rodenhiser,F,SO,3,1,4,1952-53
-12/04/1952,Brown,Jerry Denning,F,JR,2,1,3,1952-53
+12/04/1952,Brown,Jerry Denning,F,SR,2,1,3,1952-53
 12/04/1952,Brown,Mario Zanetti,F,SR,0,4,4,1952-53
 12/04/1952,Brown,Paul Whalen,F,,0,1,1,1952-53
 12/04/1952,Brown,Tom Dwyer,F,,1,0,1,1952-53
@@ -1844,7 +1844,7 @@
 12/10/1952,Tufts,Dick Rodenhiser,F,SO,5,2,7,1952-53
 12/10/1952,Tufts,Charles Tutuny,F,,0,1,1,1952-53
 12/10/1952,Tufts,Bob Mills,F,,0,1,1,1952-53
-12/10/1952,Tufts,Jerry Denning,F,JR,2,2,4,1952-53
+12/10/1952,Tufts,Jerry Denning,F,SR,2,2,4,1952-53
 12/13/1952,Harvard,Ray Kelley,D,,0,1,1,1952-53
 12/13/1952,Harvard,Paul Whalen,F,,1,1,2,1952-53
 12/13/1952,Harvard,Tony Cicoria,F,,1,0,1,1952-53
@@ -1852,10 +1852,10 @@
 12/13/1952,Harvard,Charles Tutuny,F,,0,1,1,1952-53
 12/13/1952,Harvard,Paul Cleary,F,,2,0,2,1952-53
 12/17/1952,Yale,Dick Rodenhiser,F,SO,1,0,1,1952-53
-12/17/1952,Yale,Jerry Denning,F,JR,0,1,1,1952-53
+12/17/1952,Yale,Jerry Denning,F,SR,0,1,1,1952-53
 12/26/1952,Northeastern,Dick Lee,D,,0,2,2,1952-53
 12/26/1952,Northeastern,Dick Rodenhiser,F,SO,1,1,2,1952-53
-12/26/1952,Northeastern,Jerry Denning,F,JR,1,0,1,1952-53
+12/26/1952,Northeastern,Jerry Denning,F,SR,1,0,1,1952-53
 12/26/1952,Northeastern,John Burns,F,,1,0,1,1952-53
 12/26/1952,Northeastern,Paul Cleary,F,,0,1,1,1952-53
 12/26/1952,Northeastern,Paul Whalen,F,,1,0,1,1952-53
@@ -1872,7 +1872,7 @@
 01/03/1953,Harvard,Paul Whalen,F,,1,1,2,1952-53
 01/10/1953,Princeton,Dick Rodenhiser,F,SO,0,3,3,1952-53
 01/10/1953,Princeton,Frank Toperzer,F,,1,1,2,1952-53
-01/10/1953,Princeton,Jerry Denning,F,JR,1,0,1,1952-53
+01/10/1953,Princeton,Jerry Denning,F,SR,1,0,1,1952-53
 01/10/1953,Princeton,Mario Zanetti,F,SR,0,1,1,1952-53
 01/10/1953,Princeton,Paul Whalen,F,,3,0,3,1952-53
 01/10/1953,Princeton,Tony Cicoria,F,,0,1,1,1952-53
@@ -1880,12 +1880,12 @@
 01/14/1953,Boston College,Paul Cleary,F,,0,1,1,1952-53
 01/14/1953,Boston College,Charles Tutuny,F,,0,1,1,1952-53
 01/14/1953,Boston College,Frank Toperzer,F,,1,0,1,1952-53
-01/14/1953,Boston College,Jerry Denning,F,JR,1,0,1,1952-53
+01/14/1953,Boston College,Jerry Denning,F,SR,1,0,1,1952-53
 01/17/1953,Northeastern,Art Shannon,F,,0,1,1,1952-53
 01/17/1953,Northeastern,Bob Mills,F,,2,1,3,1952-53
 01/17/1953,Northeastern,Dick Lee,D,,1,2,3,1952-53
 01/17/1953,Northeastern,Dick Rodenhiser,F,SO,1,1,2,1952-53
-01/17/1953,Northeastern,Jerry Denning,F,JR,1,0,1,1952-53
+01/17/1953,Northeastern,Jerry Denning,F,SR,1,0,1,1952-53
 01/17/1953,Northeastern,John Burns,F,,1,1,2,1952-53
 01/17/1953,Northeastern,Paul Cleary,F,,0,2,2,1952-53
 01/17/1953,Northeastern,Paul Whalen,F,,2,0,2,1952-53
@@ -1895,13 +1895,13 @@
 01/24/1953,Army,Tony Cicoria,F,,1,0,1,1952-53
 01/24/1953,Army,Dick Rodenhiser,F,SO,1,0,1,1952-53
 01/24/1953,Army,Bob Rousseau,D,,0,1,1,1952-53
-01/24/1953,Army,Jerry Denning,F,JR,1,1,2,1952-53
+01/24/1953,Army,Jerry Denning,F,SR,1,1,2,1952-53
 01/31/1953,Boston College,Paul Cleary,F,,0,1,1,1952-53
 01/31/1953,Boston College,Mario Zanetti,F,SR,1,0,1,1952-53
 01/31/1953,Boston College,Paul Whalen,F,,0,2,2,1952-53
 01/31/1953,Boston College,Frank Toperzer,F,,2,0,2,1952-53
 01/31/1953,Boston College,Dick Rodenhiser,F,SO,2,1,3,1952-53
-01/31/1953,Boston College,Jerry Denning,F,JR,0,1,1,1952-53
+01/31/1953,Boston College,Jerry Denning,F,SR,0,1,1,1952-53
 02/02/1953,St. Lawrence,Dick Lee,D,,0,1,1,1952-53
 02/02/1953,St. Lawrence,John Burns,F,,1,0,1,1952-53
 02/02/1953,St. Lawrence,Mario Zanetti,F,SR,1,0,1,1952-53
@@ -1915,22 +1915,22 @@
 02/03/1953,Clarkson,Frank Toperzer,F,,1,1,2,1952-53
 02/03/1953,Clarkson,Dick Rodenhiser,F,SO,1,2,3,1952-53
 02/03/1953,Clarkson,Bob Rousseau,D,,0,1,1,1952-53
-02/03/1953,Clarkson,Jerry Denning,F,JR,2,1,3,1952-53
+02/03/1953,Clarkson,Jerry Denning,F,SR,2,1,3,1952-53
 02/11/1953,Tufts,Bob Mills,F,,1,0,1,1952-53
 02/11/1953,Tufts,Charles Tutuny,F,,1,1,2,1952-53
 02/11/1953,Tufts,Dick Rodenhiser,F,SO,3,6,9,1952-53
 02/11/1953,Tufts,Frank Toperzer,F,,1,2,3,1952-53
-02/11/1953,Tufts,Jerry Denning,F,JR,4,4,8,1952-53
+02/11/1953,Tufts,Jerry Denning,F,SR,4,4,8,1952-53
 02/11/1953,Tufts,Mario Zanetti,F,SR,0,1,1,1952-53
 02/11/1953,Tufts,Paul Cleary,F,,2,1,3,1952-53
-02/13/1953,Boston College,Jerry Denning,F,JR,0,1,1,1952-53
+02/13/1953,Boston College,Jerry Denning,F,SR,0,1,1,1952-53
 02/13/1953,Boston College,Dick Rodenhiser,F,SO,2,0,2,1952-53
 02/13/1953,Boston College,Paul Whalen,F,,0,1,1,1952-53
 02/13/1953,Boston College,Bob Mills,F,,1,0,1,1952-53
 02/13/1953,Boston College,Bob Rousseau,D,,0,1,1,1952-53
 02/18/1953,Brown,Paul Whalen,F,,0,3,3,1952-53
 02/18/1953,Brown,John Burns,F,,1,0,1,1952-53
-02/18/1953,Brown,Jerry Denning,F,JR,0,2,2,1952-53
+02/18/1953,Brown,Jerry Denning,F,SR,0,2,2,1952-53
 02/18/1953,Brown,Frank Toperzer,F,,1,0,1,1952-53
 02/18/1953,Brown,Mario Zanetti,F,SR,2,2,4,1952-53
 02/18/1953,Brown,Charles Tutuny,F,,1,1,2,1952-53
@@ -1938,7 +1938,7 @@
 02/18/1953,Brown,Art Shannon,F,,0,1,1,1952-53
 02/18/1953,Brown,Dick Rodenhiser,F,SO,1,0,1,1952-53
 02/27/1953,Dartmouth,Dick Rodenhiser,F,SO,1,1,2,1952-53
-02/27/1953,Dartmouth,Jerry Denning,F,JR,1,0,1,1952-53
+02/27/1953,Dartmouth,Jerry Denning,F,SR,1,0,1,1952-53
 02/27/1953,Dartmouth,John Burns,F,,0,1,1,1952-53
 02/27/1953,Dartmouth,Mario Zanetti,F,SR,1,1,2,1952-53
 02/27/1953,Dartmouth,Paul Cleary,F,,0,2,2,1952-53
@@ -1948,15 +1948,15 @@
 03/03/1953,Dartmouth,John Burns,F,,1,0,1,1952-53
 03/03/1953,Dartmouth,Dick Rodenhiser,F,SO,3,2,5,1952-53
 03/03/1953,Dartmouth,Bob Mills,F,,0,1,1,1952-53
-03/03/1953,Dartmouth,Jerry Denning,F,JR,0,1,1,1952-53
+03/03/1953,Dartmouth,Jerry Denning,F,SR,0,1,1,1952-53
 03/06/1953,Northeastern,Bob Mills,F,,0,1,1,1952-53
 03/06/1953,Northeastern,Dick Rodenhiser,F,SO,1,0,1,1952-53
-03/06/1953,Northeastern,Jerry Denning,F,JR,1,0,1,1952-53
+03/06/1953,Northeastern,Jerry Denning,F,SR,1,0,1,1952-53
 03/06/1953,Northeastern,Mario Zanetti,F,SR,1,0,1,1952-53
 03/06/1953,Northeastern,Paul Cleary,F,,0,1,1,1952-53
 03/06/1953,Northeastern,Paul Whalen,F,,0,1,1,1952-53
 03/13/1953,Michigan,Dick Rodenhiser,F,SO,1,0,1,1952-53
-03/13/1953,Michigan,Jerry Denning,F,JR,0,1,1,1952-53
+03/13/1953,Michigan,Jerry Denning,F,SR,0,1,1,1952-53
 03/13/1953,Michigan,Mario Zanetti,F,SR,1,0,1,1952-53
 03/13/1953,Michigan,Paul Whalen,F,,0,1,1,1952-53
 03/14/1953,Rensselaer,Paul Cleary,F,,1,0,1,1952-53
@@ -2095,6 +2095,8 @@
 01/11/1955,Dartmouth,Len Driscoll,D,,1,0,1,1954-55
 01/11/1955,Dartmouth,Mike Manning,F,,0,1,1,1954-55
 01/28/1955,Clarkson,Jack Murphy,F,JR,2,0,2,1954-55
+01/28/1955,Clarkson,John Burns,F,,0,2,2,1954-55
+01/28/1955,Clarkson,Mike Manning,F,,0,1,1,1954-55
 01/29/1955,Clarkson,Jack Murphy,F,JR,1,0,1,1954-55
 01/31/1955,Rensselaer,Dick McAdoo,F,,0,1,1,1954-55
 01/31/1955,Rensselaer,Jack Murphy,F,JR,1,0,1,1954-55
@@ -2361,7 +2363,7 @@
 01/30/1957,Brown,Joe Quinn,F,,0,1,1,1956-57
 01/30/1957,Brown,Art Carriere,F,,1,0,1,1956-57
 01/30/1957,Brown,Bill Sullivan,F,,0,1,1,1956-57
-01/30/1957,Brown,Bob Dupuis,D,JR,0,2,2,1956-57
+01/30/1957,Brown,Bob Dupuis,D,JR,0,3,3,1956-57
 01/30/1957,Brown,Don MacLeod,D,,0,2,2,1956-57
 01/30/1957,Brown,Jack Carruthers,F,JR,1,1,2,1956-57
 01/30/1957,Brown,John Dooley,F,,0,1,1,1956-57
@@ -2419,8 +2421,8 @@
 12/02/1957,Northeastern,Sarge Kinlin,F,,0,1,1,1957-58
 12/02/1957,Northeastern,Tony Cicoria,F,,1,0,1,1957-58
 12/04/1957,Brown,Tony Cicoria,F,,2,2,4,1957-58
-12/04/1957,Brown,Sarge Kinlin,F,,0,1,1,1957-58
-12/04/1957,Brown,Larry Creighton,F,JR,0,1,1,1957-58
+12/04/1957,Brown,Sarge Kinlin,F,,0,2,2,1957-58
+12/04/1957,Brown,Larry Creighton,F,JR,0,2,2,1957-58
 12/04/1957,Brown,Jack Carruthers,F,SR,2,1,3,1957-58
 12/04/1957,Brown,Forbes Keith,F,,1,1,2,1957-58
 12/04/1957,Brown,Bob Dupuis,D,SR,0,1,1,1957-58
@@ -2923,23 +2925,27 @@
 12/10/1960,Princeton,Bill Quinn,F,,0,2,2,1960-61
 12/10/1960,Princeton,Dave MacLeod,F,,0,1,1,1960-61
 12/12/1960,Rensselaer,Bob Rowan,F,SO,1,0,1,1960-61
-12/12/1960,Rensselaer,Bob Smith,D,SO,1,0,1,1960-61
+12/12/1960,Rensselaer,Bob Smith,D,SO,1,1,2,1960-61
 12/12/1960,Rensselaer,Dave MacLeod,F,,1,0,1,1960-61
 12/12/1960,Rensselaer,Bill Quinn,F,,1,1,2,1960-61
 12/12/1960,Rensselaer,Don Goguen,D,,0,1,1,1960-61
 12/12/1960,Rensselaer,Russ McCurdy,D,,0,2,2,1960-61
 12/12/1960,Rensselaer,Pete McCann,D,,0,1,1,1960-61
+12/12/1960,Rensselaer,Mike Denihan,F,SO,0,1,1,1960-61
 12/15/1960,Clarkson,Mike Denihan,F,SO,2,0,2,1960-61
 12/15/1960,Clarkson,Pete McCann,D,,0,3,3,1960-61
 12/15/1960,Clarkson,Dave MacLeod,F,,1,0,1,1960-61
 12/15/1960,Clarkson,Dave Mahoney,F,,1,0,1,1960-61
 12/15/1960,Clarkson,Don Spinney,F,,1,0,1,1960-61
 12/15/1960,Clarkson,Bob Rowan,F,SO,0,1,1,1960-61
+12/15/1960,Clarkson,Edmund Connors,F,SO,0,1,1,1960-61
+12/15/1960,Clarkson,Dave Carver,D,,0,1,1,1960-61
+12/15/1960,Clarkson,Bob Smith,D,SO,0,2,2,1960-61
 12/27/1960,Brown,Bob Rowan,F,SO,4,1,5,1960-61
 12/27/1960,Brown,Mike Denihan,F,SO,2,2,4,1960-61
 12/27/1960,Brown,Edmund Connors,F,SO,1,3,4,1960-61
 12/27/1960,Brown,Bill Quinn,F,,1,3,4,1960-61
-12/27/1960,Brown,Dave MacLeod,F,,1,0,1,1960-61
+12/27/1960,Brown,Dave MacLeod,F,,1,3,4,1960-61
 12/27/1960,Brown,Bob Smith,D,SO,1,1,2,1960-61
 12/27/1960,Brown,Jim Higgins,D,SO,0,1,1,1960-61
 12/27/1960,Brown,Don Goguen,D,,0,1,1,1960-61
@@ -3004,6 +3010,7 @@
 02/11/1961,Colby,Dave Carver,D,,1,0,1,1960-61
 02/13/1961,Northeastern,Don Spinney,F,,1,1,2,1960-61
 02/13/1961,Northeastern,Bob Rowan,F,SO,1,0,1,1960-61
+02/13/1961,Northeastern,Edmund Connors,F,SO,0,2,2,1960-61
 02/17/1961,St. Lawrence,Mike Denihan,F,SO,3,0,3,1960-61
 02/18/1961,Clarkson,Mike Denihan,F,SO,1,1,2,1960-61
 02/18/1961,Clarkson,Bob Smith,D,SO,0,2,2,1960-61
@@ -3021,7 +3028,7 @@
 02/28/1961,Providence,Peter Fitzgerald,F,,1,0,1,1960-61
 02/28/1961,Providence,Mike Denihan,F,SO,1,2,3,1960-61
 02/28/1961,Providence,Edmund Connors,F,SO,2,0,2,1960-61
-02/28/1961,Providence,Bob Smith,D,SO,1,0,1,1960-61
+02/28/1961,Providence,Bob Smith,D,SO,1,1,2,1960-61
 02/28/1961,Providence,Bill Quinn,F,,0,2,2,1960-61
 02/28/1961,Providence,Don Goguen,D,,0,1,1,1960-61
 02/28/1961,Providence,Dave Carver,D,,0,1,1,1960-61
@@ -3036,11 +3043,14 @@
 03/07/1961,Boston College,Bill Quinn,F,,0,2,2,1960-61
 03/07/1961,Boston College,Mike Denihan,F,SO,2,0,2,1960-61
 12/01/1961,Providence,Alan Fuller,F,,2,0,2,1961-62
-12/01/1961,Providence,Don Spinney,F,,1,0,1,1961-62
-12/01/1961,Providence,Bob Smith,D,JR,1,0,1,1961-62
+12/01/1961,Providence,Don Spinney,F,,1,1,2,1961-62
+12/01/1961,Providence,Bob Smith,D,JR,1,1,2,1961-62
 12/01/1961,Providence,Alden Sampson,D,SO,1,0,1,1961-62
 12/01/1961,Providence,Jim Higgins,D,JR,0,1,1,1961-62
-12/01/1961,Providence,Mike Denihan,F,JR,1,0,1,1961-62
+12/01/1961,Providence,Mike Denihan,F,JR,1,2,3,1961-62
+12/01/1961,Providence,Dave Carver,D,,0,1,1,1961-62
+12/01/1961,Providence,Don Goguen,D,,0,2,2,1961-62
+12/01/1961,Providence,Peter Fitzgerald,F,,0,1,1,1961-62
 12/06/1961,Yale,Alden Sampson,D,SO,1,1,2,1961-62
 12/06/1961,Yale,Bob Smith,D,JR,1,2,3,1961-62
 12/06/1961,Yale,Don Goguen,D,,1,0,1,1961-62
@@ -3082,7 +3092,7 @@
 01/10/1962,Rensselaer,Alden Sampson,D,SO,1,0,1,1961-62
 01/10/1962,Rensselaer,Don Goguen,D,,0,1,1,1961-62
 01/10/1962,Rensselaer,John McBride,F,JR,1,1,2,1961-62
-01/10/1962,Rensselaer,Francis McFaun,D,JR,0,1,1,1961-62
+01/10/1962,Rensselaer,Francis McFaun,D,JR,0,2,2,1961-62
 01/10/1962,Rensselaer,Leonard Holmes,D,,0,1,1,1961-62
 01/15/1962,Harvard,Bob Smith,D,JR,1,0,1,1961-62
 01/15/1962,Harvard,Don Goguen,D,,0,1,1,1961-62
@@ -3105,7 +3115,7 @@
 02/05/1962,Northeastern,Bob Smith,D,JR,1,0,1,1961-62
 02/05/1962,Northeastern,Don Spinney,F,,0,1,1,1961-62
 02/05/1962,Northeastern,Ken Ross,F,SO,2,0,2,1961-62
-02/05/1962,Northeastern,Mike Denihan,F,JR,0,3,3,1961-62
+02/05/1962,Northeastern,Mike Denihan,F,JR,0,4,4,1961-62
 02/08/1962,Clarkson,Alan Welch,F,,1,0,1,1961-62
 02/08/1962,Clarkson,Mike Denihan,F,JR,1,0,1,1961-62
 02/08/1962,Clarkson,Alden Sampson,D,SO,1,1,2,1961-62
@@ -3147,6 +3157,7 @@
 11/28/1962,Rensselaer,Alden Sampson,D,JR,0,1,1,1962-63
 11/28/1962,Rensselaer,Edmund Connors,F,SR,0,2,2,1962-63
 11/28/1962,Rensselaer,Bob Smith,D,SR,0,1,1,1962-63
+11/28/1962,Rensselaer,Bennett McInnis,D,SR,0,1,1,1962-63
 12/01/1962,Princeton,Mike Denihan,F,SR,3,1,4,1962-63
 12/01/1962,Princeton,Bob Rowan,F,SR,2,2,4,1962-63
 12/01/1962,Princeton,Edmund Connors,F,SR,1,2,3,1962-63
@@ -3203,6 +3214,7 @@
 01/12/1963,Rensselaer,Bob Martell,F,SO,0,1,1,1962-63
 01/25/1963,St. Lawrence,Richie Green,D,,1,0,1,1962-63
 01/25/1963,St. Lawrence,Alden Sampson,D,JR,0,1,1,1962-63
+01/25/1963,St. Lawrence,Bob Smith,D,SR,0,1,1,1962-63
 01/30/1963,Colby,Mike Denihan,F,SR,4,1,5,1962-63
 01/30/1963,Colby,Bob Smith,D,SR,2,3,5,1962-63
 01/30/1963,Colby,Edmund Connors,F,SR,1,0,1,1962-63
@@ -3214,12 +3226,13 @@
 01/30/1963,Colby,Bennett McInnis,D,SR,0,1,1,1962-63
 01/30/1963,Colby,Bob McCabe,F,JR,0,1,1,1962-63
 02/04/1963,Boston College,Bob McCabe,F,JR,1,0,1,1962-63
-02/04/1963,Boston College,Richie Green,D,,0,1,1,1962-63
 02/06/1963,Yale,Mike Denihan,F,SR,1,0,1,1962-63
 02/06/1963,Yale,Bob Rowan,F,SR,2,1,3,1962-63
 02/06/1963,Yale,Jim Higgins,D,SR,1,1,2,1962-63
 02/06/1963,Yale,Richie Green,D,,0,2,2,1962-63
 02/06/1963,Yale,Francis McFaun,D,SR,0,1,1,1962-63
+02/06/1963,Yale,Bennett McInnis,D,SR,0,1,1,1962-63
+02/06/1963,Yale,Ed Crotty,F,,0,1,1,1962-63
 02/16/1963,Colby,Bob Smith,D,SR,2,0,2,1962-63
 02/16/1963,Colby,John McBride,F,SR,1,1,2,1962-63
 02/16/1963,Colby,Bob Martell,F,SO,0,1,1,1962-63

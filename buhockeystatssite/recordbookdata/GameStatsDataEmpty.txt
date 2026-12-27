@@ -3444,7 +3444,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 11/30/1951,BU Alumni,Frank Toperzer,F,,1,0,0,0,1951-52
 11/30/1951,BU Alumni,Jack Kelley,F/D,SR,1,0,0,0,1951-52
 11/30/1951,BU Alumni,Jack Martin,F,,1,0,0,0,1951-52
-11/30/1951,BU Alumni,Jerry Denning,F,SR,1,0,0,0,1951-52
+11/30/1951,BU Alumni,Jerry Denning,F,JR,1,0,0,0,1951-52
 11/30/1951,BU Alumni,Joe Folino,F,,1,0,0,0,1951-52
 11/30/1951,BU Alumni,John Burns,F,,1,0,0,0,1951-52
 11/30/1951,BU Alumni,Keith Barnhill,F,SR,1,0,0,0,1951-52
@@ -3458,7 +3458,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/03/1951,Brown,Bob Barrett,F,SR,1,0,0,0,1951-52
 12/03/1951,Brown,Frank Toperzer,F,,1,0,0,0,1951-52
 12/03/1951,Brown,Jack Kelley,F/D,SR,1,0,0,0,1951-52
-12/03/1951,Brown,Jerry Denning,F,SR,1,0,0,0,1951-52
+12/03/1951,Brown,Jerry Denning,F,JR,1,0,0,0,1951-52
 12/03/1951,Brown,Joe Folino,F,,1,0,0,0,1951-52
 12/03/1951,Brown,John Burns,F,,1,0,0,0,1951-52
 12/03/1951,Brown,Paul Kelley,G,SO,1,0,0,0,1951-52
@@ -3480,7 +3480,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/22/1951,Princeton,Bob Barrett,F,SR,1,0,0,0,1951-52
 12/22/1951,Princeton,Dick Lee,D,,1,0,0,0,1951-52
 12/22/1951,Princeton,Frank Toperzer,F,,1,0,0,0,1951-52
-12/22/1951,Princeton,Jerry Denning,F,SR,1,0,0,0,1951-52
+12/22/1951,Princeton,Jerry Denning,F,JR,1,0,0,0,1951-52
 12/22/1951,Princeton,Joe Folino,F,,1,0,0,0,1951-52
 12/22/1951,Princeton,John Burns,F,,1,0,0,0,1951-52
 12/22/1951,Princeton,Mario Zanetti,F,JR,1,0,0,0,1951-52
@@ -3498,7 +3498,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/04/1952,U.S. National Team,Frank Toperzer,F,,1,0,0,0,1951-52
 01/04/1952,U.S. National Team,Jack Kelley,F/D,SR,1,0,0,0,1951-52
 01/04/1952,U.S. National Team,Jack Martin,F,,1,0,0,0,1951-52
-01/04/1952,U.S. National Team,Jerry Denning,F,SR,1,0,0,0,1951-52
+01/04/1952,U.S. National Team,Jerry Denning,F,JR,1,0,0,0,1951-52
 01/04/1952,U.S. National Team,Joe Folino,F,,1,0,0,0,1951-52
 01/04/1952,U.S. National Team,John Burns,F,,1,0,0,0,1951-52
 01/04/1952,U.S. National Team,Keith Barnhill,F,SR,1,0,0,0,1951-52
@@ -3519,7 +3519,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/09/1952,Northeastern,Bill Downing,F,SR,1,0,0,0,1951-52
 01/09/1952,Northeastern,Bob Barrett,F,SR,1,0,0,0,1951-52
 01/09/1952,Northeastern,Frank Toperzer,F,,1,0,0,0,1951-52
-01/09/1952,Northeastern,Jerry Denning,F,SR,1,0,0,0,1951-52
+01/09/1952,Northeastern,Jerry Denning,F,JR,1,0,0,0,1951-52
 01/09/1952,Northeastern,Joe Folino,F,,1,0,0,0,1951-52
 01/09/1952,Northeastern,John Burns,F,,1,0,0,0,1951-52
 01/09/1952,Northeastern,Keith Barnhill,F,SR,1,0,0,0,1951-52
@@ -3534,7 +3534,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/23/1952,Dartmouth,Dick Lee,D,,1,0,0,0,1951-52
 01/23/1952,Dartmouth,Frank Toperzer,F,,1,0,0,0,1951-52
 01/23/1952,Dartmouth,Jack Martin,F,,1,0,0,0,1951-52
-01/23/1952,Dartmouth,Jerry Denning,F,SR,1,0,0,0,1951-52
+01/23/1952,Dartmouth,Jerry Denning,F,JR,1,0,0,0,1951-52
 01/23/1952,Dartmouth,Joe Folino,F,,1,0,0,0,1951-52
 01/23/1952,Dartmouth,John Burns,F,,1,0,0,0,1951-52
 01/23/1952,Dartmouth,Mario Zanetti,F,JR,1,0,0,0,1951-52
@@ -3557,7 +3557,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/30/1952,Yale,Frank Toperzer,F,,1,0,0,0,1951-52
 01/30/1952,Yale,Jack Kelley,F/D,SR,1,0,0,0,1951-52
 01/30/1952,Yale,Jack Martin,F,,1,0,0,0,1951-52
-01/30/1952,Yale,Jerry Denning,F,SR,1,0,0,0,1951-52
+01/30/1952,Yale,Jerry Denning,F,JR,1,0,0,0,1951-52
 01/30/1952,Yale,Joe Folino,F,,1,0,0,0,1951-52
 01/30/1952,Yale,John Burns,F,,1,0,0,0,1951-52
 01/30/1952,Yale,Paul Cleary,F,,1,0,0,0,1951-52
@@ -3570,7 +3570,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/04/1952,Boston College,Dick Lee,D,,1,0,0,0,1951-52
 02/04/1952,Boston College,Jack Kelley,F/D,SR,1,0,0,0,1951-52
 02/04/1952,Boston College,Jack Martin,F,,1,0,0,0,1951-52
-02/04/1952,Boston College,Jerry Denning,F,SR,1,0,0,0,1951-52
+02/04/1952,Boston College,Jerry Denning,F,JR,1,0,0,0,1951-52
 02/04/1952,Boston College,Joe Folino,F,,1,0,0,0,1951-52
 02/04/1952,Boston College,John Burns,F,,1,0,0,0,1951-52
 02/04/1952,Boston College,Mario Zanetti,F,JR,1,0,0,0,1951-52
@@ -3612,7 +3612,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/18/1952,Northeastern,Frank Toperzer,F,,1,0,0,0,1951-52
 02/18/1952,Northeastern,Jack Kelley,F/D,SR,1,0,0,0,1951-52
 02/18/1952,Northeastern,Jack Martin,F,,1,0,0,0,1951-52
-02/18/1952,Northeastern,Jerry Denning,F,SR,1,0,0,0,1951-52
+02/18/1952,Northeastern,Jerry Denning,F,JR,1,0,0,0,1951-52
 02/18/1952,Northeastern,Joe Folino,F,,1,0,0,0,1951-52
 02/18/1952,Northeastern,John Burns,F,,1,0,0,0,1951-52
 02/18/1952,Northeastern,Keith Barnhill,F,SR,1,0,0,0,1951-52
@@ -3656,7 +3656,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/01/1952,Northeastern,Dick Lee,D,,1,0,0,0,1951-52
 03/01/1952,Northeastern,Frank Toperzer,F,,1,0,0,0,1951-52
 03/01/1952,Northeastern,Jack Kelley,F/D,SR,1,0,0,0,1951-52
-03/01/1952,Northeastern,Jerry Denning,F,SR,1,0,0,0,1951-52
+03/01/1952,Northeastern,Jerry Denning,F,JR,1,0,0,0,1951-52
 03/01/1952,Northeastern,Joe Folino,F,,1,0,0,0,1951-52
 03/01/1952,Northeastern,John Burns,F,,1,0,0,0,1951-52
 03/01/1952,Northeastern,Keith Barnhill,F,SR,1,0,0,0,1951-52
@@ -3671,7 +3671,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/03/1952,Brown,Bob Barrett,F,SR,1,0,0,0,1951-52
 03/03/1952,Brown,Dick Lee,D,,1,0,0,0,1951-52
 03/03/1952,Brown,Frank Toperzer,F,,1,0,0,0,1951-52
-03/03/1952,Brown,Jerry Denning,F,SR,1,0,0,0,1951-52
+03/03/1952,Brown,Jerry Denning,F,JR,1,0,0,0,1951-52
 03/03/1952,Brown,Joe Folino,F,,1,0,0,0,1951-52
 03/03/1952,Brown,John Burns,F,,1,0,0,0,1951-52
 03/03/1952,Brown,Keith Barnhill,F,SR,1,0,0,0,1951-52
@@ -3714,7 +3714,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/13/1952,Harvard,Dick Lee,D,,1,0,0,0,1952-53
 12/13/1952,Harvard,Dick Rodenhiser,F,SO,1,0,0,0,1952-53
 12/13/1952,Harvard,Frank Toperzer,F,,1,0,0,0,1952-53
-12/13/1952,Harvard,Jerry Denning,F,JR,1,0,0,0,1952-53
+12/13/1952,Harvard,Jerry Denning,F,SR,1,0,0,0,1952-53
 12/13/1952,Harvard,Mario Zanetti,F,SR,1,0,0,0,1952-53
 12/13/1952,Harvard,Tom Dwyer,F,,1,0,0,0,1952-53
 12/17/1952,Yale,Art Shannon,F,,1,0,0,0,1952-53
@@ -3745,7 +3745,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/27/1952,Harvard,Charles Tutuny,F,,1,0,0,0,1952-53
 12/27/1952,Harvard,Dick Lee,D,,1,0,0,0,1952-53
 12/27/1952,Harvard,Frank Toperzer,F,,1,0,0,0,1952-53
-12/27/1952,Harvard,Jerry Denning,F,JR,1,0,0,0,1952-53
+12/27/1952,Harvard,Jerry Denning,F,SR,1,0,0,0,1952-53
 12/27/1952,Harvard,John Burns,F,,1,0,0,0,1952-53
 12/27/1952,Harvard,Paul Cleary,F,,1,0,0,0,1952-53
 12/27/1952,Harvard,Tom Dwyer,F,,1,0,0,0,1952-53
@@ -3753,7 +3753,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/03/1953,Harvard,Bob Rousseau,D,,1,0,0,0,1952-53
 01/03/1953,Harvard,Dick Lee,D,,1,0,0,0,1952-53
 01/03/1953,Harvard,Frank Toperzer,F,,1,0,0,0,1952-53
-01/03/1953,Harvard,Jerry Denning,F,JR,1,0,0,0,1952-53
+01/03/1953,Harvard,Jerry Denning,F,SR,1,0,0,0,1952-53
 01/03/1953,Harvard,Mario Zanetti,F,SR,1,0,0,0,1952-53
 01/03/1953,Harvard,Ray Kelley,D,,1,0,0,0,1952-53
 01/03/1953,Harvard,Tom Dwyer,F,,1,0,0,0,1952-53
@@ -3807,7 +3807,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/02/1953,St. Lawrence,Charles Tutuny,F,,1,0,0,0,1952-53
 02/02/1953,St. Lawrence,Dick Rodenhiser,F,SO,1,0,0,0,1952-53
 02/02/1953,St. Lawrence,Frank Toperzer,F,,1,0,0,0,1952-53
-02/02/1953,St. Lawrence,Jerry Denning,F,JR,1,0,0,0,1952-53
+02/02/1953,St. Lawrence,Jerry Denning,F,SR,1,0,0,0,1952-53
 02/02/1953,St. Lawrence,Ray Kelley,D,,1,0,0,0,1952-53
 02/02/1953,St. Lawrence,Tom Dwyer,F,,1,0,0,0,1952-53
 02/02/1953,St. Lawrence,Tony Cicoria,F,,1,0,0,0,1952-53
@@ -3885,7 +3885,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 03/14/1953,Rensselaer,Dick Lee,D,,1,0,0,0,1952-53
 03/14/1953,Rensselaer,Dick Rodenhiser,F,SO,1,0,0,0,1952-53
 03/14/1953,Rensselaer,Frank Toperzer,F,,1,0,0,0,1952-53
-03/14/1953,Rensselaer,Jerry Denning,F,JR,1,0,0,0,1952-53
+03/14/1953,Rensselaer,Jerry Denning,F,SR,1,0,0,0,1952-53
 03/14/1953,Rensselaer,John Burns,F,,1,0,0,0,1952-53
 03/14/1953,Rensselaer,Ray Kelley,D,,1,0,0,0,1952-53
 03/14/1953,Rensselaer,Tom Dwyer,F,,1,0,0,0,1952-53
@@ -4113,10 +4113,8 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/28/1955,Clarkson,David Maddison,F,,1,0,0,0,1954-55
 01/28/1955,Clarkson,Dick McAdoo,F,,1,0,0,0,1954-55
 01/28/1955,Clarkson,Joe Quinn,F,,1,0,0,0,1954-55
-01/28/1955,Clarkson,John Burns,F,,1,0,0,0,1954-55
 01/28/1955,Clarkson,John McComb,F,,1,0,0,0,1954-55
 01/28/1955,Clarkson,Len Driscoll,D,,1,0,0,0,1954-55
-01/28/1955,Clarkson,Mike Manning,F,,1,0,0,0,1954-55
 01/28/1955,Clarkson,Tom Dwyer,F,,1,0,0,0,1954-55
 01/29/1955,Clarkson,Bob Buell,F,,1,0,0,0,1954-55
 01/29/1955,Clarkson,David Maddison,F,,1,0,0,0,1954-55
@@ -5420,15 +5418,11 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/12/1960,Rensselaer,Francis McFaun,D,SO,1,0,0,0,1960-61
 12/12/1960,Rensselaer,Jim Higgins,D,SO,1,0,0,0,1960-61
 12/12/1960,Rensselaer,John McBride,F,SO,1,0,0,0,1960-61
-12/12/1960,Rensselaer,Mike Denihan,F,SO,1,0,0,0,1960-61
 12/12/1960,Rensselaer,Paul Hughes,F,,1,0,0,0,1960-61
 12/12/1960,Rensselaer,Peter Fitzgerald,F,,1,0,0,0,1960-61
 12/15/1960,Clarkson,Bill Quinn,F,,1,0,0,0,1960-61
-12/15/1960,Clarkson,Bob Smith,D,SO,1,0,0,0,1960-61
-12/15/1960,Clarkson,Dave Carver,D,,1,0,0,0,1960-61
 12/15/1960,Clarkson,Dick Fogerty,F,,1,0,0,0,1960-61
 12/15/1960,Clarkson,Don Goguen,D,,1,0,0,0,1960-61
-12/15/1960,Clarkson,Edmund Connors,F,SO,1,0,0,0,1960-61
 12/15/1960,Clarkson,Francis McFaun,D,SO,1,0,0,0,1960-61
 12/15/1960,Clarkson,Jim Higgins,D,SO,1,0,0,0,1960-61
 12/15/1960,Clarkson,John McBride,F,SO,1,0,0,0,1960-61
@@ -5591,7 +5585,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/13/1961,Northeastern,Dave Mahoney,F,,1,0,0,0,1960-61
 02/13/1961,Northeastern,Dick Fogerty,F,,1,0,0,0,1960-61
 02/13/1961,Northeastern,Don Goguen,D,,1,0,0,0,1960-61
-02/13/1961,Northeastern,Edmund Connors,F,SO,1,0,0,0,1960-61
 02/13/1961,Northeastern,Francis McFaun,D,SO,1,0,0,0,1960-61
 02/13/1961,Northeastern,Jim Higgins,D,SO,1,0,0,0,1960-61
 02/13/1961,Northeastern,John McBride,F,SO,1,0,0,0,1960-61
@@ -5699,16 +5692,13 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/01/1961,Providence,Allen Comeau,D,SO,1,0,0,0,1961-62
 12/01/1961,Providence,Bennett McInnis,D,JR,1,0,0,0,1961-62
 12/01/1961,Providence,Bob Rowan,F,JR,1,0,0,0,1961-62
-12/01/1961,Providence,Dave Carver,D,,1,0,0,0,1961-62
 12/01/1961,Providence,Dave Mahoney,F,SR,1,0,0,0,1961-62
-12/01/1961,Providence,Don Goguen,D,,1,0,0,0,1961-62
 12/01/1961,Providence,Edmund Connors,F,JR,1,0,0,0,1961-62
 12/01/1961,Providence,Francis McFaun,D,JR,1,0,0,0,1961-62
 12/01/1961,Providence,John McBride,F,JR,1,0,0,0,1961-62
 12/01/1961,Providence,Ken Ross,F,SO,1,0,0,0,1961-62
 12/01/1961,Providence,Leonard Holmes,D,,1,0,0,0,1961-62
 12/01/1961,Providence,Paul Johnson,F,,1,0,0,0,1961-62
-12/01/1961,Providence,Peter Fitzgerald,F,,1,0,0,0,1961-62
 12/06/1961,Yale,Alan Fuller,F,,1,0,0,0,1961-62
 12/06/1961,Yale,Alan Welch,F,,1,0,0,0,1961-62
 12/06/1961,Yale,Allen Comeau,D,SO,1,0,0,0,1961-62
@@ -6110,7 +6100,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 11/24/1962,BU Alumni,Mike Denihan,F,SR,1,0,0,0,1962-63
 11/24/1962,BU Alumni,Richie Green,D,,1,0,0,0,1962-63
 11/28/1962,Rensselaer,Allen Comeau,D,JR,1,0,0,0,1962-63
-11/28/1962,Rensselaer,Bennett McInnis,D,SR,1,0,0,0,1962-63
 11/28/1962,Rensselaer,Bob Martell,F,SO,1,0,0,0,1962-63
 11/28/1962,Rensselaer,Bob Rowan,F,SR,1,0,0,0,1962-63
 11/28/1962,Rensselaer,Ed Crotty,F,,1,0,0,0,1962-63
@@ -6268,7 +6257,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/25/1963,St. Lawrence,Bob Martell,F,SO,1,0,0,0,1962-63
 01/25/1963,St. Lawrence,Bob McCabe,F,JR,1,0,0,0,1962-63
 01/25/1963,St. Lawrence,Bob Rowan,F,SR,1,0,0,0,1962-63
-01/25/1963,St. Lawrence,Bob Smith,D,SR,1,0,0,0,1962-63
 01/25/1963,St. Lawrence,Bob Sylvia,F,SO,1,0,0,0,1962-63
 01/25/1963,St. Lawrence,Ed Crotty,F,,1,0,0,0,1962-63
 01/25/1963,St. Lawrence,Edmund Connors,F,SR,1,0,0,0,1962-63
@@ -6305,12 +6293,10 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/04/1963,Boston College,Mike Denihan,F,SR,1,0,0,0,1962-63
 02/06/1963,Yale,Alden Sampson,D,JR,1,0,0,0,1962-63
 02/06/1963,Yale,Allen Comeau,D,JR,1,0,0,0,1962-63
-02/06/1963,Yale,Bennett McInnis,D,SR,1,0,0,0,1962-63
 02/06/1963,Yale,Bob Martell,F,SO,1,0,0,0,1962-63
 02/06/1963,Yale,Bob McCabe,F,JR,1,0,0,0,1962-63
 02/06/1963,Yale,Bob Smith,D,SR,1,0,0,0,1962-63
 02/06/1963,Yale,Bob Sylvia,F,SO,1,0,0,0,1962-63
-02/06/1963,Yale,Ed Crotty,F,,1,0,0,0,1962-63
 02/06/1963,Yale,Edmund Connors,F,SR,1,0,0,0,1962-63
 02/06/1963,Yale,Jack McGarry,F,,1,0,0,0,1962-63
 02/06/1963,Yale,John McBride,F,SR,1,0,0,0,1962-63
@@ -7020,7 +7006,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/19/1965,Colgate,Shaun Quinlan,F,,1,0,0,0,1964-65
 02/19/1965,Colgate,Tom Ross,D,JR,1,0,0,0,1964-65
 02/20/1965,Rensselaer,Bob Martell,F,SR,1,0,0,0,1964-65
-02/20/1965,Rensselaer,Brian Gilmour,D,SO,1,0,0,0,1964-65
 02/20/1965,Rensselaer,Charlie Morgan,F,SO,1,0,0,0,1964-65
 02/20/1965,Rensselaer,Dennis O'Connell,F,JR,1,0,0,0,1964-65
 02/20/1965,Rensselaer,Donald Lumley,D,SO,1,0,0,0,1964-65
@@ -7029,7 +7014,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/20/1965,Rensselaer,Lyman Carter,F,,1,0,0,0,1964-65
 02/20/1965,Rensselaer,Ray Payne,D,JR,1,0,0,0,1964-65
 02/20/1965,Rensselaer,Shaun Quinlan,F,,1,0,0,0,1964-65
-02/20/1965,Rensselaer,Tom Ross,D,JR,1,0,0,0,1964-65
 02/23/1965,Boston College,Bob Martell,F,SR,1,0,0,0,1964-65
 02/23/1965,Boston College,Bob Sylvia,F,SR,1,0,0,0,1964-65
 02/23/1965,Boston College,Charlie Morgan,F,SO,1,0,0,0,1964-65
@@ -7328,7 +7312,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/10/1966,Northeastern,Vic Conte,D,SR,1,0,0,0,1965-66
 01/21/1966,Eastern Nationals,Brian Gilmour,D,JR,1,0,0,0,1965-66
 01/21/1966,Eastern Nationals,Frank D'Orio,F,,1,0,0,0,1965-66
-01/21/1966,Eastern Nationals,Fred Bassi,F,JR,1,0,0,0,1965-66
 01/21/1966,Eastern Nationals,Jim Todaro,F,SR,1,0,0,0,1965-66
 01/21/1966,Eastern Nationals,Jim Wood,F,JR,1,0,0,0,1965-66
 01/21/1966,Eastern Nationals,John Crawley,F,SO,1,0,0,0,1965-66
@@ -23317,7 +23300,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 10/10/1998,Windsor,Colin Sheen,D,SO,1,0,0,0,1998-99
 10/10/1998,Windsor,Dan Cavanaugh,F,FR,1,0,0,0,1998-99
 10/10/1998,Windsor,Dan Ronan,D,SR,1,0,0,0,1998-99
-10/10/1998,Windsor,David LoPresti,D,FR,1,0,0,0,1998-9 9
+10/10/1998,Windsor,David LoPresti,D,FR,1,0,0,0,1998-99
 10/10/1998,Windsor,Greg Quebec,F,JR,1,0,0,0,1998-99
 10/10/1998,Windsor,Jack Baker,F,FR,1,0,0,0,1998-99
 10/10/1998,Windsor,Joe DiPenta,D,SO,1,0,0,0,1998-99
