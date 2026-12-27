@@ -133,6 +133,7 @@
 12/08/1928,MIT,Benjamin Currier,F,JR,0,1,1,1928-29
 12/14/1928,Brown,Holmes Whitmore,F,,1,3,4,1928-29
 12/14/1928,Brown,Richard Lombard,F,,3,1,4,1928-29
+12/14/1928,Brown,Paul Bergholtz,F,,0,1,1,1928-29
 01/05/1929,Boston Athletic Assoc.,Holmes Whitmore,F,,1,0,1,1928-29
 01/05/1929,Boston Athletic Assoc.,Richard Lombard,F,,1,0,1,1928-29
 01/05/1929,Boston Athletic Assoc.,Paul Bergholtz,F,,0,1,1,1928-29
@@ -166,7 +167,7 @@
 03/09/1929,Boston Athletic Assoc.,Bob Elliott,D,,1,0,1,1928-29
 12/06/1929,University Club,Richard Lombard,F,,3,0,3,1929-30
 12/06/1929,University Club,Benjamin Currier,F,SR,1,0,1,1929-30
-12/06/1929,University Club,Holmes Whitmore,F,,0,1,1,1929-30
+12/06/1929,University Club,Holmes Whitmore,F,,0,2,2,1929-30
 12/11/1929,Yale,Richard Lombard,F,,1,1,2,1929-30
 12/11/1929,Yale,Benjamin Currier,F,SR,1,0,1,1929-30
 12/13/1929,MIT,Benjamin Currier,F,SR,1,0,1,1929-30
@@ -178,6 +179,7 @@
 01/10/1930,Boston Hockey Club,Benjamin Currier,F,SR,1,0,1,1929-30
 01/10/1930,Boston Hockey Club,Bob Elliott,D,,0,1,1,1929-30
 01/15/1930,Harvard,Benjamin Currier,F,SR,1,0,1,1929-30
+01/15/1930,Harvard,Richard Lombard,F,,0,1,1,1929-30
 01/17/1930,Bowdoin,Leo Baron,F,,1,0,1,1929-30
 01/17/1930,Bowdoin,Paul Bergholtz,F,,1,1,2,1929-30
 01/17/1930,Bowdoin,Benjamin Currier,F,SR,0,1,1,1929-30
@@ -208,7 +210,7 @@
 12/19/1930,MIT,Leo Baron,F,,1,0,1,1930-31
 01/07/1931,Yale,Carl Clem,F,,2,0,2,1930-31
 01/24/1931,Army,Carl Clem,F,,1,0,1,1930-31
-01/24/1931,Army,Leo Baron,F,,1,0,1,1930-31
+01/24/1931,Army,Leo Baron,F,,1,1,2,1930-31
 01/24/1931,Army,Holmes Whitmore,F,,1,0,1,1930-31
 01/24/1931,Army,Richard Lombard,F,,1,0,1,1930-31
 02/06/1931,Northeastern,Paul Bergholtz,F,,2,1,3,1930-31
@@ -222,6 +224,7 @@
 02/27/1931,New Hampshire,Paul Bergholtz,F,,1,0,1,1930-31
 02/27/1931,New Hampshire,Richard Lombard,F,,1,0,1,1930-31
 02/27/1931,New Hampshire,Walter Bender,F,SO,1,1,2,1930-31
+02/27/1931,New Hampshire,Richard French,F,,0,1,1,1930-31
 02/28/1931,Union Boat Club,Carl Clem,F,,1,0,1,1930-31
 02/28/1931,Union Boat Club,Paul Bergholtz,F,,1,0,1,1930-31
 02/28/1931,Union Boat Club,Richard Lombard,F,,1,0,1,1930-31
@@ -241,10 +244,10 @@
 01/15/1932,Bates,Carl Clem,F,,1,1,2,1931-32
 01/15/1932,Bates,Richard French,F,,0,1,1,1931-32
 01/30/1932,Army,John Walker,D,,2,0,2,1931-32
-01/30/1932,Army,Ronald Weafer,D,,2,0,2,1931-32
+01/30/1932,Army,Ronald Weafer,D,,2,1,2,1931-32
 01/30/1932,Army,Carl Clem,F,,2,2,4,1931-32
 01/30/1932,Army,Lindsey Rice,F,,1,0,1,1931-32
-01/30/1932,Army,OG,,,1,0,1,1931-32
+01/30/1932,Army,Walter Bender,F,JR,1,0,1,1931-32
 02/05/1932,Princeton,Richard French,F,,1,0,1,1931-32
 02/05/1932,Princeton,Walter Bender,F,JR,0,1,1,1931-32
 02/10/1932,Yale,Carl Clem,F,,1,0,1,1931-32
@@ -266,6 +269,7 @@
 12/08/1932,MIT,John Lax,F,SO,2,0,2,1932-33
 12/08/1932,MIT,Carl Clem,F,,0,1,1,1932-33
 12/08/1932,MIT,John Walker,F,,1,0,1,1932-33
+12/08/1932,MIT,Walter Bender,F,SR,0,1,1,1932-33
 12/16/1932,Brown,Paul Rowe,F,,2,1,3,1932-33
 12/16/1932,Brown,Daniel Harrington,F,,0,1,1,1932-33
 12/16/1932,Brown,Carl Clem,F,,1,0,1,1932-33
@@ -301,11 +305,11 @@
 03/09/1933,Boston College,Nathan Herman,F,,1,0,1,1932-33
 03/09/1933,Boston College,Walter Bender,F,SR,1,0,1,1932-33
 12/13/1933,Yale,John Lax,F,JR,1,0,1,1933-34
-12/16/1933,Princeton,John Lax,F,JR,1,0,1,1933-34
+12/16/1933,Princeton,John Lax,F,JR,1,1,2,1933-34
 12/16/1933,Princeton,Russell Smith,F,,2,1,3,1933-34
-12/16/1933,Princeton,Paul Rowe,F,,1,0,1,1933-34
+12/16/1933,Princeton,Paul Rowe,F,,1,1,2,1933-34
 01/10/1934,Harvard,Russell Smith,F,,1,2,3,1933-34
-01/10/1934,Harvard,Paul Rowe,F,,0,1,1,1933-34
+01/10/1934,Harvard,Paul Rowe,F,,0,2,2,1933-34
 01/10/1934,Harvard,John Lax,F,JR,1,0,1,1933-34
 01/10/1934,Harvard,Lawrence Lucey,D,,1,0,1,1933-34
 01/27/1934,Harvard,Russell Smith,F,,1,0,1,1933-34

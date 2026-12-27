@@ -898,7 +898,6 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/08/1932,MIT,Paul Rowe,F,,1,0,0,0,1932-33
 12/08/1932,MIT,Robert Bell,F,,1,0,0,0,1932-33
 12/08/1932,MIT,Ronald Weafer,D,,1,0,0,0,1932-33
-12/08/1932,MIT,Walter Bender,F,SR,1,0,0,0,1932-33
 12/16/1932,Brown,James Smith,F,,1,0,0,0,1932-33
 12/16/1932,Brown,John Walker,F,,1,0,0,0,1932-33
 12/16/1932,Brown,Kenneth Hathaway,F,,1,0,0,0,1932-33
