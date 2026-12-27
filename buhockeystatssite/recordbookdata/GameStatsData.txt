@@ -97,7 +97,7 @@
 12/16/1927,Harvard,Charles Viano,D,,1,1,2,1927-28
 01/12/1928,Bowdoin,Hugo Nelson,F,,1,0,1,1927-28
 01/12/1928,Bowdoin,William Gibson,D,,1,0,1,1927-28
-01/12/1928,Bowdoin,Benjamin Currier,F,JR,1,0,1,1927-28
+01/12/1928,Bowdoin,Benjamin Currier,F,SO,1,0,1,1927-28
 01/12/1928,Bowdoin,Richard Lombard,F,,1,0,1,1927-28
 01/12/1928,Bowdoin,Holmes Whitmore,F,,1,0,1,1927-28
 01/12/1928,Bowdoin,William Goodale,F,,0,1,1,1927-28
@@ -106,14 +106,14 @@
 01/20/1928,Boston College,John Lawless,F,SR,1,0,1,1927-28
 01/20/1928,Boston College,Richard Lombard,F,,1,0,1,1927-28
 01/20/1928,Boston College,Holmes Whitmore,F,,1,0,1,1927-28
-01/20/1928,Boston College,Benjamin Currier,F,JR,0,1,1,1927-28
+01/20/1928,Boston College,Benjamin Currier,F,SO,0,1,1,1927-28
 01/20/1928,Boston College,Leo Baron,F,,0,1,1,1927-28
 01/25/1928,Army,Richard Lombard,F,,1,0,1,1927-28
 01/25/1928,Army,Charles Viano,D,,2,0,2,1927-28
 01/25/1928,Army,Holmes Whitmore,F,,2,0,2,1927-28
-01/25/1928,Army,Benjamin Currier,F,JR,4,0,4,1927-28
+01/25/1928,Army,Benjamin Currier,F,SO,4,0,4,1927-28
 02/11/1928,Bowdoin,John Lawless,F,SR,1,0,1,1927-28
-02/11/1928,Bowdoin,Benjamin Currier,F,JR,1,0,1,1927-28
+02/11/1928,Bowdoin,Benjamin Currier,F,SO,1,0,1,1927-28
 02/11/1928,Bowdoin,Holmes Whitmore,F,,1,0,1,1927-28
 02/11/1928,Bowdoin,Richard Lombard,F,,1,1,2,1927-28
 02/11/1928,Bowdoin,Hugo Nelson,F,,1,0,1,1927-28
@@ -121,10 +121,10 @@
 02/15/1928,Boston College,Holmes Whitmore,F,,1,0,1,1927-28
 02/29/1928,Boston College,Charles Viano,D,,1,0,1,1927-28
 02/29/1928,Boston College,Holmes Whitmore,F,,3,0,3,1927-28
-02/29/1928,Boston College,Benjamin Currier,F,JR,1,0,1,1927-28
+02/29/1928,Boston College,Benjamin Currier,F,SO,1,0,1,1927-28
 02/29/1928,Boston College,William Gibson,D,,0,1,1,1927-28
 03/10/1928,Brown,John Lawless,F,SR,1,0,1,1927-28
-03/10/1928,Brown,Benjamin Currier,F,JR,4,0,4,1927-28
+03/10/1928,Brown,Benjamin Currier,F,SO,4,0,4,1927-28
 03/10/1928,Brown,Leo Baron,F,,1,0,1,1927-28
 03/10/1928,Brown,Holmes Whitmore,F,,2,0,2,1927-28
 12/08/1928,MIT,Holmes Whitmore,F,,1,0,1,1928-29
@@ -3192,7 +3192,7 @@
 12/27/1962,Harvard,Mike Denihan,F,SR,1,0,1,1962-63
 12/27/1962,Harvard,Bob Rowan,F,SR,1,0,1,1962-63
 12/27/1962,Harvard,Bob Martell,F,SO,1,0,1,1962-63
-12/27/1962,Harvard,Bob Smith,D,SR,0,3,3,1962-63
+12/27/1962,Harvard,Bob Smith,D,SR,0,2,2,1962-63
 12/27/1962,Harvard,Bennett McInnis,D,SR,0,1,1,1962-63
 12/27/1962,Harvard,Edmund Connors,F,SR,0,1,1,1962-63
 12/27/1962,Harvard,Francis McFaun,D,SR,0,1,1,1962-63
@@ -4287,7 +4287,7 @@
 01/27/1968,Colgate,Serge Boily,F,JR,1,0,1,1967-68
 01/27/1968,Colgate,Darrell Abbott,D,JR,1,1,2,1967-68
 01/27/1968,Colgate,Herb Wakabayashi,F,JR,1,1,2,1967-68
-01/31/1968,Princeton,Larry Davenport,F,SO,1,1,2,1967-68
+01/31/1968,Princeton,Larry Davenport,F,SO,1,0,1,1967-68
 01/31/1968,Princeton,Jack Parker,F,SR,1,0,1,1967-68
 01/31/1968,Princeton,Mike Hyndman,F,SO,0,1,1,1967-68
 01/31/1968,Princeton,Wayne Decker,D,SO,0,1,1,1967-68
@@ -4466,9 +4466,9 @@
 01/08/1969,Yale,Darrell Abbott,D,SR,1,1,2,1968-69
 01/08/1969,Yale,Larry Davenport,F,JR,1,1,2,1968-69
 01/08/1969,Yale,Dick Toomey,F,JR,1,1,2,1968-69
-01/08/1969,Yale,Mickey Gray,F,SR,1,1,2,1968-69
+01/08/1969,Yale,Mickey Gray,F,SR,1,0,1,1968-69
 01/08/1969,Yale,Steve Stirling,F,SO,0,2,2,1968-69
-01/08/1969,Yale,Bruce Hatton,F,JR,0,2,2,1968-69
+01/08/1969,Yale,Bruce Hatton,F,JR,0,1,1,1968-69
 01/08/1969,Yale,Mike Hyndman,F,JR,0,2,2,1968-69
 01/08/1969,Yale,Bill Hinch,D,SR,0,1,1,1968-69
 01/11/1969,Boston College,Steve Stirling,F,SO,1,1,2,1968-69
@@ -4761,9 +4761,8 @@
 02/17/1970,Merrimack,Larry Davenport,F,SR,0,2,2,1969-70
 02/17/1970,Merrimack,Dick Toomey,F,SR,0,2,2,1969-70
 02/21/1970,New Hampshire,Larry Davenport,F,SR,1,1,2,1969-70
-02/21/1970,New Hampshire,Bob Gryp,F,SO,1,0,1,1969-70
+02/21/1970,New Hampshire,John Danby,F,SO,1,0,1,1969-70
 02/21/1970,New Hampshire,Dick Toomey,F,SR,0,1,1,1969-70
-02/21/1970,New Hampshire,John Danby,F,SO,0,1,1,1969-70
 02/21/1970,New Hampshire,Mike Hyndman,F,SR,0,1,1,1969-70
 02/21/1970,New Hampshire,Wayne Decker,D,SR,0,1,1,1969-70
 02/25/1970,Boston College,Bill Fenwick,F,,0,1,1,1969-70
@@ -4790,7 +4789,7 @@
 03/05/1970,Clarkson,Larry Davenport,F,SR,1,1,2,1969-70
 03/05/1970,Clarkson,Don Cahoon,F,SO,0,1,1,1969-70
 03/05/1970,Clarkson,Guy Burrowes,F,SO,0,2,2,1969-70
-03/05/1970,Clarkson,Wayne Gowing,F,JR,0,2,2,1969-70
+03/05/1970,Clarkson,Wayne Gowing,F,JR,0,1,1,1969-70
 03/05/1970,Clarkson,Steve Stirling,F,JR,0,3,3,1969-70
 03/05/1970,Clarkson,Peter Thornton,F,SO,0,3,3,1969-70
 03/05/1970,Clarkson,John Danby,F,SO,1,1,2,1969-70
@@ -5229,7 +5228,7 @@
 01/19/1972,Massachusetts,Ray Cournoyea,F,SO,1,1,2,1971-72
 01/19/1972,Massachusetts,Guy Burrowes,F,SR,1,2,3,1971-72
 01/19/1972,Massachusetts,Ron Anderson,F,SR,0,4,4,1971-72
-01/19/1972,Massachusetts,Bob Gryp,F,SR,0,3,3,1971-72
+01/19/1972,Massachusetts,Bob Gryp,F,SR,0,2,2,1971-72
 01/19/1972,Massachusetts,David Warner,D,JR,0,1,1,1971-72
 01/22/1972,Vermont,Ron Anderson,F,SR,2,0,2,1971-72
 01/22/1972,Vermont,Bob Gryp,F,SR,1,1,2,1971-72
@@ -5574,8 +5573,8 @@
 02/05/1973,Harvard,David Wisener,F,SR,3,1,4,1972-73
 02/09/1973,Providence,Peter Brown,D,FR,0,1,1,1972-73
 02/09/1973,Providence,Buddy Powers,F/D,SO,0,1,1,1972-73
-02/09/1973,Providence,David Warner,D,SR,0,2,2,1972-73
 02/09/1973,Providence,Vic Stanfield,D,SO,0,3,3,1972-73
+02/09/1973,Providence,David Warner,D,SR,0,1,1,1972-73
 02/09/1973,Providence,Bill Bishop,F,SO,0,3,3,1972-73
 02/09/1973,Providence,Bill Robbins,F,FR,1,0,1,1972-73
 02/09/1973,Providence,Ray Cournoyea,F,JR,1,0,1,1972-73
@@ -6303,7 +6302,6 @@
 01/03/1976,Princeton,Bob Sunderland,D,JR,0,1,1,1975-76
 01/03/1976,Princeton,Peter Brown,D,SR,0,1,1,1975-76
 01/03/1976,Princeton,Rick Meagher,F,JR,0,1,1,1975-76
-01/03/1976,Princeton,Bob Dudley,D,JR,0,1,1,1975-76
 01/03/1976,Princeton,Mike Fidler,F,SO,1,3,4,1975-76
 01/03/1976,Princeton,Bill Buckton,F,SR,1,0,1,1975-76
 01/03/1976,Princeton,Ken Kuzyk,F,SR,2,0,2,1975-76
@@ -6419,7 +6417,7 @@
 02/09/1976,Boston College,Mike Fidler,F,SO,0,1,1,1975-76
 02/09/1976,Boston College,Bob Dudley,D,JR,0,2,2,1975-76
 02/09/1976,Boston College,Mike Eruzione,F,JR,0,1,1,1975-76
-02/09/1976,Boston College,Gary Fay,D,JR,1,1,2,1975-76
+02/09/1976,Boston College,Gary Fay,D,JR,1,0,1,1975-76
 02/09/1976,Boston College,Terry Meagher,F,SR,2,0,2,1975-76
 02/09/1976,Boston College,Peter Brown,D,SR,0,2,2,1975-76
 02/14/1976,Rensselaer,Mike Fidler,F,SO,0,1,1,1975-76

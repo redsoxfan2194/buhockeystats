@@ -451,7 +451,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/25/1927,Providence,Junie Crampton,F,,1,0,0,0,1926-27
 02/25/1927,Providence,Richard Breen,F,,1,0,0,0,1926-27
 02/25/1927,Providence,Russell MacKenzie,F,,1,0,0,0,1926-27
-12/16/1927,Harvard,Benjamin Currier,F,JR,1,0,0,0,1927-28
+12/16/1927,Harvard,Benjamin Currier,F,SO,1,0,0,0,1927-28
 12/16/1927,Harvard,Holmes Whitmore,F,,1,0,0,0,1927-28
 12/16/1927,Harvard,Hugo Nelson,F,,1,0,0,0,1927-28
 12/16/1927,Harvard,Leo Baron,F,,1,0,0,0,1927-28
@@ -460,7 +460,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 12/16/1927,Harvard,William Goodale,F,,1,0,0,0,1927-28
 01/12/1928,Bowdoin,Charles Viano,D,,1,0,0,0,1927-28
 01/12/1928,Bowdoin,Leo Baron,F,,1,0,0,0,1927-28
-01/17/1928,Yale,Benjamin Currier,F,JR,1,0,0,0,1927-28
+01/17/1928,Yale,Benjamin Currier,F,SO,1,0,0,0,1927-28
 01/17/1928,Yale,Holmes Whitmore,F,,1,0,0,0,1927-28
 01/17/1928,Yale,Hugo Nelson,F,,1,0,0,0,1927-28
 01/17/1928,Yale,John Lawless,F,SR,1,0,0,0,1927-28
@@ -481,7 +481,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/11/1928,Bowdoin,Leo Baron,F,,1,0,0,0,1927-28
 02/11/1928,Bowdoin,William Gibson,D,,1,0,0,0,1927-28
 02/11/1928,Bowdoin,William Goodale,F,,1,0,0,0,1927-28
-02/15/1928,Boston College,Benjamin Currier,F,JR,1,0,0,0,1927-28
+02/15/1928,Boston College,Benjamin Currier,F,SO,1,0,0,0,1927-28
 02/15/1928,Boston College,Charles Viano,D,,1,0,0,0,1927-28
 02/15/1928,Boston College,Hugo Nelson,F,,1,0,0,0,1927-28
 02/15/1928,Boston College,Leo Baron,F,,1,0,0,0,1927-28
@@ -8951,6 +8951,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 02/17/1970,Merrimack,Coleman Donaldson,F,,1,0,0,0,1969-70
 02/17/1970,Merrimack,Ted Bryand,D,,1,0,0,0,1969-70
 02/21/1970,New Hampshire,Bill Fenwick,D,,1,0,0,0,1969-70
+02/21/1970,New Hampshire,Bob Gryp,F,SO,1,0,0,0,1969-70
 02/21/1970,New Hampshire,Bob Murray,D,SO,1,0,0,0,1969-70
 02/21/1970,New Hampshire,Bruce Hatton,F,SR,1,0,0,0,1969-70
 02/21/1970,New Hampshire,Coleman Donaldson,F,,1,0,0,0,1969-70
@@ -10828,6 +10829,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 01/03/1976,Princeton,Bill O'Neill,D,FR,1,0,0,0,1975-76
 01/03/1976,Princeton,Bill Robbins,F,SR,1,0,0,0,1975-76
 01/03/1976,Princeton,Bob Boileau,F,FR,1,0,0,0,1975-76
+01/03/1976,Princeton,Bob Dudley,D,JR,1,0,0,0,1975-76
 01/03/1976,Princeton,Chris Bannerman,D,SR,1,0,0,0,1975-76
 01/03/1976,Princeton,Gary Fay,D,JR,1,0,0,0,1975-76
 01/03/1976,Princeton,Jack O'Callahan,D,FR,1,0,0,0,1975-76

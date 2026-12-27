@@ -69,7 +69,7 @@
 	Junie Crampton	F		1	0	0	0	—/—	1926-27
 	Richard Breen	F		3	0	0	0	—/—	1926-27
 	Russell MacKenzie	F		6	0	0	0	—/—	1926-27
-5	Benjamin Currier	F	JR		13	0	13	—/—	1927-28
+5	Benjamin Currier	F	SO		13	0	13	—/—	1927-28
 4	Charles Viano	D		4	5	1	6	—/—	1927-28
 9	Holmes Whitmore	F		7	11	0	11	—/—	1927-28
 3	Hugo Nelson	F		2	2	0	2	—/—	1927-28
@@ -229,6 +229,7 @@
 	Bill Shoemaker	F		5	2	3	5	—/—	1940-41
 	Bud Hines	F		11	14	18	32	—/—	1940-41
 	Burt MacArthur	F		1	0	1	1	—/—	1940-41
+	Dick Fitzgerald	F		1	0	1	1	—/—	1940-41
 	Howard Blasenak	F		2	2	0	2	—/—	1940-41
 	James Davidson	F		3	1	2	3	—/—	1940-41
 	Will Brown	F		2	1	1	2	—/—	1940-41
@@ -756,6 +757,7 @@
 24	David Warner	D	SR	29	3	13	16	—/30	1972-73
 11	David Wisener	F	SR	27	21	20	41	—/38	1972-73
 12	Dick Decloe	F		14	12	8	20	—/18	1972-73
+1	Ed Walsh	G	JR	27	0	1	1	—/—	1972-73
 4	Jerry Gryp	D	FR	21	1	9	10	—/33	1972-73
 26	Jim Glover	F	SO	12	3	5	8	—/0	1972-73
 20	Jim Lowell	F	SO	21	2	2	4	—/16	1972-73
@@ -1619,6 +1621,7 @@
 17	Victor Saponari	F	SO	5	0	0	0	1/2	2008-09
 35	Grant Rollheiser	G	FR	12	0	0	0	0/0	2008-09
 31	Kieran Millan	G	FR	35	0	0	0	0/0	2008-09
+32	Adam Kraus	G	SO	0	0	0	0	0/0	2008-09
 13	Nick Bonino	F	JR	33	11	27	38	6/12	2009-10
 12	Chris Connolly	F	SO	36	10	21	31	6/12	2009-10
 25	Colby Cohen	D	JR	36	14	16	30	33/82	2009-10
@@ -1982,6 +1985,7 @@
 27	John Copeland	D	SR	27	0	0	0	0/0	2022-23
 28	Ethan Phillips	F	SR	29	4	7	11	7/14	2022-23
 29	Drew Commesso	G	JR	34	0	0	0	0/0	2022-23
+30	Patrick Schena	G	GR	5	0	0	0	0/0	2022-23
 31	Vinny Duplessis	G	JR	10	0	1	1	0/0	2022-23
 32	Wilmer Skoog	F	SR	37	16	15	31	14/28	2022-23
 37	Matt Brown	F	SR	39	16	31	47	3/6	2022-23
