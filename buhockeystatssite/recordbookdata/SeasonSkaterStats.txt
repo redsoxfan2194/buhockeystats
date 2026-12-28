@@ -26,7 +26,7 @@
 	Mickey Cochrane	F		2	0	0	0	—/—	1922-23
 	— Frazier	F		3	0	0	0	—/—	1922-23
 	Adolphus Provost	F/D		3	4	0	4	—/—	1922-23
-	Joseph Almer	F		5	7	0	7	—/—	1922-23
+	Joseph Almer	F		5	7	1	8	—/—	1922-23
 	Morey Kontoff	D		3	4	0	4	—/—	1922-23
 	Robert Blais	F		2	2	0	2	—/—	1922-23
 	Adolphus Provost	D		3	3	0	3	—/—	1923-24
@@ -54,7 +54,7 @@
 7	Ovila Gregoire	F			10	0	10	—/—	1925-26
 	Thomas Cummings	F		4	0	0	0	—/—	1925-26
 	— McLean	F		1	0	0	0	—/—	1925-26
-	John Lawless	F		4	4	2	6	—/—	1925-26
+	John Lawless	F		5	5	3	8	—/—	1925-26
 	Julian Kontoff	F		1	1	0	1	—/—	1925-26
 	Rod Ling	D		5	6	1	7	—/—	1925-26
 10	William Goodale	D		1	1	0	1	—/—	1925-26
@@ -74,7 +74,7 @@
 9	Holmes Whitmore	F		7	11	0	11	—/—	1927-28
 3	Hugo Nelson	F		2	2	0	2	—/—	1927-28
 8	Leo Baron	F		2	1	1	2	—/—	1927-28
-8	Richard Lombard	F		4	4	0	4	—/—	1927-28
+8	Richard Lombard	F		4	4	1	5	—/—	1927-28
 2	William Gibson	D		2	1	1	2	—/—	1927-28
 10	William Goodale	F		1	0	1	1	—/—	1927-28
 5	Benjamin Currier	F	JR	2	1	2	3	—/—	1928-29
@@ -82,7 +82,7 @@
 	Holmes Goddard	D		1	1	1	2	—/—	1928-29
 	Hugo Nelson	F		5	5	1	6	—/—	1928-29
 8	Leo Baron	F		2	2	0	2	—/—	1928-29
-	Paul Bergholtz	F		5	4	1	5	—/—	1928-29
+	Paul Bergholtz	F		6	4	2	6	—/—	1928-29
 2	William Gibson	D		2	3	0	3	—/—	1928-29
 14	Holmes Whitmore	F			10			—/—	1928-29
 	Randell Snow	F		5	0	0	0	—/—	1928-29
@@ -94,7 +94,7 @@
 4	Richard Lombard	F			14	3	17	—/—	1929-30
 2	Bob Elliott	D		3	2	1	3	—/—	1929-30
 15	Carl Clem	F		2	4	0	4	—/—	1929-30
-14	Holmes Whitmore	F		3	3	1	4	—/—	1929-30
+14	Holmes Whitmore	F		3	3	2	5	—/—	1929-30
 12	Isidore Borofsky	F		1	0	1	1	—/—	1929-30
 8	Leo Baron	F		3	4	0	4	—/—	1929-30
 11	Paul Bergholtz	F		3	4	1	5	—/—	1929-30
@@ -117,7 +117,7 @@
 	John Walker	D		2	3	1	4	—/—	1931-32
 	Lindsey Rice	F		2	2	0	2	—/—	1931-32
 	Richard French	F		7	9	2	11	—/—	1931-32
-	Ronald Weafer	D		4	5	0	5	—/—	1931-32
+	Ronald Weafer	D		4	5	1	6	—/—	1931-32
 	Carl Clem	F		6	7	4	11	—/—	1932-33
 	Daniel Harrington	F		2	0	2	2	—/—	1932-33
 	James Smith	F		2	3	1	4	—/—	1932-33
@@ -151,7 +151,7 @@
 	John Ullman	D		1	1	0	1	—/—	1933-34
 	Lawrence Lucey	D		2	2	0	2	—/—	1933-34
 	Palmer Scammell	F		1	0	1	1	—/—	1933-34
-	Paul Rowe	F		9	10	8	18	—/—	1933-34
+	Paul Rowe	F		9	10	10	20	—/—	1933-34
 	Robert Nickerson	F		1	1	0	1	—/—	1933-34
 	Tom Hartigan	F		1	1	1	2	—/—	1933-34
 	Joseph Donohue	F		1	1	0	1	—/—	1934-35
@@ -191,7 +191,7 @@
 	Clifton McCaleb	F		2	1	1	2	—/—	1937-38
 	Frederick Kelleher	F		3	2	1	3	—/—	1937-38
 	George Hoar	D		3	2	2	4	—/—	1937-38
-7	Joe Conaty	F		4	4	2	6	—/—	1937-38
+7	Joe Conaty	F		5	4	3	7	—/—	1937-38
 	John Elliot	F		2	1	1	2	—/—	1937-38
 7	Joseph O'Sullivan	F		2	2	2	4	—/—	1937-38
 	Richard Dow	F		4	3	1	4	—/—	1937-38
@@ -228,7 +228,7 @@
 	Ray Wilkens	F		3	1	2	3	—/—	1939-40
 	Bill Shoemaker	F		5	2	3	5	—/—	1940-41
 	Bud Hines	F		11	14	18	32	—/—	1940-41
-	Burt MacArthur	F		1	0	1	1	—/—	1940-41
+	Burt MacArthur	F		2	0	2	2	—/—	1940-41
 	Dick Fitzgerald	F		1	0	1	1	—/—	1940-41
 	Howard Blasenak	F		2	2	0	2	—/—	1940-41
 	James Davidson	F		3	1	2	3	—/—	1940-41
@@ -315,7 +315,7 @@
 	Dick Grant	F		1	2	2	4	—/—	1947-48
 	Francis Anderson	F		1	0	1	1	—/—	1947-48
 16	Jack Clopeck	F		16	12	24	36	—/—	1947-48
-5	Jerome Gleason	D		14	5	14	19	—/—	1947-48
+5	Jerome Gleason	D		15	5	15	20	—/—	1947-48
 9	Larry Dutton	F		2	3	0	3	—/—	1947-48
 15	Lloyd Robinson	F		15	14	11	25	—/—	1947-48
 20	Walt Anderson	F/D		14	15	10	25	—/—	1947-48
@@ -426,10 +426,10 @@
 14	David Maddison	F		2	1	1	2	—/—	1954-55
 4	Dick McAdoo	F		7	0	7	7	—/—	1954-55
 10	Joe Quinn	F		11	7	11	18	—/—	1954-55
-18	John Burns	F		11	8	9	17	—/—	1954-55
+18	John Burns	F		12	8	11	19	—/—	1954-55
 12	John McComb	F		8	6	6	12	—/—	1954-55
 11	Len Driscoll	D		5	4	2	6	—/—	1954-55
-3	Mike Manning	F		9	5	5	10	—/—	1954-55
+3	Mike Manning	F		10	5	6	11	—/—	1954-55
 9	Tom Dwyer	F		10	9	8	17	—/—	1954-55
 5	Bob Buell	F			1	3	4	—/22	1954-55
 17	Jack Murphy	F	JR		29	14	43	—/—	1954-55
@@ -480,20 +480,20 @@
 27	Forbes Keith	F		12	10	4	14	—/—	1957-58
 20	Pat Enright	D		5	1	4	5	—/—	1957-58
 12	Ron DiVincenzo	D		4	0	4	4	—/—	1957-58
-11	Sarge Kinlin	F		17	10	16	26	—/—	1957-58
+11	Sarge Kinlin	F		17	10	17	27	—/—	1957-58
 19	Tony Cicoria	F		12	11	14	25	—/—	1957-58
 24	Allen Jarasitis	F		8	4	5	9	—/—	1958-59
 13	Andy Giuliotti	F		2	0	2	2	—/—	1958-59
-18	Bill McCormack	F		18	14	17	31	—/—	1958-59
-16	Bill Quinn	F		13	6	16	22	—/—	1958-59
-27	Forbes Keith	F		18	21	18	39	—/—	1958-59
+18	Bill McCormack	F		19	14	18	32	—/—	1958-59
+16	Bill Quinn	F		13	6	17	23	—/—	1958-59
+27	Forbes Keith	F		18	21	19	40	—/—	1958-59
 25	Jim Cross	F		2	2	0	2	—/—	1958-59
 21	John Dooley	F		2	1	1	2	—/—	1958-59
 22	John Leahy	F		1	0	1	1	—/—	1958-59
-20	Pat Enright	D		8	0	8	8	—/—	1958-59
-14	Pete McCann	D		6	0	8	8	—/—	1958-59
+20	Pat Enright	D		9	0	9	9	—/—	1958-59
+14	Pete McCann	D		7	0	11	11	—/—	1958-59
 12	Ron DiVincenzo	D		9	3	8	11	—/—	1958-59
-15	Russ McCurdy	D		7	1	8	9	—/—	1958-59
+15	Russ McCurdy	D		7	1	9	10	—/—	1958-59
 17	Bob Marquis	F	JR		41	18	59	—/—	1958-59
 	Don Dolan	F		5	1	0	1	—/8	1958-59
 	Earl Cornish	F		6	1	0	1	—/4	1958-59
@@ -508,7 +508,7 @@
 23	Bill Robinson	F		2	1	3	4	—/—	1959-60
 16	Dave MacLeod	F		16	24	9	33	—/—	1959-60
 12	Dave Mahoney	F		4	5	0	5	—/—	1959-60
-10	Don Goguen	D		11	7	5	14	—/—	1959-60
+10	Don Goguen	D		11	7	7	14	—/—	1959-60
 19	Don Spinney	F		11	4	9	13	—/—	1959-60
 25	Jim Cross	F		1	1	0	1	—/—	1959-60
 22	John Leahy	F		3	1	2	3	—/—	1959-60
@@ -516,7 +516,7 @@
 21	Paul Hughes	F		6	1	5	6	—/—	1959-60
 14	Pete McCann	D		13	2	13	15	—/—	1959-60
 15	Russ McCurdy	D		12	8	9	17	—/—	1959-60
-16	Dave MacLeod	F		9	9	6	15	—/—	1960-61
+16	Dave MacLeod	F		9	9	9	18	—/—	1960-61
 12	Dave Mahoney	F		3	2	1	3	—/—	1960-61
 10	Don Goguen	D		9	1	12	13	—/—	1960-61
 19	Don Spinney	F		9	7	5	12	—/—	1960-61

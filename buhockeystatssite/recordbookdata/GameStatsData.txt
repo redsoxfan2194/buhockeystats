@@ -10110,8 +10110,7 @@
 11/25/1989,Princeton,Shawn McEachern,F,SO,1,0,1,1989-90
 11/25/1989,Princeton,Rob Regan,F,SR,1,0,1,1989-90
 11/25/1989,Princeton,Mike Sullivan,F,SR,0,1,1,1989-90
-11/25/1989,Princeton,Mike Bavis,F,FR,1,0,1,1989-90
-11/25/1989,Princeton,Mark Bavis,F,FR,0,1,1,1989-90
+11/25/1989,Princeton,Mark Bavis,F,FR,1,1,2,1989-90
 11/25/1989,Princeton,Joe Sacco,F,JR,1,2,3,1989-90
 11/25/1989,Princeton,Ed Ronan,F,JR,0,2,2,1989-90
 11/25/1989,Princeton,David Sacco,F,SO,0,2,2,1989-90
