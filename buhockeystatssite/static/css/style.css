@@ -654,6 +654,7 @@ input[type="range"]::-moz-range-track {
   overflow: visible;
 }
 
-.recap-page #selbar {
+.recap-page #selbar,
+.recap-page #recap #rc-selbar {
   top: 56px;
 }
