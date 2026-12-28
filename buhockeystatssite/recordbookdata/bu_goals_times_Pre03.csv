@@ -3792,10 +3792,10 @@ Date,Opponent,Goalscorer,Assist,Assist2,Period,Mins,Sec,Season
 11/30/1968,New Brunswick,Herb Wakabayashi,Wayne Decker,,3,0,0,1968-69
 11/30/1968,New Brunswick,Herb Wakabayashi,Jim Dakin,,3,0,0,1968-69
 11/30/1968,New Brunswick,Steve Stirling,Bruce Hatton,,0,0,0,1968-69
-12/03/1968,Brown,Mike Hyndman,Steve Stirling,Dick Toomey,1,0,0,1968-69
-12/03/1968,Brown,Larry Davenport,Dick Toomey,Mike Hyndman,3,0,0,1968-69
-12/03/1968,Brown,Steve Stirling,Eddie Wright,Serge Boily,3,0,0,1968-69
-12/03/1968,Brown,Steve Stirling,PS,,3,0,0,1968-69
+12/03/1968,Brown,Mike Hyndman,Steve Stirling,Dick Toomey,1,12,31,1968-69
+12/03/1968,Brown,Larry Davenport,Dick Toomey,Mike Hyndman,3,0,22,1968-69
+12/03/1968,Brown,Steve Stirling,Eddie Wright,Serge Boily,3,11,20,1968-69
+12/03/1968,Brown,Steve Stirling,PS,,3,17,38,1968-69
 12/07/1968,New Hampshire,Eddie Wright,Darrell Abbott,,1,7,18,1968-69
 12/07/1968,New Hampshire,Herb Wakabayashi,Serge Boily,Mike Hyndman,2,3,28,1968-69
 12/07/1968,New Hampshire,Eddie Wright,Mike Hyndman,Serge Boily,2,19,26,1968-69
