@@ -899,8 +899,9 @@ def players():
                 firstNStat = 'gp'
             dfStat = burb.getFirstN(dfStat, firstNStat, firstN, formData['group'] == 'firstseason')
         if formData['isAscending'] != '':
-            if (formData['sortval'] != '' and formData['sortval'].lower()
-                    in dfStat.columns or formData['sortval'] in ['W', 'L', 'T', 'SO']):
+            sortKey = 'number' if formData['sortval'] == '#' else formData['sortval']
+            if (sortKey != '' and sortKey.lower()
+                    in dfStat.columns or sortKey in ['W', 'L', 'T', 'SO']):
                 sortType = (formData['isAscending'].lower() == 'true')
                 if (formData['sortval'].lower() != 'date' and sortType != ''
                     and formData['sortval'].lower() != 'career'
@@ -910,10 +911,10 @@ def players():
                         'last' in dfStat.columns):
                     sortVal = 'last'
                 else:
-                    if (formData['sortval'] not in ['W', 'L', 'T', 'SO']):
-                        sortVal = formData['sortval'].lower()
+                    if (sortKey not in ['W', 'L', 'T', 'SO']):
+                        sortVal = sortKey.lower()
                     else:
-                        sortVal = formData['sortval']
+                        sortVal = sortKey
                 if sortVal in dfStat.columns:
                     dfStat = dfStat.sort_values(sortVal, ascending=sortType)
                 sortVal = formData['sortval']

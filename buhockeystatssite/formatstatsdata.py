@@ -349,6 +349,7 @@ def formatStats(dfRes):
         dfRes.columns = dfRes.columns.str.title()
     dfRes.rename(
         columns={
+            'Number': '#',
             'Yr': 'YR',
             'Gp': 'GP',
             'Gs': 'GS',
