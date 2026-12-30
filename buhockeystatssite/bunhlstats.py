@@ -1,3 +1,4 @@
+import os
 import requests
 import pandas as pd
 import burecordbook as burb
@@ -7,18 +8,24 @@ from email.mime.multipart import MIMEMultipart
 from datetime import datetime, timedelta
 import time
 season=20262027
+session=requests.Session() # reuse one connection for all API calls
+responseCache={} # successful responses by url, so nothing is downloaded twice
 
 def validateRequest(url):
-    response = requests.get(url)
+    if url in responseCache:
+        return responseCache[url]
+    response = session.get(url)
     if response.status_code == 200:
+        responseCache[url] = response
         return response
     elif (response.status_code == 429):
         retry_after = int(response.headers.get("Retry-After", 1))
         print(f'Failed...Retrying after {retry_after} sec')
         time.sleep(retry_after)
         for i in range(5):
-            response = requests.get(url)
+            response = session.get(url)
             if(response.status_code == 200):
+                responseCache[url] = response
                 return response
             elif (response.status_code == 429):
                 retry_after = int(response.headers.get("Retry-After", 1))
@@ -145,7 +152,7 @@ def send_stats(date,stats,email):
 
   # Sender's email address and login credentials
   sender_email = 'buhockeystats@gmail.com'
-  sender_password = 'pdml gntf igzb sezh'
+  sender_password = os.environ['BUHOCKEY_EMAIL_PASSWORD']
 
   # Recipient's email address
   receiver_email = email
@@ -176,13 +183,15 @@ def send_stats(date,stats,email):
       server.login(sender_email, sender_password)
       server.sendmail(sender_email, receiver_email, message.as_string())
 #'''
-burb.initializeRecordBook()
+# only the men's career tables are needed here, not the whole record book
+burb.dfSkateMens=burb.generateSkaters()[1]
+burb.dfGoalieMens=burb.generateGoalies()[1]
 
 f=open('/home/buhockeystats/mysite/nhl_players.csv','w')
 print("name,pos,id",file=f)
 for team in ['ANA', 'BOS', 'BUF', 'CAR', 'CBJ', 'CGY', 'CHI', 'COL', 'DAL', 'DET', 'EDM', 'FLA', 'LAK', 'MIN', 'MTL', 'NJD', 'NSH', 'NYI', 'NYR', 'OTT', 'PHI', 'PIT', 'SEA', 'SJS', 'STL', 'TBL', 'TOR', 'UTA', 'VAN', 'VGK', 'WPG', 'WSH']:
   url=f"https://api-web.nhle.com/v1/roster/{team}/{season}"
-  response = requests.get(url)
+  response = session.get(url)
   data=response.json()
   for pos in data.keys():
       for i in data[pos]:
@@ -203,6 +212,7 @@ for i in pIdDict:
 scores=set()
 
 #pDict={'Charlie McAvoy': 8479325, 'Jordan Greenway': 8478413, 'Domenick Fensore': 8481562, 'Charlie Coyle': 8475745, 'Dante Fabbro': 8479371, 'Joel Farabee': 8480797, 'Ryan Greene': 8483450, 'Matt Grzelcyk': 8476891, 'Alex Vlasic': 8481568, 'Jake Oettinger': 8479979, 'A.J. Greer': 8478421, 'Evan Rodrigues': 8478542, 'Lane Hutson': 8483457, 'Brady Tkachuk': 8480801, 'Trevor Zegras': 8481533, 'Macklin Celebrini': 8484801, 'Clayton Keller': 8479343, 'Tom Willander': 8484240, 'Jack Eichel': 8478403}
+
 statsStr=''
 isStats=False
 
