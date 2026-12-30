@@ -228,6 +228,11 @@
                 <label class="form-check-label" for="clutch">Clutch Goals</label>
                 <input type="hidden" id="clutchStatus" name="clutchStatus" value="false">
             </div>
+            <div id="gwgDiv" class="form-check form-switch goaltimes-stats" hidden>
+                <input class="form-check-input" type="checkbox" role="switch" id="gwg" onchange="document.getElementById('gwgStatus').value = this.checked; submitForm()">
+                <label class="form-check-label" for="gwg">Game-Winning Goals</label>
+                <input type="hidden" id="gwgStatus" name="gwgStatus" value="false">
+            </div>
             <div id="gpDiv" class="filter">
                 <label for="gpop" class="recLabels">GP:</label>
                 <select class="btn dropdown-toggle custom-align op-drop" name="gpop" id="gpop" onchange="submitForm()">

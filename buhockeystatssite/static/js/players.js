@@ -88,6 +88,8 @@ function clearFilters(event) {
     document.getElementById("assister").value = "";
     document.getElementById("clutch").checked = false;
     document.getElementById("clutchStatus").value = "false";
+    document.getElementById("gwg").checked = false;
+    document.getElementById("gwgStatus").value = "false";
     // Reset Min Filters
     document.getElementById("gpmin").value = "";
     document.getElementById("goalmin").value = "";

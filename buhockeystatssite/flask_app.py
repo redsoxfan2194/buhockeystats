@@ -167,7 +167,7 @@ def goalTimesTable(formData):
     dfStat = burb.getGoalTimes(formData['gender'])
     # opponent, location, arena and tournament come from the record book
     games = burb.dfGames if formData['gender'] == 'Mens' else burb.dfGamesWomens
-    games = games.drop_duplicates('date')[['date', 'opponent', 'location', 'arena', 'tourney']]
+    games = games.drop_duplicates('date')[['date', 'opponent', 'location', 'arena', 'tourney', 'result', 'OppoScore']]
     dfStat = dfStat.merge(games, on='date', how='left')
     dfStat['opponent'] = dfStat['opponent'].fillna(dfStat['opp'])
     dfStat[['location', 'arena', 'tourney']] = dfStat[['location', 'arena', 'tourney']].fillna('')
@@ -216,6 +216,9 @@ def goalTimesTable(formData):
     # clutch goals: tying or go-ahead goals in the last 3 minutes of the 3rd, or overtime goals
     if formData.get('clutchStatus', 'false') == 'true':
         dfStat = dfStat.query('((period=="3rd Period" and mins>=17 and (GD==1 or GD==0)) or period=="Overtime" and GD>prevGD)')
+    # game-winning goals: in a BU win, the goal that put BU one ahead of the opponent's final score
+    if formData.get('gwgStatus', 'false') == 'true':
+        dfStat = dfStat.query("result == 'W' and tScore == OppoScore + 1")
 
     # a player's goals and assists
     name = formData['name'].strip()
