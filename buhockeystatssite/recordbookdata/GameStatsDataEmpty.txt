@@ -17973,7 +17973,7 @@ date,opponent,name,pos,yr,gp,goals,assists,pts,season
 11/18/1989,Michigan State,Ron Trentini,F,JR,1,0,0,0,1989-90
 11/18/1989,Michigan State,Scott Cashman,G,FR,1,0,0,0,1989-90
 11/18/1989,Michigan State,Stephen Foster,D,FR,1,0,0,0,1989-90
-11/25/1989,Princeton,,Mike Bavis,F,FR,1,0,0,0,1989-90
+11/25/1989,Princeton,Mike Bavis,F,FR,1,0,0,0,1989-90
 11/25/1989,Princeton,Alexandre Legault,D,FR,1,0,0,0,1989-90
 11/25/1989,Princeton,Chris McCann,F,JR,1,0,0,0,1989-90
 11/25/1989,Princeton,Dave Dahlberg,F,FR,1,0,0,0,1989-90
