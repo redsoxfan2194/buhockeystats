@@ -105,7 +105,7 @@ def generateSeasonStats():
         if response == '':
             continue
         data = response.json()
-        seasStats={'Name':player,'gamesPlayed':0,'goals':0,'assists':0,'points':0,'powerPlayGoals':0,'gameWinningGoals':0,'plusMinus':0,'avgToi':"0:00"}
+        seasStats={'Name':player,'gamesPlayed':0,'goals':0,'assists':0,'points':0,'powerPlayGoals':0,'gameWinningGoals':0,'plusMinus':0}
         for leagues in data['seasonTotals']:
           if(leagues['leagueAbbrev']=='NHL' and leagues['season']==season):
             seasStats= data['featuredStats']['regularSeason']['subSeason']
@@ -114,9 +114,9 @@ def generateSeasonStats():
           continue
         team=data['currentTeamAbbrev']
         if('points' not in seasStats):
-            stats=['Name','gamesPlayed', 'gamesStarted', 'goalsAgainst', 'goalsAgainstAvg', 'wins', 'losses', 'otLosses', 'ties',  'savePctg', 'shutouts', 'timeOnIce']
+            stats=['Name','gamesPlayed', 'gamesStarted', 'goalsAgainst', 'goalsAgainstAvg', 'wins', 'losses', 'otLosses', 'ties',  'savePctg', 'shutouts']
         else:
-            stats=['Name','gamesPlayed','goals','assists','points','powerPlayGoals','gameWinningGoals','plusMinus','avgToi']
+            stats=['Name','gamesPlayed','goals','assists','points','powerPlayGoals','gameWinningGoals','plusMinus']
         seasDict={}
         for stat in stats:
             if(stat=='Name'):
@@ -131,13 +131,13 @@ def generateSeasonStats():
         else:
             gList.append(seasDict)
     dfSkate=pd.DataFrame(seasList).sort_values('points',ascending=False)
-    dfSkate.rename(inplace=True,columns={'gamesPlayed':'GP', 'goals': "G",'assists':"A",'points':'Pts','plusMinus':"+/-","powerPlayGoals":"PPG","gameWinningGoals":"GWG",'avgToi':'AvgTOI'})
+    dfSkate.rename(inplace=True,columns={'gamesPlayed':'GP', 'goals': "G",'assists':"A",'points':'Pts','plusMinus':"+/-","powerPlayGoals":"PPG","gameWinningGoals":"GWG"})
     skateStr=dfSkate.to_html(index=False)
     dfGoalie=pd.DataFrame(gList)
     if(not dfGoalie.empty):
       dfGoalie['goalsAgainstAvg']=round(dfGoalie['goalsAgainstAvg'],2)
       dfGoalie['savePctg']=round(dfGoalie['savePctg'],3)
-      dfGoalie.rename(inplace=True, columns={'gamesPlayed':'GP', 'gamesStarted': "GS",'goalsAgainst':"GA",'goalsAgainstAvg':'GAA','wins':"W","losses":"L","ties":"T",'otLosses':'OTL',"savePctg":"SV%","shutouts":"SO",'timeOnIce':"TOI"})
+      dfGoalie.rename(inplace=True, columns={'gamesPlayed':'GP', 'gamesStarted': "GS",'goalsAgainst':"GA",'goalsAgainstAvg':'GAA','wins':"W","losses":"L","ties":"T",'otLosses':'OTL',"savePctg":"SV%","shutouts":"SO"})
     goalieStr=dfGoalie.to_html(index=False)
     seasStr="Skater Stats:<br>"
     seasStr+=skateStr+'<br><br>'
