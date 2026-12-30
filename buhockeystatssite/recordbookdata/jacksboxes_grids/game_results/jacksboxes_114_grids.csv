@@ -1,0 +1,10 @@
+gameNumber,grid,score,gaveup,guessesLeft,timestamp
+114,"[None, 'Jeremy Wilmer (2022-24)', 'Dave Silk (1976-79)', None, None, None, None, 'Wilmer Skoog (2019-23)', None]",3,False,0,2026-12-28T12:02:02.102Z
+114,"[None, 'Jack Eichel (2014-15)', 'Macklin Celebrini (2023-24)', None, None, 'Chris Drury (1994-98)', None, 'Wilmer Skoog (2019-23)', 'Dave Silk (1976-79)']",5,False,0,2026-12-28T13:42:57.431Z
+114,"['Jeremy Wilmer (2022-24)', 'Shawn McEachern (1988-91)', 'Mark Fidler (1977-81)', 'Sammy Davis (2015-20)', 'Marie-Philip Poulin (2010-15)', 'Victoria Bach (2014-18)', 'Kenny Roche (2003-07)', 'Mike Prendergast (1991-95)', 'Rick Meagher (1973-77)']",9,False,0,2026-12-28T13:45:38.869Z
+114,"[None, None, 'Macklin Celebrini (2023-24)', None, 'Marie-Philip Poulin (2010-15)', None, 'Julie Poulin (2006-08)', 'Quinn Hutson (2022-25)', 'Jay Pandolfo (1992-96)']",5,False,0,2026-12-28T13:58:33.128Z
+114,"[None, 'Jesse Compher (2017-21)', None, 'Sammy Davis (2015-20)', 'Marie-Philip Poulin (2010-15)', 'Victoria Bach (2014-18)', 'Nadia Mattivi (2019-24)', 'Rebecca Leslie (2014-18)', None]",6,False,0,2026-12-28T16:36:38.843Z
+114,"[""Albie O'Connell (1995-99)"", 'Jack Eichel (2014-15)', 'Shawn McEachern (1988-91)', None, 'Matt Nieto (2010-13)', 'Rick Meagher (1973-77)', 'Chris Heron (1996-00)', 'Jay Pandolfo (1992-96)', 'Macklin Celebrini (2023-24)']",8,False,0,2026-12-28T17:28:51.269Z
+114,"[None, 'Lane Hutson (2022-24)', 'Macklin Celebrini (2023-24)', None, None, None, 'Jeremy Wilmer (2022-24)', 'Wilmer Skoog (2019-23)', 'Chris Drury (1994-98)']",5,False,0,2026-12-28T17:57:00.846Z
+114,"[None, 'Isabel Menard (2011-13)', None, 'Connor Galway (2015-19)', 'Victoria Bach (2014-18)', 'Jenn Wakefield (2010-12)', 'Sammy Davis (2015-20)', 'Nara Elia (2017-21)', 'Sarah Lefort (2012-16)']",7,False,0,2026-12-28T19:42:32.877Z
+114,"['Jeremy Wilmer (2022-24)', 'Cole Hutson (2024-26)', 'Macklin Celebrini (2023-24)', None, 'Chris Drury (1994-98)', None, 'Jack Parker (1965-68)', 'Cole Eiserman (2024-26)', None]",6,False,0,2026-12-29T01:08:24.027Z
