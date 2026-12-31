@@ -75,6 +75,9 @@ function clearFilters(event) {
     document.getElementById("name").value = "";
     document.getElementById("number").value = "";
     document.getElementById("date").value = "";
+    document.getElementById("month").value = "0";
+    document.getElementById("day").value = "0";
+    document.getElementById("dow").value = "-1";
     document.getElementById("group").value = "";
     document.getElementById("streak").value = "pts";
     document.getElementById("firstn").value = "";

@@ -15,6 +15,7 @@ COLUMNS = {
     'coach': 'Coach',
     'month': 'Month',
     'season': 'Season',
+    'year': 'Year',
     'dow': 'DOW'
 }
 TABLE_STYLES = [

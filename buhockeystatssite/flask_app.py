@@ -177,7 +177,7 @@ def goalTimesTable(formData):
     # season range, then one season
     seasVals = sorted(dfStat['season'].unique())
     sSeas = formData['seasonStart'] if formData['seasonStart'] in seasVals else seasVals[0]
-    eSeas = formData.get('seasonEnd', burb.currSeason)
+    eSeas = formData['seasonEnd']
     eSeas = eSeas if eSeas in seasVals else seasVals[-1]
     if sSeas > eSeas:
         sSeas, eSeas = eSeas, sSeas
@@ -201,23 +201,23 @@ def goalTimesTable(formData):
         dfStat = dfStat[dfStat['location'] == formData['location']]
 
     # period, goal type and time of the goal
-    period = formData.get('period', 'all')
+    period = formData['period']
     if period != 'all':
         dfStat = dfStat[dfStat['period'] == period]
-    goalType = formData.get('goaltype', 'all')
+    goalType = formData['goaltype']
     if goalType == 'EV':
         dfStat = dfStat[dfStat['type'] == '']
     elif goalType != 'all':
         # a goal can carry more than one tag, e.g. "SH, EN"
         dfStat = dfStat[dfStat['type'].str.split(', ').apply(lambda tags: goalType in tags)]
-    seconds = goalTimeSeconds(formData.get('goaltime', ''))
+    seconds = goalTimeSeconds(formData['goaltime'])
     if seconds is not None:
-        dfStat = compareFilter(dfStat, 'seconds', formData.get('timeop', '=='), seconds)
+        dfStat = compareFilter(dfStat, 'seconds', formData['timeop'], seconds)
     # clutch goals: tying or go-ahead goals in the last 3 minutes of the 3rd, or overtime goals
-    if formData.get('clutchStatus', 'false') == 'true':
+    if formData['clutchStatus'] == 'true':
         dfStat = dfStat.query('((period=="3rd Period" and mins>=17 and (GD==1 or GD==0)) or period=="Overtime" and GD>prevGD)')
     # game-winning goals: in a BU win, the goal that put BU one ahead of the opponent's final score
-    if formData.get('gwgStatus', 'false') == 'true':
+    if formData['gwgStatus'] == 'true':
         dfStat = dfStat.query("result == 'W' and tScore == OppoScore + 1")
 
     # a player's goals and assists
@@ -227,10 +227,10 @@ def goalTimesTable(formData):
                     | dfStat['primary'].str.contains(name, case=False, regex=False)
                     | dfStat['secondary'].str.contains(name, case=False, regex=False))
         dfStat = dfStat[involved]
-    scorer = formData.get('scorer', '').strip()
+    scorer = formData['scorer'].strip()
     if scorer != '':
         dfStat = dfStat[dfStat['goalscorer'].str.contains(scorer, case=False, regex=False)]
-    assister = formData.get('assister', '').strip()
+    assister = formData['assister'].strip()
     if assister != '':
         dfStat = dfStat[dfStat['primary'].str.contains(assister, case=False, regex=False)
                         | dfStat['secondary'].str.contains(assister, case=False, regex=False)]
@@ -500,6 +500,14 @@ def players():
                 dfStat = dfStat[dfStat['opponent'] == formData['opponent']]
             if formData['date'] != '':
                 dfStat = dfStat[dfStat['date'] == formData['date']]
+            # month (1-12), day of the month (1-31) and day of week (0 = Monday ... 6 = Sunday)
+            gameDates = pd.to_datetime(dfStat['date'])
+            if formData['month'] not in ['', '0']:
+                dfStat = dfStat[gameDates.dt.month == int(formData['month'])]
+            if formData['day'] not in ['', '0']:
+                dfStat = dfStat[gameDates.loc[dfStat.index].dt.day == int(formData['day'])]
+            if formData['dow'] not in ['', '-1']:
+                dfStat = dfStat[gameDates.loc[dfStat.index].dt.dayofweek == int(formData['dow'])]
             if formData['arena'] != 'all':
                 dfStat = dfStat[dfStat['arena'] == formData['arena']]
             if formData['tourney'] != 'all':
@@ -507,7 +515,7 @@ def players():
             if formData['location'] != 'all':
                 dfStat = dfStat[dfStat['location'] == formData['location']]
             # goalie decision: W, L, T, or ND (no decision, stored as '')
-            result = formData.get('result', 'all')
+            result = formData['result']
             if formData['position'] == 'goalie' and result != 'all' and 'result' in dfStat.columns:
                 dfStat = dfStat[dfStat['result'] == ('' if result == 'ND' else result)]
         elif formData['type'] == 'streak':
@@ -892,9 +900,9 @@ def players():
                 dfStat = pd.DataFrame([{"": 'No Data Available'}])
         if (formData['type'] == 'game' and formData['group'] in ['firstseason', 'firstcareer']
                 and formData['position'] == 'skater' and 'name' in dfStat.columns):
-            firstN = formNumber(formData.get('firstn', ''))
+            firstN = formNumber(formData['firstn'])
             firstN = int(firstN) if firstN is not None and firstN >= 1 else 10
-            firstNStat = formData.get('firstnstat', 'gp')
+            firstNStat = formData['firstnstat']
             if firstNStat not in ['gp', 'goals', 'assists', 'pts']:
                 firstNStat = 'gp'
             dfStat = burb.getFirstN(dfStat, firstNStat, firstN, formData['group'] == 'firstseason')
@@ -1158,7 +1166,7 @@ def records():
             oppscore = formData['oppscore']
         else:
             oppscore = "Opp Score"
-        if formData.get('gd', '') != '':
+        if formData['gd'] != '':
             gd = formData['gd'].split(' ')[0]
             dfRes = compareFilter(dfRes, 'GD', formData['gdop'], gd)
             gd = formData['gd']
