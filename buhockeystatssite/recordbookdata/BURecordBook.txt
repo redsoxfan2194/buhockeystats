@@ -3485,7 +3485,6 @@ CAPTAIN: Jack Harvey
 12/05 L Class of 1965 Arena	Colgate 4-5
 12/11 L Agganis Arena	Northeastern * 1-4
 12/12 W Agganis Arena	Northeastern * 7-5
-01/03 N Walter Brown Arena	McGill (ex) 0-0
 01/08 N Agganis Arena	Massachusetts * 0-0
 01/09 N Mullins Center	Massachusetts * 0-0
 01/15 N Tsongas Center	UMass Lowell * 0-0
